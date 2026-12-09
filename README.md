@@ -34,7 +34,7 @@ Site GitHub Pages ile yayınlanır: **Settings → Pages → Source: Deploy from
 - Formlar (bülten ve iletişim) henüz bir sunucuya bağlı değil; gönderimde yalnızca teşekkür mesajı gösterilir.
 - Ürün detay sayfası tek şablondur; diğer ürünler bu sayfaya bağlanır.
 - Blog yazılarının kendi sayfaları yok.
-- Görseller katalog PDF'inden alındı; yüksek çözünürlüklü orijinaller gelince `assets/` içindeki dosyalarla değiştirilmeli.
+- Görseller katalog PDF'inden alındı. 11 görsel katalog PSD'lerinden yüksek çözünürlüklü sürümle değiştirildi (aha-bha, cica-shield, cover-clean, derma-calm, eye-complex, hiq-box, hydrogel-cream, lab-robot, nad-cream, nad-serum, early-booster sheet mask). Diğerlerinin katalogdaki karşılığı farklı sahne veya ambalaj olduğundan değiştirilmedi.
 - Laboratuvar sayfasındaki "Bilim, Etik, Sürdürülebilirlik" metinleri onay bekliyor.
 
 ## Ana sayfa deneyimi (`assets/lab/`)
