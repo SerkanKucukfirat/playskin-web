@@ -60,6 +60,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 @supports (animation-timeline: view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 30%}}
 @keyframes rv{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition:none !important}.ch,.mi{transform:none}.fade-up,.gi{opacity:1;transform:none}}
+.line{container-type:inline-size}
+.line .lart{position:absolute;right:24px;bottom:-4px;height:68%;width:auto;pointer-events:none;filter:drop-shadow(0 28px 36px rgba(0,0,0,.35));transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.line:hover .lart{transform:translateY(-8px) rotate(-1.5deg)}
+.line .lglow{position:absolute;right:-60px;bottom:-80px;width:420px;height:420px;border-radius:50%;pointer-events:none}
+.line .lchips{max-width:56%}
+@container (max-width:500px){.line .lart{height:40%;right:8px;bottom:auto;top:118px}.line .lchips{max-width:100%;margin-top:170px}}
+@container (max-width:420px){.line .lart,.line .lglow{display:none}.line .lchips{margin-top:0}}
 </style>
 <script src="assets/site.js" defer></script>
 </head>
@@ -128,12 +135,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 <section aria-label="Ürün hatları" style="padding: 100px 40px 40px">
 <div style="max-width: 1440px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(520px, 100%), 1fr)); gap: 24px">
 <div class="line rv" style="position: relative; overflow: hidden; min-height: 460px; box-sizing: border-box; padding: 40px; border-radius: 36px; background: #121214; color: #ECEAE7; display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
-<img aria-hidden="true" class="fl" src="assets/lab-render.webp" alt="" style="position: absolute; right: -40px; top: -30px; width: 300px; height: auto; opacity: .35; border-radius: 24px; animation-duration: 10s">
+<span aria-hidden="true" class="lglow" style="background: radial-gradient(circle, rgba(255,138,107,.38) 0%, rgba(255,138,107,0) 65%)"></span><img aria-hidden="true" class="lart" src="assets/vital-shot-cut.webp" alt="">
 <div style="position: relative; display: flex; justify-content: space-between; align-items: flex-start; gap: 20px">
 <div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 12px; font-weight: 600; letter-spacing: .24em; color: #FF8A6B">09 KATEGORİ</span><h2 style="margin: 0; font-weight: 600; font-size: clamp(2.4rem, 4vw, 4rem); line-height: 1; letter-spacing: -0.045em">Kabin Ürünleri</h2></div>
 <span aria-hidden="true" class="larr" style="flex: none; display: flex; align-items: center; justify-content: center; width: 64px; height: 64px; border-radius: 50%; background: #ECEAE7; color: #1E1E22"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
 </div>
-<div style="position: relative; display: flex; flex-wrap: wrap; gap: 10px">
+<div class="lchips" style="position: relative; display: flex; flex-wrap: wrap; gap: 10px">
 <a class="lchip" href="#katalog" style="padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(236,234,231,.35); text-decoration: none; font-size: 14px; font-weight: 500">Mezoterapi</a>
 <a class="lchip" href="#katalog" style="padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(236,234,231,.35); text-decoration: none; font-size: 14px; font-weight: 500">Temizleyiciler</a>
 <a class="lchip" href="#katalog" style="padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(236,234,231,.35); text-decoration: none; font-size: 14px; font-weight: 500">Serumlar</a>
@@ -146,11 +153,11 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 </div>
 </div>
 <div class="line rv" style="position: relative; overflow: hidden; min-height: 460px; box-sizing: border-box; padding: 40px; border-radius: 36px; background: #FF8A6B; color: #1E1E22; display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
-<img aria-hidden="true" class="fl" src="assets/cc-cream.webp" alt="" style="position: absolute; right: 20px; top: -10px; width: 150px; height: auto; mix-blend-mode: multiply; animation-duration: 8s">
+<span aria-hidden="true" class="lglow" style="background: radial-gradient(circle, rgba(255,255,255,.55) 0%, rgba(255,255,255,0) 65%)"></span><img aria-hidden="true" class="lart" src="assets/nad-duo-cut.webp" alt="" style="filter: drop-shadow(0 28px 34px rgba(120,40,20,.35))">
 <div style="position: relative; display: flex; justify-content: space-between; align-items: flex-start; gap: 20px">
 <div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 12px; font-weight: 600; letter-spacing: .24em">08 KATEGORİ</span><h2 style="margin: 0; font-weight: 600; font-size: clamp(2.4rem, 4vw, 4rem); line-height: 1; letter-spacing: -0.045em">Ev Devam Ürünleri</h2></div>
 </div>
-<div style="position: relative; display: flex; flex-wrap: wrap; gap: 10px">
+<div class="lchips" style="position: relative; display: flex; flex-wrap: wrap; gap: 10px">
 <a class="lchip" href="#katalog" style="padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(30,30,34,.4); text-decoration: none; font-size: 14px; font-weight: 500">Temizleyiciler</a>
 <a class="lchip" href="#katalog" style="padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(30,30,34,.4); text-decoration: none; font-size: 14px; font-weight: 500">Serumlar</a>
 <a class="lchip" href="#katalog" style="padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(30,30,34,.4); text-decoration: none; font-size: 14px; font-weight: 500">Peelingler</a>
