@@ -2,30 +2,36 @@
 <html lang="tr" class="no-js">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Playskin — Play Your Skin</title>
-<meta name="description" content="Playskin: Kore ve Madrid laboratuvarlarında geliştirilen lipozom ve eksozom teknolojili profesyonel cilt bakımı. Klinikler, güzellik merkezleri ve distribütörler için.">
-<meta name="theme-color" content="#050813">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Playskin — Cilt Bakım Teknolojisi</title>
+<meta name="description" content="Playskin: Kore ve Madrid laboratuvarlarında geliştirilen profesyonel cilt bakım formülleri ve ışık teknolojileri. Klinikler, güzellik merkezleri ve distribütörler için.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&family=Mrs+Saint+Delafield&display=swap">
-<link rel="stylesheet" href="assets/ana/ana.css">
-<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/tek/tek.css">
+<script>document.documentElement.classList.replace('no-js','js')</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 </head>
-<body class="loading">
-<div id="bgl" aria-hidden="true"></div>
+<body>
 
 <div class="pre" aria-hidden="true">
-  <div class="pre-in"><img src="assets/logo-light.png" alt="" width="1400" height="147"><div class="pre-bar"><i></i></div></div>
-  <span class="pre-n">0</span>
+  <div class="pre-tiles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <span class="pre-n">00</span>
 </div>
 
+<div class="cur" aria-hidden="true"><span>Keşfet</span></div>
+
 <header class="hd">
-  <a class="hd-logo" href="index.html" aria-label="Playskin ana sayfa"><img src="assets/logo-light.png" alt="Playskin" width="1400" height="147"></a>
-  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç"><span></span><span></span></button>
+  <a class="hd-logo" href="index.html" aria-label="Playskin ana sayfa"><img src="assets/logo-dark.png" alt="Playskin" width="1400" height="147"></a>
+  <nav class="hd-nav" aria-label="Ana menü">
+    <a href="#urunler">Ürünler</a><a href="#teknoloji">Teknoloji</a><a href="red-night.html">Red Night</a><a href="laboratuvar.html">Laboratuvar</a>
+  </nav>
+  <div class="hd-r">
+    <a class="btn dark" href="iletisim.html"><i></i>İş Ortaklığı</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="mono">Menü</span><b></b></button>
+  </div>
 </header>
-<div class="hd-cta"><a class="pill" href="iletisim.html">İş Ortaklığı</a></div>
 
 <div class="menu" id="menu" hidden>
   <ul>
@@ -36,161 +42,166 @@
     <li><a href="hakkimizda.html">Hakkımızda</a></li>
     <li><a href="iletisim.html">İş Ortaklığı</a></li>
   </ul>
+  <p class="mono">+90 (216) 369-1369 · İçerenköy, İstanbul</p>
 </div>
 
 <main>
 
-<!-- 1 · Açılış: portre → neon LED maske → kart + imza -->
-<section class="hx dark" data-bg="#050813" aria-label="Açılış">
-  <div class="hx-stage">
-    <canvas class="topo" aria-hidden="true"></canvas>
-    <div class="hx-tick" aria-hidden="true">
-      <div class="tick" data-dir="-1"><span>PLAY YOUR SKIN · CİLDİNİ KEŞFET · </span><span>PLAY YOUR SKIN · CİLDİNİ KEŞFET · </span></div>
-      <div class="tick tick-o" data-dir="1"><span>KORE · MADRİD · LİPOZOM · EKSOZOM · NAD+ · </span><span>KORE · MADRİD · LİPOZOM · EKSOZOM · NAD+ · </span></div>
-      <div class="tick" data-dir="-1"><span>HÜCRESEL BAKIM · PROFESYONEL · </span><span>HÜCRESEL BAKIM · PROFESYONEL · </span></div>
+<!-- 1 · Hero: 3D lipozom alanı + ürün -->
+<section class="hero" aria-label="Açılış">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <img class="hero-fb" src="assets/lab/nad-serum.webp" alt="Playskin NAD+ Peptide Boosting Concentrate Serum" width="810" height="1800">
+  <div class="plus top" aria-hidden="true"><i>+</i><i>+</i><i>+</i><i>+</i><i>+</i></div>
+  <p class="mono hero-tag"><i class="dot"></i>Profesyonel cilt bakımı · Kore & Madrid</p>
+  <h1 class="hero-h">
+    <span class="ln"><span>Hücreden başlayan</span></span>
+    <span class="ln"><span>bakım teknolojisi.</span></span>
+  </h1>
+  <p class="hero-p">Lipozom, peptit ve ışık teknolojileriyle geliştirilen formüller; klinikler, güzellik merkezleri ve distribütörler için.</p>
+  <div class="plus bot" aria-hidden="true"><i>+</i><i>+</i><span class="mono">Keşfetmek için kaydır</span><i>+</i><i>+</i></div>
+</section>
+
+<!-- 2 · Giriş + film kartı -->
+<section class="intro" aria-label="Yaklaşımımız">
+  <p class="mono tag"><i class="dot"></i>Yaklaşımımız</p>
+  <h2 class="h2 split">Bilimi, cildin <br>diliyle anlatıyoruz.</h2>
+  <p class="intro-p">Formüllerimizi biyologlar, eczacılar ve kimyagerler geliştirir. Trendlerle değil, bilimle ilerleriz: aktif bileşeni doğru taşıyıcıyla, doğru ritüelle buluşturan profesyonel bakım.</p>
+  <div class="reel-wrap">
+    <svg class="ribbon" viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 520 C 240 520 260 120 560 140 S 900 640 1120 420 S 1380 60 1500 120"/></svg>
+    <a class="reel" href="red-night.html" data-cur="İzle">
+      <video src="assets/lab/video/led-neon.mp4" poster="assets/lab/video/led-neon-poster.jpg" muted loop playsinline preload="metadata"></video>
+      <span class="reel-t" aria-hidden="true"><span class="a">IŞIK</span><i>▶</i><span class="b">FİLMİ</span></span>
+      <span class="vh">LED Face Mask filmini izle</span>
+    </a>
+  </div>
+</section>
+
+<!-- 3 · Ürün sahnesi (pinned) -->
+<section class="show" id="urunler" aria-label="Öne çıkan ürünler">
+  <div class="show-stage">
+    <p class="mono show-k"><i class="dot"></i>Formül teknolojisi</p>
+    <div class="show-c" aria-hidden="true">
+      <div class="glow"></div>
+      <div class="ring"></div>
+      <div class="orbit"><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </div>
-    <div class="hx-card">
-      <canvas id="reveal" role="img" aria-label="Playskin laboratuvar modeli; kaydırdıkça yüzün üzerinde mavi ışıklı Playskin LED Face Mask beliriyor"></canvas>
+
+    <article class="pane" data-c="#9FB6FF">
+      <img class="prod" src="assets/lab/nad-serum.webp" alt="NAD+ Peptide Boosting Concentrate Serum" width="810" height="1800">
+      <div class="pane-l"><span class="mono idx"><b>01</b> / 04</span><h2 class="pn">NAD<sup>+</sup> Peptide<br>Serum</h2><ul class="chips"><li>NAD+</li><li>Peptit kompleksi</li><li>Beta glukan</li><li>Allantoin</li></ul></div>
+      <div class="pane-r"><p>NAD+, güçlü peptit kompleksi ve bariyer destekleyici aktifleri bir araya getirerek yaşlanma belirtilerine karşı çok yönlü bakım sunar.</p><div class="stat"><b>NAD<sup>+</sup></b><span>Peptit odaklı yenilenme bakımı</span></div><a class="lnk" href="urunler.html">Ürünü incele <i>→</i></a></div>
+    </article>
+
+    <article class="pane" data-c="#FFC86B">
+      <img class="prod" src="assets/lab/vitamin-c.webp" alt="Vitamin C Hexapeptide Serum" width="698" height="1536">
+      <div class="pane-l"><span class="mono idx"><b>02</b> / 04</span><h2 class="pn">Vitamin C<br>Hexapeptide</h2><ul class="chips"><li>%15 C vitamini</li><li>Juveleven™</li><li>Sodyum PCA</li></ul></div>
+      <div class="pane-r"><p>%15 stabilize edilmiş C vitamini içeriğiyle cilde ışıltılı bir görünüm kazandırır, cilt dokusunu ve tonunu iyileştirir.</p><div class="stat"><b data-n="15">%15</b><span>Stabilize C vitamini</span></div><a class="lnk" href="urunler.html">Ürünü incele <i>→</i></a></div>
+    </article>
+
+    <article class="pane" data-c="#E9B9A6">
+      <img class="prod" src="assets/lab/cc-cream.webp" alt="Playskin CC Cream" width="273" height="1367">
+      <div class="pane-l"><span class="mono idx"><b>03</b> / 04</span><h2 class="pn">CC Cream</h2><ul class="chips"><li>Lipozom</li><li>Alfa arbutin</li><li>Hyalüronik asit</li></ul></div>
+      <div class="pane-r"><p>Lipozom teknolojisiyle desteklenen formül, cilt tonunu eşitlemeye ve kusur görünümünü azaltmaya yardımcı olur.</p><div class="stat"><b>Lipozom</b><span>Lipozomal taşıma sistemi</span></div><a class="lnk" href="urunler.html">Ürünü incele <i>→</i></a></div>
+    </article>
+
+    <article class="pane" data-c="#FF9CC8">
+      <img class="prod" src="assets/lab/pink-mist.webp" alt="Mesoclean Pink Cleansing Mist" width="504" height="2048">
+      <div class="pane-l"><span class="mono idx"><b>04</b> / 04</span><h2 class="pn">Pink<br>Cleansing Mist</h2><ul class="chips"><li>Niasinamid</li><li>Glikolik asit</li><li>Multivitamin</li></ul></div>
+      <div class="pane-r"><p>İnatçı makyajı tek adımda temizlerken cildi ferahlatan ve aydınlatan, multivitamin kompleksiyle güçlendirilmiş temizleyici.</p><div class="stat"><b>B·C·E</b><span>Multivitamin kompleksi</span></div><a class="lnk" href="urunler.html">Ürünü incele <i>→</i></a></div>
+    </article>
+
+    <div class="show-prog" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- 4 · Işık teknolojisi -->
+<section class="tech" id="teknoloji" aria-label="Işık teknolojisi">
+  <div class="tech-in">
+    <p class="mono tag"><i class="dot"></i>Işık teknolojisi</p>
+    <h2 class="h2 split">Işığın ritmiyle<br>profesyonel bakım.</h2>
+    <div class="dev">
+      <a class="dcard" href="iletisim.html" data-cur="Teklif">
+        <div class="dmed"><video src="assets/lab/video/led-neon.mp4" poster="assets/lab/led/neon-1.webp" muted loop playsinline preload="none"></video><img src="assets/lab/led/neon-1.webp" alt="Playskin LED Face Mask" loading="lazy"></div>
+        <p class="mono dtag">Cihaz · Kabin & ev</p>
+        <h3><i>→</i> LED Face Mask</h3>
+        <p class="dp">Kırmızı, mavi ve mor ışık dalgalarıyla profesyonel ışık bakımı.</p>
+      </a>
+      <a class="dcard" href="red-night.html" data-cur="Keşfet">
+        <div class="dmed"><video src="assets/lab/video/redlight.mp4" poster="assets/lab/video/redlight-poster.jpg" muted loop playsinline preload="none"></video><img src="assets/lab/video/redlight-poster.jpg" alt="Red Light EMS Eye Therapy" loading="lazy"></div>
+        <p class="mono dtag">Cihaz · Göz çevresi</p>
+        <h3><i>→</i> Red Night</h3>
+        <p class="dp">650 nm kırmızı LED ve 10–1000 Hz EMS ile göz çevresi bakımı.</p>
+      </a>
     </div>
-    <p class="sig hx-sig" aria-hidden="true">Playskin</p>
-    <h1 class="vh">Playskin — Play Your Skin. Profesyonel cilt bakımı.</h1>
-    <div class="hx-label"><p class="cap">PLAYSKIN LAB</p><b>Cilt · Işık · Bilim</b></div>
-    <div class="hx-prog" aria-hidden="true"><i></i></div>
-    <p class="cap hx-cap l">PLAYSKIN · LED FACE MASK</p>
-    <p class="cap hx-cap r">Kaydır ↓</p>
+    <ul class="nums">
+      <li><b><span data-count="650">0</span> nm</b><span>Kırmızı LED dalga boyu</span></li>
+      <li><b>10–<span data-count="1000">0</span> Hz</b><span>EMS frekans aralığı</span></li>
+      <li><b><span data-count="3">0</span></b><span>Işık rengi: kırmızı, mavi, mor</span></li>
+      <li><b>%<span data-count="15">0</span></b><span>Stabilize C vitamini</span></li>
+    </ul>
   </div>
 </section>
 
-<!-- 2 · Manifesto -->
-<section class="mf dark" data-bg="#050813" aria-label="Manifesto">
-  <div class="mf-stage">
-    <canvas class="topo" aria-hidden="true"></canvas>
-    <span class="mf-ic" aria-hidden="true"><i></i></span>
-    <p class="big words">CİLDİ <em>yüzeyden</em> DEĞİL, HÜCREDEN ANLAYAN BİR BAKIM. <em>Kore</em> VE <em>Madrid</em> LABORATUVARLARINDAN KLİNİĞE, KLİNİKTEN <em>eve.</em></p>
+<!-- 4b · Derinlik: kelimeler dağılır, lipozom tüneli -->
+<section class="deep" aria-label="Cildin derinliği">
+  <div class="deep-stage">
+    <canvas id="gl2" aria-hidden="true"></canvas>
+    <div class="halo" aria-hidden="true"></div>
+    <p class="deep-w" aria-label="Cildin derinliğine inen formüller">
+      <span class="r"><span>CİLDİN</span><span>DERİNLİĞİNE</span></span>
+      <span class="r"><span>İNEN</span><span>LİPOZOMAL</span></span>
+      <span class="r"><span>FORMÜLLER</span></span>
+    </p>
+    <p class="mono deep-c">Lipozomal taşıma sistemi · aktifleri hedefe taşır</p>
   </div>
 </section>
 
-<!-- 3 · Galeri -->
-<section class="gal dark" data-bg="#0D1A33" aria-label="Laboratuvar günlüğü">
-  <canvas class="topo" aria-hidden="true"></canvas>
-  <aside class="gal-q q1" data-speed="0.06"><p>Formüllerimizi biyologlar, eczacılar ve kimyagerler geliştirir. <b>Trendlere değil, bilime</b> dayanırız.</p><span class="sig">Playskin Lab</span></aside>
-  <figure class="ph g1" data-speed="-0.16"><div class="im"><img src="assets/katalog/vitalshot-lab.webp" alt="Vital Shot laboratuvar ortamında" loading="lazy"></div><figcaption>VITAL SHOT · KORE LAB</figcaption></figure>
-  <figure class="ph g2" data-speed="0.12"><div class="im"><img src="assets/lab/gallery/derma-model.webp" alt="Derma Calm ile model" loading="lazy"></div><figcaption>DERMA CALM</figcaption></figure>
-  <figure class="ph g3" data-speed="-0.06"><div class="im"><img src="assets/model-teal.webp" alt="Yüzünde dijital tarama çizgileri olan model" loading="lazy"></div><figcaption>CİLT ANALİZİ</figcaption></figure>
-  <figure class="ph g4" data-speed="0.18"><div class="im"><img src="assets/lab/gallery/cc-swing.webp" alt="CC Cream salıncakta" loading="lazy"></div><figcaption>CC CREAM</figcaption></figure>
-  <figure class="ph g5" data-speed="-0.1"><div class="im"><img src="assets/katalog/ampul-lab.webp" alt="Ampul ürünleri laboratuvarda" loading="lazy"></div><figcaption>EXO LINE · MADRİD LAB</figcaption></figure>
-  <figure class="ph g6" data-speed="0.08"><div class="im"><img src="assets/model-water.webp" alt="Su damlaları içinde model" loading="lazy"></div><figcaption>HYALURONİK</figcaption></figure>
-  <aside class="gal-q q2" data-speed="0.04"><p>Cilt bakımı bir rutin değil, <b>bir yolculuk.</b> Nereden başladığın değil, nasıl ilerlediğin önemli.</p><span class="sig">Playskin</span></aside>
-</section>
-
-<!-- 4 · Kabin / Ev -->
-<section class="duo light" data-bg="#E8EEF6" aria-label="Kabin ve ev bakımı">
-  <a class="duo-s l" href="urunler.html">
-    <span class="duo-bg" aria-hidden="true"><img src="assets/katalog/lab-raf.webp" alt="" loading="lazy"></span>
-    <span class="duo-t"><em>Kabin</em><b>BAKIMI</b></span>
-    <span class="duo-d">Klinik ve güzellik merkezleri için profesyonel bakım protokolleri ve ampul serileri.</span>
-    <span class="arr" aria-hidden="true">→</span>
-  </a>
-  <a class="duo-s r" href="urunler.html">
-    <span class="duo-bg" aria-hidden="true"><img src="assets/katalog/evde-bakim.webp" alt="" loading="lazy"></span>
-    <span class="duo-t"><em>Evde</em><b>DEVAM</b></span>
-    <span class="duo-d">Kabin etkisini danışanın evinde sürdüren serum, krem ve temizleyiciler.</span>
-    <span class="arr" aria-hidden="true">→</span>
-  </a>
-  <div class="duo-mid" aria-hidden="true"><img src="assets/nad-duo-cut.webp" alt="" width="430" height="758"></div>
-</section>
-
-<!-- 5 · Film -->
-<section class="fl dark" data-bg="#050813" aria-label="Red Light EMS">
-  <div class="fl-stage">
-    <p class="cap fl-hint">RED NIGHT · TANITIM FİLMİ</p>
-    <div class="fl-v"><video autoplay muted loop playsinline preload="metadata" poster="assets/lab/video/redlight-poster.jpg" aria-label="Playskin Red Light EMS göz bakım cihazı tanıtım videosu"><source src="assets/lab/video/redlight.mp4" type="video/mp4"></video></div>
-    <div class="fl-t"><p class="cap">YENİ · RED LIGHT EMS</p><p class="mid">GÖZ ÇEVRESİNDE <em>ışığın</em> RİTMİ.</p><a class="pill" href="red-night.html">Red Night’ı keşfet →</a></div>
+<!-- 5 · Öne çıkanlar -->
+<section class="work" aria-label="Öne çıkanlar">
+  <div class="work-h">
+    <h2 class="h2 split">Kabinden<br>eve, tek ritüel.</h2>
+    <p class="mono">Profesyonel bakım protokolleri, ev bakımı serileri ve laboratuvar arka planı.</p>
   </div>
+  <div class="grid">
+    <a class="card" href="iletisim.html" data-cur="Keşfet"><div class="cm"><img src="assets/katalog/lab-raf.webp" alt="Playskin profesyonel bakım rafı" loading="lazy"></div><p class="mono">Klinik · Profesyonel</p><h3><i>→</i> Kabin bakımı</h3></a>
+    <a class="card" href="urunler.html" data-cur="Keşfet"><div class="cm"><img src="assets/katalog/evde-bakim.webp" alt="Evde bakım ürünleri" loading="lazy"></div><p class="mono">Ev bakımı · Rutin</p><h3><i>→</i> Evde devam</h3></a>
+    <a class="card" href="laboratuvar.html" data-cur="Keşfet"><div class="cm"><img src="assets/katalog/vitalshot-lab.webp" alt="Vital Shot laboratuvar" loading="lazy"></div><p class="mono">Ar-Ge · Kore laboratuvarı</p><h3><i>→</i> Laboratuvar</h3></a>
+    <a class="card" href="urunler.html" data-cur="Keşfet"><div class="cm"><img src="assets/katalog/nad-serum-lab.webp" alt="NAD+ serum laboratuvar çekimi" loading="lazy"></div><p class="mono">Seri · NAD+ Peptide</p><h3><i>→</i> NAD+ serisi</h3></a>
+    <a class="card" href="urunler.html" data-cur="Keşfet"><div class="cm"><img src="assets/lab/gallery/cc-swing.webp" alt="CC Cream kampanya görseli" loading="lazy"></div><p class="mono">Lipozom · Ton eşitleme</p><h3><i>→</i> CC Cream</h3></a>
+    <a class="card" href="urunler.html" data-cur="Keşfet"><div class="cm"><img src="assets/lab/gallery/derma-splash.webp" alt="Derma Calm" loading="lazy"></div><p class="mono">Hassas cilt · Bariyer</p><h3><i>→</i> Derma Calm</h3></a>
+  </div>
+  <a class="btn light more" href="urunler.html"><i></i>Tüm ürünler</a>
 </section>
 
-<!-- 6 · Koleksiyon -->
-<section class="hof dark" data-bg="#070C1C" aria-labelledby="koleksiyon">
-  <canvas class="topo" aria-hidden="true"></canvas>
-  <div class="hof-head">
-    <h2 id="koleksiyon" class="mid" data-split>KOLEKSİYON <em>2025</em></h2>
-    <p class="body">Kabin ve ev bakımı için geliştirilen serilerden seçkiler. Tüm ürün bilgileri katalogda.</p>
-  </div>
-  <ul class="pgrid">
-    <li><a href="urun.html"><span class="pimg"><img src="assets/p-nad-serum.webp" alt="" loading="lazy"></span><span class="pcap">NAD+ Peptide Serum <i>2025</i></span></a></li>
-    <li><a href="urun.html"><span class="pimg"><img src="assets/p-hydrogel-resilience-cream.webp" alt="" loading="lazy"></span><span class="pcap">Hydrogel Resilience Cream <i>2025</i></span></a></li>
-    <li><a href="urun.html"><span class="pimg"><img src="assets/p-aha-bha.webp" alt="" loading="lazy"></span><span class="pcap">AHA · BHA Peel <i>2025</i></span></a></li>
-    <li><a href="urun.html"><span class="pimg"><img src="assets/p-cc-cream.webp" alt="" loading="lazy"></span><span class="pcap">CC Cream <i>2024</i></span></a></li>
-    <li><a href="urun.html"><span class="pimg"><img src="assets/p-derma-calm.webp" alt="" loading="lazy"></span><span class="pcap">Derma Calm Recovery <i>2024</i></span></a></li>
-    <li><a href="urun.html"><span class="pimg"><img src="assets/p-intense-c-glow-booster-serum.webp" alt="" loading="lazy"></span><span class="pcap">Intense C Glow Booster <i>2024</i></span></a></li>
-    <li><a href="urun.html"><span class="pimg"><img src="assets/p-dna-complex-serum.webp" alt="" loading="lazy"></span><span class="pcap">DNA Complex Serum <i>2024</i></span></a></li>
-    <li><a href="urun.html"><span class="pimg"><img src="assets/p-mesoclean-pink-cleansing-mist.webp" alt="" loading="lazy"></span><span class="pcap">Pink Cleansing Mist <i>2023</i></span></a></li>
+<!-- 6 · B2B -->
+<section class="b2b" aria-label="İş ortaklığı">
+  <svg class="tube" viewBox="0 0 600 600" aria-hidden="true"><defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FF0FF"/><stop offset=".5" stop-color="#2C6BFF"/><stop offset="1" stop-color="#7FF0FF"/></linearGradient></defs><ellipse cx="300" cy="300" rx="230" ry="250" fill="none" stroke="url(#tg)" stroke-width="34" stroke-linecap="round"/></svg>
+  <p class="mono tag"><i class="dot"></i>İş ortaklığı</p>
+  <h2 class="h2 big split">Profesyonelle<br>birlikte büyüyoruz.</h2>
+  <ul class="b2b-l">
+    <li><span class="mono">01</span><h3>Klinikler</h3><p>Kabin sonrası profesyonel bakım serileri ve ampul protokolleri.</p></li>
+    <li><span class="mono">02</span><h3>Güzellik merkezleri</h3><p>Kabin bakımını ev bakımıyla birleştiren rutinler.</p></li>
+    <li><span class="mono">03</span><h3>Distribütörler</h3><p>Bölgesel iş ortaklığı için başvuru ve bilgi.</p></li>
   </ul>
-  <div class="hof-foot"><p class="serif-s">Tüm seriler ve içerikler için <em>ürün kataloğuna</em> göz at.</p><a class="pill" href="urunler.html">Kataloğa git →</a></div>
-</section>
-
-<!-- 7 · LED cihaz -->
-<section class="dev dark" data-bg="#0A0F2A" aria-labelledby="led">
-  <canvas class="topo" aria-hidden="true"></canvas>
-  <span class="beam" aria-hidden="true"></span>
-  <div class="dev-t">
-    <p class="cap">PROFESYONEL CİHAZ · IŞIK RİTÜELİ</p>
-    <h2 id="led" class="huge" data-split>LED <em>Face</em><br>MASK</h2>
-    <p class="body">Kırmızı, mavi ve mor ışık dalgalarıyla profesyonel ışık bakımı. Kabinde ve evde aynı ritüel.</p>
-    <a class="pill" href="iletisim.html">Teklif iste →</a>
-  </div>
-  <figure class="ph k1" data-speed="-0.1"><div class="im"><img src="assets/lab/led/neon-1.webp" alt="Playskin LED Face Mask mavi ışık" loading="lazy"></div></figure>
-  <figure class="ph k2" data-speed="0.12"><div class="im"><img src="assets/lab/led/neon-0.webp" alt="Playskin LED Face Mask mor ışık" loading="lazy"></div></figure>
-  <figure class="ph k3" data-speed="-0.04"><div class="im"><img src="assets/lab/led/story-4.webp" alt="LED Face Mask tutan model" loading="lazy"></div></figure>
-</section>
-
-<!-- 8 · İş ortaklığı -->
-<section class="b2b light" data-bg="#E8EEF6" aria-labelledby="b2b">
-  <svg class="scrib" viewBox="0 0 900 260" aria-hidden="true"><text x="10" y="200">birlikte</text></svg>
-  <div class="b2b-head">
-    <h2 id="b2b" class="mid" data-split>İŞ ORTAKLIĞI <em>&amp;</em><br>KLİNİKLER</h2>
-    <p class="body">Playskin profesyonel bir markadır: klinikler, güzellik merkezleri ve distribütörlerle çalışır. Seriler, kabin protokolleri ve iş ortaklığı için bizimle iletişime geçin.</p>
-  </div>
-  <ul class="b2b-list">
-    <li><span class="n">01</span><h3>Klinikler</h3><p>Kabin sonrası profesyonel bakım serileri ve ampul protokolleri.</p></li>
-    <li><span class="n">02</span><h3>Güzellik merkezleri</h3><p>Kabin bakımını ev bakımıyla birleştiren rutinler.</p></li>
-    <li><span class="n">03</span><h3>Distribütörler</h3><p>Bölgesel iş ortaklığı için başvuru ve bilgi.</p></li>
-  </ul>
-  <div class="b2b-cta"><a class="pill" href="iletisim.html">İş ortağı ol →</a><a class="pill ghost" href="tel:+902163691369">+90 (216) 369-1369</a></div>
-</section>
-
-<!-- 9 · Sosyal -->
-<section class="soc light" data-bg="#E8EEF6" aria-labelledby="sosyal">
-  <h2 id="sosyal" class="mid c" data-split>PLAYSKIN<br><em>dünyası</em></h2>
-  <div class="fan" aria-hidden="true">
-    <img src="assets/lab/gallery/cc-street.webp" alt="" loading="lazy">
-    <img src="assets/lab/gallery/derma-water.webp" alt="" loading="lazy">
-    <img src="assets/lab/gallery/pink-mist-ed.webp" alt="" loading="lazy">
-    <img src="assets/lab/led/story-2.webp" alt="" loading="lazy">
-    <img src="assets/lab/gallery/cc-light.webp" alt="" loading="lazy">
-    <img src="assets/lab/gallery/derma-splash.webp" alt="" loading="lazy">
-    <img src="assets/lab/gallery/vitamin-c-ed.webp" alt="" loading="lazy">
-  </div>
+  <div class="b2b-cta"><a class="btn dark" href="iletisim.html"><i></i>İş ortağı ol</a><a class="btn light" href="tel:+902163691369"><i></i>+90 (216) 369-1369</a></div>
 </section>
 
 </main>
 
-<!-- 10 · Alt bilgi -->
 <footer class="ft">
-  <div class="ft-panel">
-    <canvas class="topo" aria-hidden="true"></canvas>
-    <p class="ft-slogan">PLAY <em>your</em><br>SKIN.</p>
-    <span class="sig ft-sig">Playskin</span>
-    <img class="ft-prod" src="assets/lab/led/neon-1.webp" alt="" aria-hidden="true" loading="lazy">
-    <div class="ft-col ft-l"><p class="cap">SAYFALAR</p><a href="urunler.html">Ürünler</a><a href="red-night.html">Red Night</a><a href="laboratuvar.html">Laboratuvar</a><a href="hakkimizda.html">Hakkımızda</a><a href="lab.html">3D Deneyim</a></div>
-    <div class="ft-col ft-r"><p class="cap">İŞ ORTAKLIĞI</p><a class="pk" href="iletisim.html">Başvuru</a><a href="tel:+902163691369">+90 (216) 369-1369</a><a href="blog.html">Blog</a></div>
-    <div class="ft-bot"><span>© Tüm hakları saklıdır · Slimwell Group</span><a class="pill" href="iletisim.html">İş ortağı ol →</a><span>İçerenköy, İstanbul</span></div>
+  <div class="ft-top">
+    <p class="ft-s">Play <em>your</em> skin.</p>
+    <div class="ft-col"><p class="mono">Sayfalar</p><a href="urunler.html">Ürünler</a><a href="red-night.html">Red Night</a><a href="laboratuvar.html">Laboratuvar</a><a href="hakkimizda.html">Hakkımızda</a><a href="blog.html">Blog</a><a href="lab.html">3D Deneyim</a></div>
+    <div class="ft-col"><p class="mono">İletişim</p><a href="iletisim.html">İş ortaklığı başvurusu</a><a href="tel:+902163691369">+90 (216) 369-1369</a><span>İçerenköy, İstanbul</span></div>
   </div>
+  <p class="ft-word" aria-hidden="true"><span>P</span><span>L</span><span>A</span><span>Y</span><span>S</span><span>K</span><span>I</span><span>N</span></p>
+  <div class="ft-bot mono"><span>© Tüm hakları saklıdır · Slimwell Group</span><a href="#top" class="totop">Başa dön ↑</a></div>
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="assets/ana/ana.js" defer></script>
+<script src="assets/tek/tek.js" defer></script>
+<script type="module" src="assets/tek/gl.js"></script>
 </body>
 </html>
