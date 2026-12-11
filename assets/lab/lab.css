@@ -259,3 +259,15 @@ main{position:relative;z-index:1}
 .dk-ring{position:absolute;left:50%;top:calc(58vh + 7vh);width:140px;height:140px;border-radius:50%;border:3px solid rgba(255,255,255,.95);box-shadow:0 0 0 2px rgba(120,170,215,.35),0 0 40px rgba(255,255,255,.9),inset 0 0 26px rgba(255,255,255,.7);opacity:0;transform:translate(-50%,-50%) scale(.2)}
 .dk-note{position:absolute;left:var(--gutter);bottom:24px;margin:0;font-size:12px;color:var(--ink-2)}
 @media (max-width:760px){ .dk-ring{top:calc(52vh + 4vh)} }
+
+/* Açılış: Red Light EMS tanıtım videosu */
+.hero-video .stick{background:radial-gradient(ellipse at 70% 50%,#F6F5F4 0%,#E7E5E3 70%)}
+.hero-video .hv{position:absolute;right:var(--gutter);top:calc(50% + 28px);width:min(60vw,calc((100svh - 190px) * 16 / 9));height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:28px;background:#DADAD8;box-shadow:0 40px 90px -30px rgba(20,20,22,.35);translate:0 -50%}
+.hero-video .hv-shade{display:none}
+.hero-video .intro{top:56px;bottom:0;right:auto;width:calc(100% - min(60vw,calc((100svh - 190px) * 16 / 9)) - var(--gutter) * 3);justify-content:center;gap:18px}
+.hero-video .display{font-size:clamp(2.4rem,4.7vw,5.2rem)}
+@media (max-width:760px){
+  .hero-video .hv{left:var(--gutter);right:auto;top:max(300px,38svh);bottom:auto;width:calc(100% - var(--gutter) * 2);border-radius:20px;translate:none}
+  .hero-video .intro{top:96px;bottom:auto;right:var(--gutter);width:auto;justify-content:flex-start}
+  .hero-video .display{font-size:clamp(2.6rem,11vw,3.4rem)}
+}

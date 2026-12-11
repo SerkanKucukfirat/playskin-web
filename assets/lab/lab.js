@@ -3,7 +3,7 @@
    çizelgesini sürer; her bölüm sahnenin parametrelerini belirler ve bölümler arasında bu
    parametreler yumuşakça karışır. Sahne kaydırmayla birebir senkron olduğu için yazılar ve
    3D katman arasında kayma (titreme hissi) oluşmaz.
-   Açılış: parlak zeminde dev Pink Mist ve mist püskürmesi.
+   Açılış: Red Light EMS tanıtım videosu.
    Ürünlerin dünyası: Pink Mist → Vitamin C → NAD⁺ → CC Cream, ışık geçişiyle.
    Doku: düşen serum damlası, krem, mist. Formül: lipozom kesiti.
    LED: video kaydırmayla oynar. */
@@ -265,6 +265,8 @@ function S1(p) {
   P.prot = lerp(-12, 0, ease(seg(p, 0.04, 0.72)));
   P.top = mixArr(C.white, C.pinkTop, a); P.bot = mixArr(C.silver, C.pinkBot, a);
   P.glow = 0.3 + 0.3 * a; P.pA = 0.55 + 0.3 * a;
+  // Açılışta tanıtım videosu oynar; ürün katmanı ve püskürme gizli kalır
+  P.pvis = 0; P.spray = 0;
   return P;
 }
 function S2(p) {

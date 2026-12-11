@@ -72,6 +72,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #FF6A
 @keyframes rv{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:none}}
 @keyframes clip{from{clip-path:inset(16% 12% 16% 12% round 64px)}to{clip-path:inset(0 0 0 0 round 32px)}}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition:none !important}.ch,.mi{transform:none}.fade-up{opacity:1;transform:none}}
+@media (max-width:760px){.hkdna{opacity:.38}}
 </style>
 <script src="assets/site.js" defer></script>
 </head>
@@ -121,10 +122,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #FF6A
 <main>
 
 <section data-par="" aria-label="Hakkımızda" style="position: relative; height: max(660px, min(900px, 100vh)); overflow: hidden; background: radial-gradient(ellipse at 72% 55%, #F4F3F2 0%, #E2E0DE 50%, #D2CFCF 100%)">
-<div aria-hidden="true" style="position: absolute; right: 4%; top: 0; height: 100%; aspect-ratio: 813 / 1000; transform: translate(calc(var(--cx, 0) * -16px), calc(var(--cy, 0) * 10px)); transition: transform .9s cubic-bezier(.2,.8,.2,1)">
+<div aria-hidden="true" class="hkdna" style="position: absolute; right: 4%; top: 0; height: 100%; aspect-ratio: 813 / 1000; transform: translate(calc(var(--cx, 0) * -16px), calc(var(--cy, 0) * 10px)); transition: transform .9s cubic-bezier(.2,.8,.2,1)">
 <div class="fade-up" style="position: absolute; inset: 0; animation-duration: 1.8s; animation-delay: .2s">
 <div class="kb" style="position: absolute; inset: 0; overflow: hidden; -webkit-mask-image: radial-gradient(ellipse 60% 70% at 50% 50%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 60% 70% at 50% 50%, #000 55%, transparent 100%)">
-<img src="assets/dna-white.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply">
+<img src="assets/dna/dna-helix.webp" data-dna-video="assets/dna/dna-helix.webm" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
 <div class="band"></div>
 </div>
 </div>
@@ -202,7 +203,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #FF6A
 <div style="max-width: 1440px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
 <div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
 <h2 id="ilke-baslik" style="margin: 0; max-width: 760px; font-weight: 600; font-size: clamp(2.4rem, 4.4vw, 4.4rem); line-height: 1; letter-spacing: -0.045em">Yaklaşımımız yüzeysel değil; <span style="color: #FF8A6B">hücresel düzeydedir.</span></h2>
-<img aria-hidden="true" class="fl" src="assets/dna-crystal.webp" alt="" style="width: 110px; height: auto; opacity: .9">
+<img aria-hidden="true" class="fl" src="assets/dna/dna-helix.webp" data-dna-video="assets/dna/dna-helix.webm" alt="" style="width: 150px; height: auto; opacity: .95">
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 20px">
 <div class="card rv" style="display: flex; flex-direction: column; justify-content: space-between; gap: 60px; min-height: 280px; padding: 30px; border-radius: 28px; background: #1C1C20">
@@ -293,5 +294,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #FF6A
 </footer>
 
 </div>
+<script src="assets/dna/dna.js" defer></script>
 </body>
 </html>
