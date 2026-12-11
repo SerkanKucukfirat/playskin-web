@@ -58,6 +58,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 @keyframes rv{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
 @keyframes clip{from{clip-path:inset(16% 12% 16% 12% round 64px)}to{clip-path:inset(0 0 0 0 round 36px)}}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition:none !important}.ch,.mi{transform:none}.fade-up{opacity:1;transform:none}}
+@media (max-width:980px){.ilform-l{position:static !important}}
 </style>
 <script src="assets/site.js" defer></script>
 </head>
@@ -117,10 +118,10 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 
 <section aria-labelledby="form-baslik" style="padding: 80px 40px 120px">
 <div style="max-width: 1440px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 56px 80px; align-items: start">
-<div class="rv" style="display: flex; flex-direction: column; gap: 22px; position: sticky; top: 120px">
+<div class="rv ilform-l" style="display: flex; flex-direction: column; gap: 22px; position: sticky; top: 120px; background: #ECEAE7">
 <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .24em; color: #C9432A">İLETİŞİM FORMU</p>
 <h2 id="form-baslik" style="margin: 0; font-weight: 600; font-size: clamp(2.4rem, 4.4vw, 4.4rem); line-height: 1; letter-spacing: -0.045em">Detaylı bilgi almak için bize yazın.</h2>
-<img aria-hidden="true" class="fl" src="assets/dna/dna-helix.webp" data-dna-video="assets/dna/dna-helix.webm" alt="" style="width: 150px; height: auto">
+<video aria-hidden="true" autoplay muted loop playsinline preload="metadata" poster="assets/dna/dna-helix-white.jpg" src="assets/dna/dna-helix-white.mp4" style="width: 100%; max-width: 520px; height: auto; margin-top: 8px; mix-blend-mode: multiply; -webkit-mask-image: linear-gradient(to top, transparent, #000 22%); mask-image: linear-gradient(to top, transparent, #000 22%)"></video>
 </div>
 <div class="rv">
 <div data-formbox><div data-if="form">
@@ -182,6 +183,5 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 </footer>
 
 </div>
-<script src="assets/dna/dna.js" defer></script>
 </body>
 </html>
