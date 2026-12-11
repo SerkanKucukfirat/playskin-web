@@ -1,0 +1,75 @@
+/* Playskin · Red Night ürün sayfası — yeni.css üstüne kırmızı ışık katmanı */
+.rn{--pink:#FF2E2E;--pink-2:#FF6A5C;--ink:#0E0A0B;--ink-2:#1A1112}
+html:has(.rn){background:#0E0A0B}
+.rn .pill{box-shadow:0 6px 24px -6px rgba(255,46,46,.7)}
+.rn .pill:hover{box-shadow:0 10px 34px -6px rgba(255,46,46,.95)}
+.rn .pill.ghost{background:transparent;color:inherit;border:1.5px solid currentColor;box-shadow:none}
+.rn .pgrid a:hover{background:rgba(255,46,46,.06)}
+.rn .stroke path{filter:drop-shadow(0 0 22px rgba(255,46,46,.6))}
+
+/* açılış: kırmızı hale + renkli yüz */
+.rn .glow{position:absolute;left:50%;top:50%;width:min(110vw,1300px);aspect-ratio:1;translate:-50% -50%;z-index:1;pointer-events:none;background:radial-gradient(closest-side,rgba(255,40,40,.42),rgba(255,40,40,.12) 45%,transparent 72%);animation:rn-pulse 5s ease-in-out infinite}
+@keyframes rn-pulse{50%{opacity:.6;scale:.92}}
+.rn .tick-wrap{z-index:1}
+.rn .tick:not(.tick-o){color:#F3F1EC}
+.rn .tick-o{-webkit-text-stroke:1.5px rgba(255,80,80,.7)}
+.rn .hero-face{border-radius:4px;box-shadow:0 0 120px -10px rgba(255,40,40,.65)}
+.rn .hero-face img{filter:contrast(1.06) saturate(1.1)}
+.rn .hero-face::after{background:linear-gradient(180deg,transparent 55%,rgba(255,30,30,.35));mix-blend-mode:normal;opacity:1}
+
+/* iki teknoloji */
+.tech{padding:18vh calc(var(--g) + 5vw) 44vh;align-items:start}
+.tech .sp{gap:14px}
+.tech .sp-t{margin:0;flex-direction:row;align-items:baseline;gap:.12em;white-space:nowrap}
+.tech .sp-t b{font-size:clamp(3.6rem,8.6vw,10rem)}
+.tech .sp-t em{font-size:clamp(2.6rem,5.6vw,6.4rem);color:var(--pink);line-height:1}
+.sp-k{margin:0;font-weight:800;font-variation-settings:'wdth' 72;font-size:clamp(1rem,1.6vw,1.5rem);letter-spacing:.02em}
+.tech .cap{opacity:.6}
+.tech .b-l{left:50%;margin-left:-24vw;width:48vw;height:auto;bottom:6vh;mix-blend-mode:multiply;filter:none}
+
+/* çağrı (koyu kampanya) */
+.camp.dark{background:var(--ink);color:var(--cream)}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap}
+.note{margin:0;font-size:10px;letter-spacing:.06em;opacity:.5}
+.camp .k1{width:clamp(200px,24vw,360px);right:24%;top:14vh}
+.camp .k2{width:clamp(180px,20vw,320px);right:var(--g);top:52vh}
+.camp .ph img{box-shadow:0 0 90px -20px rgba(255,40,40,.6)}
+
+/* alt bilgi */
+.rn .ft-prod{height:auto;width:min(36vw,440px);border-radius:14px;background:#fff;padding:8px;filter:drop-shadow(0 0 60px rgba(255,46,46,.45))}
+
+@media (max-width:760px){
+  .tech{padding:14vh var(--g) 34vh}
+  .tech .sp-t b{font-size:clamp(3.4rem,17vw,5rem)}
+  .tech .sp-t em{font-size:clamp(2.4rem,11vw,3.4rem)}
+  .tech .b-l{width:92vw;margin-left:-46vw;right:auto;bottom:4vh}
+  .camp .k1{width:52vw;right:auto;left:var(--g);top:auto;bottom:18vh}
+  .camp .k2{width:44vw;top:auto;bottom:6vh}
+  .rn .ft-prod{width:78vw}
+}
+@media (prefers-reduced-motion:reduce){.rn .glow{animation:none}}
+
+/* film: videonun kendi alt yazısı sol altta, başlık sağ üste */
+.rn .film-t{left:auto;right:var(--g);top:14vh;bottom:auto;align-items:flex-end;text-align:right}
+.rn .film-t .mid{text-shadow:0 2px 30px rgba(0,0,0,.45)}
+
+/* kolaj: yatay kareler için ölçüler */
+.rn .collage{height:165vh}
+.rn .c1{width:clamp(260px,36vw,560px);left:24%;top:24vh}
+.rn .c2{width:clamp(180px,22vw,340px);right:var(--g);top:10vh}
+.rn .c3{width:clamp(200px,26vw,400px);right:6%;top:52vh}
+.rn .c4{width:clamp(120px,12vw,180px);left:var(--g);top:74vh}
+.rn .c5{width:clamp(240px,32vw,500px);left:30%;top:96vh}
+@media (max-width:760px){
+  .rn .collage{height:auto}
+  .rn .c4{grid-column:auto}
+  .rn .film-t{top:auto;bottom:12vh}
+}
+@media (max-width:760px){
+  .rn .c1,.rn .c2,.rn .c3,.rn .c4,.rn .c5{width:auto;left:auto;right:auto;top:auto}
+  .rn .hero-cap-r{display:none}
+}
+@media (max-width:760px){
+  .rn .film-t{left:var(--g);right:var(--g);top:14vh;bottom:auto;align-items:flex-start;text-align:left}
+  .rn .film-t .mid{font-size:clamp(2.4rem,13vw,3.6rem)}
+}

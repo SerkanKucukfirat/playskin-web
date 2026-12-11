@@ -118,7 +118,7 @@
     if (split && bl) {
       const r = split.getBoundingClientRect(), p = Math.max(0, Math.min(1, (vh - r.top) / (vh * 0.85)));
       bl.style.transform = `translate3d(${(1 - p) * -40}vw,0,0) rotate(${(1 - p) * -18}deg)`;
-      br.style.transform = `translate3d(${(1 - p) * 40}vw,0,0) rotate(${(1 - p) * 18}deg)`;
+      if (br) br.style.transform = `translate3d(${(1 - p) * 40}vw,0,0) rotate(${(1 - p) * 18}deg)`;
     }
 
     if (ws.length) {

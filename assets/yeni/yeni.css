@@ -100,8 +100,9 @@ section{position:relative;overflow:hidden}
 /* 5 · film */
 .film{height:100svh;background:#000}
 .film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
-.film-t{position:absolute;left:var(--g);bottom:7vh;z-index:2;color:#fff;display:flex;flex-direction:column;gap:12px}
-.film-t .mid{max-width:9ch}
+.film-t{position:absolute;right:var(--g);top:14vh;z-index:2;color:#fff;display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:12px}
+.film-t .mid{text-shadow:0 2px 30px rgba(0,0,0,.45)}
+.film-t .mid{max-width:none;width:min-content}
 
 /* 6 · ızgara */
 .grid-sec{padding:16vh var(--g) 14vh}
@@ -178,6 +179,8 @@ section{position:relative;overflow:hidden}
   .split{padding-bottom:46vh}
   .b-r{display:none}
   .b-l{left:auto;right:-6vw;height:42vh}
+  .film-t{left:var(--g);align-items:flex-start;text-align:left}
+  .film-t .mid{font-size:clamp(2.4rem,13vw,3.6rem)}
   .pgrid{grid-template-columns:1fr 1fr}
   .pgrid li{translate:none !important}
   .camp{min-height:auto;padding:14vh var(--g) 62vh}
