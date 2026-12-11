@@ -703,13 +703,16 @@ async function initGL() {
   resize();
 
   const vR = new THREE.Vector3(), vU = new THREE.Vector3(), vF = new THREE.Vector3(), vS = new THREE.Vector3(), vW = new THREE.Vector3(), vN = new THREE.Vector3();
+  function darkBg(c, k) { return [0.004 + c[0] * k, 0.004 + c[1] * k, 0.005 + c[2] * k]; }
   function frame(P, t) {
     const idle = reduce ? 0 : 1;
     camera.position.set(P.cam[0], P.cam[1], P.cam[2]);
     camera.lookAt(P.look[0], P.look[1], P.look[2]);
     camera.updateMatrixWorld();
+    // Koyu tema: sahne arka planlarını siyaha çek, renk tonunu hafifçe koru
+    P.top = darkBg(P.top, 0.035); P.bot = darkBg(P.bot, 0.01);
     col(P.top, bgU.uTop.value); col(P.bot, bgU.uBot.value); col(P.acc, bgU.uAcc.value);
-    bgU.uGlow.value = P.glow; bgU.uRays.value = P.rays; bgU.uCaustic.value = P.caustic; bgU.uDark.value = P.dark; bgU.uTime.value = t;
+    bgU.uGlow.value = P.glow * 0.25; bgU.uRays.value = P.rays; bgU.uCaustic.value = P.caustic; bgU.uDark.value = 1; bgU.uTime.value = t;
 
     // Mist püskürmesi: Pink Mist görselinin ağzına ekran koordinatıyla bağlanır
     const e0 = camera.matrixWorld.elements;
