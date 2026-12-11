@@ -153,7 +153,7 @@ const NEEDS = [
   { id: 'isilti', label: 'Işıltı', sub: 'Mat ve yorgun görünüm', color: '#F0569B', steps: [['Temizle', 1392], ['Serum', 1441], ['Nemlendir', 1919], ['Koru', 2784]] },
   { id: 'sakin', label: 'Sakinlik', sub: 'İşlem sonrası hassasiyet', color: '#D9957A', steps: [['Temizle', 1392], ['Onar', 2788], ['Nemlendir', 1919], ['Koru', 1934]] }
 ];
-const EDITORIAL = { 2784: 'assets/lab/gallery/cc-light.webp', 2788: 'assets/lab/gallery/derma-water.webp' };
+const EDITORIAL = { 2784: 'assets/lab/gallery/cc-light.webp', 2788: 'assets/lab/gallery/derma-water.webp', 1396: 'assets/lab/gallery/pink-mist-ed.webp', 2778: 'assets/lab/gallery/nad-serum-ed.webp', 1444: 'assets/lab/gallery/vitamin-c-ed.webp' };
 let PRODUCTS = null;
 let shelfIds = [2784, 1396, 1444, 2778];
 let focusId = 2784;
