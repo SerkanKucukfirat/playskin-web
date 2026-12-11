@@ -1,7 +1,7 @@
 /* Playskin · Play Your Skin — sinematik ana sayfa */
 :root{
-  --white:#0B0B0D; --silver:#3A3B40; --grey:#8E8F96; --ink:#F1EFEC; --ink-2:#A6A6AD; --aha:#6E1022; --aha-rose:#E8869A;
-  --pink:#E8869A; --orange:#E88A1A; --teal:#2C8C9C; --rose:#B9785F;
+  --white:#07070A; --silver:#3A3B40; --grey:#8E8F96; --ink:#F1EFEC; --ink-2:#A6A6AD; 
+  --pink:#FF3D9A; --orange:#E88A1A; --teal:#2C8C9C; --rose:#B9785F;
   --gutter:clamp(16px,4vw,48px);
 }
 *{box-sizing:border-box}

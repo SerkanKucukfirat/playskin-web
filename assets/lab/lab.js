@@ -711,8 +711,10 @@ async function initGL() {
     camera.updateMatrixWorld();
     // Koyu tema: sahne arka planlarını siyaha çek, renk tonunu hafifçe koru
     P.top = darkBg(P.top, 0.035); P.bot = darkBg(P.bot, 0.01);
+    // Neon: renksiz (beyaz/gümüş) ışıkları mor neona çevir, gri sis olmasın
+    if (Math.max(...P.acc) - Math.min(...P.acc) < 0.2) P.acc = [0.61, 0.42, 1.0];
     col(P.top, bgU.uTop.value); col(P.bot, bgU.uBot.value); col(P.acc, bgU.uAcc.value);
-    bgU.uGlow.value = P.glow * 0.25; bgU.uRays.value = P.rays; bgU.uCaustic.value = P.caustic; bgU.uDark.value = 1; bgU.uTime.value = t;
+    bgU.uGlow.value = P.glow * 0.9; bgU.uRays.value = P.rays; bgU.uCaustic.value = P.caustic; bgU.uDark.value = 1; bgU.uTime.value = t;
 
     // Mist püskürmesi: Pink Mist görselinin ağzına ekran koordinatıyla bağlanır
     const e0 = camera.matrixWorld.elements;

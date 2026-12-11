@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&amp;display=swap">
 <style>
 [hidden]{display:none !important}
-body{margin:0;background:#0B0B0D;color:#F1EFEC;font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#07070A;color:#F1EFEC;font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}a:hover{color:inherit}
 a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4px}
 .mask{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .02em .1em 0;margin-bottom:-.1em}
@@ -47,11 +47,11 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 .why{transition:transform .6s cubic-bezier(.2,.8,.2,1),background .5s}
 .why:hover{transform:translateY(-10px);background:#26262B !important}
 .why .wnum{transition:color .4s}
-.why:hover .wnum{color:#E8869A}
+.why:hover .wnum{color:var(--nt)}
 .pil .pimg{transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .pil:hover .pimg{transform:scale(1.07)}
 .btn{transition:background .35s,color .35s}
-.btn:hover{background:#6E1022 !important;color:#F1EFEC !important}
+.btn:hover{background:var(--nbg) !important;color:#F1EFEC !important}
 .logo-sheen{-webkit-mask-image:url(assets/logo-light.png);mask-image:url(assets/logo-light.png);-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;background:linear-gradient(100deg,#8E8E94 20%,#FFFFFF 38%,#B9A6FF 48%,#FF8A6B 56%,#FFFFFF 64%,#8E8E94 80%);background-size:300% 100%;animation:sheen 7s linear infinite}
 @keyframes sheen{from{background-position:100% 0}to{background-position:-200% 0}}
 .menu{animation:menu-in 1s cubic-bezier(.76,0,.24,1) both}
@@ -67,9 +67,10 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 @media (max-width:900px){.labcard{left:40px;right:40px!important;width:auto!important;top:170px!important;bottom:auto!important;height:36%}.labglow{display:none}.labdna{left:auto!important;right:28px;top:140px!important;width:80px!important}}
 </style>
 <script src="assets/site.js" defer></script>
+<link rel="stylesheet" href="assets/neon.css">
 </head>
 <body>
-<div style="background: #0B0B0D; color: #F1EFEC; overflow-x: clip">
+<div style="background: #07070A; color: #F1EFEC; overflow-x: clip">
 
 <div class="ps2-cur" aria-hidden="true" style="transform: translate3d(-100px,-100px,0)"></div>
 <div class="ps2-dot" aria-hidden="true" style="transform: translate3d(-100px,-100px,0)"></div>
@@ -94,12 +95,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 <button type="button" data-act="menu-close" class="ps2-mag" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1.5px solid #ECEAE7; background: transparent; color: #ECEAE7; font: inherit; font-weight: 600; cursor: pointer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"></path></svg>Kapat</button>
 </div>
 <nav aria-label="Ana menü" style="display: flex; flex-direction: column; gap: 2px; font-weight: 500; font-size: clamp(2.4rem, 5.6vw, 5.2rem); line-height: 1.08; letter-spacing: -0.035em">
-<a href="index.html" style="display: flex; align-items: baseline; gap: 20px; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0; color: #E8869A">01</span><span class="mask"><span class="mi" style="animation-delay: .25s">Ana Sayfa</span></span></a>
-<a href="hakkimizda.html" style="display: flex; align-items: baseline; gap: 20px; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0; color: #E8869A">02</span><span class="mask"><span class="mi" style="animation-delay: .32s">Hakkımızda</span></span></a>
-<a href="urunler.html" style="display: flex; align-items: baseline; gap: 20px; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0; color: #E8869A">03</span><span class="mask"><span class="mi" style="animation-delay: .39s">Ürünler</span></span></a>
-<a href="laboratuvar.html" data-act="menu-close" style="display: flex; align-items: baseline; gap: 20px; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0; color: #E8869A">04</span><span class="mask"><span class="mi" style="animation-delay: .46s">Laboratuvarımız</span></span></a>
-<a href="blog.html" style="display: flex; align-items: baseline; gap: 20px; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0; color: #E8869A">05</span><span class="mask"><span class="mi" style="animation-delay: .53s">Blog</span></span></a>
-<a href="iletisim.html" style="display: flex; align-items: baseline; gap: 20px; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0; color: #E8869A">06</span><span class="mask"><span class="mi" style="animation-delay: .6s">İletişim</span></span></a>
+<a href="index.html" style="display: flex; align-items: baseline; gap: 20px; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--nt)">01</span><span class="mask"><span class="mi" style="animation-delay: .25s">Ana Sayfa</span></span></a>
+<a href="hakkimizda.html" style="display: flex; align-items: baseline; gap: 20px; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--nt)">02</span><span class="mask"><span class="mi" style="animation-delay: .32s">Hakkımızda</span></span></a>
+<a href="urunler.html" style="display: flex; align-items: baseline; gap: 20px; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--nt)">03</span><span class="mask"><span class="mi" style="animation-delay: .39s">Ürünler</span></span></a>
+<a href="laboratuvar.html" data-act="menu-close" style="display: flex; align-items: baseline; gap: 20px; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--nt)">04</span><span class="mask"><span class="mi" style="animation-delay: .46s">Laboratuvarımız</span></span></a>
+<a href="blog.html" style="display: flex; align-items: baseline; gap: 20px; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--nt)">05</span><span class="mask"><span class="mi" style="animation-delay: .53s">Blog</span></span></a>
+<a href="iletisim.html" style="display: flex; align-items: baseline; gap: 20px; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--nt)">06</span><span class="mask"><span class="mi" style="animation-delay: .6s">İletişim</span></span></a>
 </nav>
 <div style="margin-top: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 40px; font-size: 14px; font-weight: 500; color: rgba(236,234,231,.8)">
 <a class="hl" href="tel:+902163691369">+90 (216) 369-1369</a>
@@ -124,18 +125,18 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 </div>
 <video aria-hidden="true" autoplay muted loop playsinline preload="metadata" poster="assets/dna/dna-helix-black.jpg" src="assets/dna/dna-helix-black.mp4" style="position: absolute; left: 0; top: 0; height: 100%; width: 56%; object-fit: cover; object-position: 50% 50%; opacity: .55; mix-blend-mode: screen; pointer-events: none; -webkit-mask-image: linear-gradient(to right, #000 60%, transparent), linear-gradient(to top, transparent, #000 18%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, #000 60%, transparent), linear-gradient(to top, transparent, #000 18%); mask-composite: intersect;"></video>
 <div style="position: relative; height: 100%; max-width: 1440px; margin: 0 auto; padding: 130px 40px 48px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
-<p class="fade-up" style="margin: 0; display: inline-flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 600; letter-spacing: .24em; color: #E8869A; animation-delay: .1s"><span aria-hidden="true" style="width: 28px; height: 1.5px; background: currentColor"></span>LABORATUVARIMIZ</p>
+<p class="fade-up" style="margin: 0; display: inline-flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 600; letter-spacing: .24em; color: var(--nt); animation-delay: .1s"><span aria-hidden="true" style="width: 28px; height: 1.5px; background: currentColor"></span>LABORATUVARIMIZ</p>
 <h1 style="margin: 0; max-width: 980px; font-weight: 600; font-size: clamp(3rem, 7vw, 7.6rem); line-height: .94; letter-spacing: -0.05em">
 <span style="display: block"><span class="mask"><span class="ch" style="animation-delay: .2s">Cilt</span></span> <span class="mask"><span class="ch" style="animation-delay: .3s">biliminin</span></span></span>
-<span style="display: block"><span class="mask"><span class="ch" style="animation-delay: .4s">başladığı</span></span> <span class="mask"><span class="ch" style="animation-delay: .5s; color: #E8869A">yer.</span></span></span>
+<span style="display: block"><span class="mask"><span class="ch" style="animation-delay: .4s">başladığı</span></span> <span class="mask"><span class="ch" style="animation-delay: .5s; color: var(--nt)">yer.</span></span></span>
 </h1>
 </div>
 </section>
 
-<section data-sp="880" aria-labelledby="lip-baslik" style="position: relative; height: 1300px; background: #0B0B0D">
+<section data-sp="880" aria-labelledby="lip-baslik" style="position: relative; height: 1300px; background: #07070A">
 <div style="position: sticky; top: 0; height: min(880px, 100vh); overflow: hidden; max-width: 1440px; margin: 0 auto; padding: 0 40px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 24px 64px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 22px">
-<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .24em; color: #E8869A">LİPOZOM TEKNOLOJİSİ</p>
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .24em; color: var(--nt)">LİPOZOM TEKNOLOJİSİ</p>
 <h2 id="lip-baslik" style="margin: 0; font-weight: 600; font-size: clamp(2.4rem, 4.4vw, 4.6rem); line-height: 1; letter-spacing: -0.045em">Aktif içerikleri derinlere taşıyan akıllı sistem.</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.75; color: #8E8E94; opacity: clamp(.35, calc(var(--p, 0) * 4), 1)">Lipozomlar, hücre zarına benzer fosfolipit yapıları sayesinde hem hidrofilik hem de lipofilik aktif bileşenleri kapsülleyebilen gelişmiş taşıyıcı sistemlerdir. Aktif içeriklerin stabilitesinin korunmasına, kontrollü şekilde taşınmasına ve cilt ile biyoyararlanımının desteklenmesine yardımcı olur.</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.75; color: #8E8E94; opacity: clamp(0, calc(var(--p, 0) * 4 - 1.4), 1)">Playskin'in ileri lipozom teknolojisi, aktiflerin yalnızca cilt yüzeyinde kalmasını değil, epidermis ve dermis düzeyindeki bakım mekanizmalarının desteklenmesini hedefler.</p>
@@ -148,9 +149,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 <div style="position: absolute; left: 32%; width: 36%; aspect-ratio: 1; top: calc(6% + var(--p, 0) * 48%); transform: scale(calc(1 - var(--p, 0) * .55))">
 <div class="spin" style="position: absolute; inset: 0; border-radius: 50%; border: 2.4cqw dotted rgba(140,140,148,.9)"></div>
 <div class="spin-r" style="position: absolute; inset: 9%; border-radius: 50%; border: 1.6cqw dotted rgba(255,106,77,.75)"></div>
-<div style="position: absolute; inset: 22%; border-radius: 50%; background: radial-gradient(circle at 38% 34%, #FFFFFF, #D9D7D6 70%)"><span class="fl" style="position: absolute; left: 32%; top: 34%; width: 30%; aspect-ratio: 1; border-radius: 50%; background: #6E1022; animation-duration: 3.5s"></span></div>
+<div style="position: absolute; inset: 22%; border-radius: 50%; background: radial-gradient(circle at 38% 34%, #FFFFFF, #D9D7D6 70%)"><span class="fl" style="position: absolute; left: 32%; top: 34%; width: 30%; aspect-ratio: 1; border-radius: 50%; background: var(--nbg); animation-duration: 3.5s"></span></div>
 </div>
-<span style="position: absolute; left: 2%; top: 4%; padding: 1.4cqw 2.6cqw; border-radius: 999px; background: #6E1022; color: #ECEAE7; font-size: 2.4cqw; font-weight: 500">30–1000 nm</span>
+<span style="position: absolute; left: 2%; top: 4%; padding: 1.4cqw 2.6cqw; border-radius: 999px; background: var(--nbg); color: #ECEAE7; font-size: 2.4cqw; font-weight: 500">30–1000 nm</span>
 </div>
 </div>
 </section>
@@ -170,29 +171,29 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 </div>
 </section>
 
-<section aria-label="İlkelerimiz" style="padding: 120px 40px; background: #0B0B0D">
+<section aria-label="İlkelerimiz" style="padding: 120px 40px; background: #07070A">
 <div style="max-width: 1440px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px">
 <div class="pil clip" style="position: relative; overflow: hidden; min-height: 560px; box-sizing: border-box; padding: 34px; border-radius: 32px; background: #121214; color: #ECEAE7; display: flex; flex-direction: column; justify-content: flex-end">
 <img aria-hidden="true" class="pimg" src="assets/katalog/lab-raf.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; opacity: .75">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18,18,20,0) 30%, rgba(18,18,20,.92) 100%)"></div>
-<div style="position: relative; display: flex; flex-direction: column; gap: 12px"><span style="font-size: 12px; font-weight: 600; letter-spacing: .24em; color: #E8869A">BİLİM</span><h3 style="margin: 0; font-weight: 600; font-size: 30px; line-height: 1.1; letter-spacing: -0.03em">Trendlere değil, bilime dayanır.</h3><p style="margin: 0; font-size: 15px; line-height: 1.65; color: rgba(236,234,231,.8)">Formüllerimizi biyologlar, eczacılar ve kimyagerler geliştirir. Hammadde seçiminden stabilite testlerine kadar her adım sıkı standartlara bağlıdır.</p></div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 12px"><span style="font-size: 12px; font-weight: 600; letter-spacing: .24em; color: var(--nt)">BİLİM</span><h3 style="margin: 0; font-weight: 600; font-size: 30px; line-height: 1.1; letter-spacing: -0.03em">Trendlere değil, bilime dayanır.</h3><p style="margin: 0; font-size: 15px; line-height: 1.65; color: rgba(236,234,231,.8)">Formüllerimizi biyologlar, eczacılar ve kimyagerler geliştirir. Hammadde seçiminden stabilite testlerine kadar her adım sıkı standartlara bağlıdır.</p></div>
 </div>
 <div class="pil clip" style="position: relative; overflow: hidden; min-height: 560px; box-sizing: border-box; padding: 34px; border-radius: 32px; background: radial-gradient(circle at 50% 30%, #222226, #141417 70%); color: #F1EFEC; display: flex; flex-direction: column; justify-content: space-between">
 <video aria-hidden="true" autoplay muted loop playsinline preload="metadata" poster="assets/dna/dna-wave-black.jpg" src="assets/dna/dna-wave-black.mp4" style="width: calc(100% + 68px); max-width: none; height: auto; margin: 10px -34px 0; align-self: center; mix-blend-mode: screen"></video>
-<div style="position: relative; display: flex; flex-direction: column; gap: 12px"><span style="font-size: 12px; font-weight: 600; letter-spacing: .24em; color: #E8869A">ETİK</span><h3 style="margin: 0; font-weight: 600; font-size: 30px; line-height: 1.1; letter-spacing: -0.03em">Hayvan deneyine karşı taahhüdümüz.</h3><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #8E8E94">Ürün geliştirmenin hiçbir aşamasında hayvanlar üzerinde test yapmıyoruz; ileri in-vitro yöntemlere ve dermatologlar eşliğinde yürütülen klinik çalışmalara dayanıyoruz.</p></div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 12px"><span style="font-size: 12px; font-weight: 600; letter-spacing: .24em; color: var(--nt)">ETİK</span><h3 style="margin: 0; font-weight: 600; font-size: 30px; line-height: 1.1; letter-spacing: -0.03em">Hayvan deneyine karşı taahhüdümüz.</h3><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #8E8E94">Ürün geliştirmenin hiçbir aşamasında hayvanlar üzerinde test yapmıyoruz; ileri in-vitro yöntemlere ve dermatologlar eşliğinde yürütülen klinik çalışmalara dayanıyoruz.</p></div>
 </div>
-<div class="pil clip" style="position: relative; overflow: hidden; min-height: 560px; box-sizing: border-box; padding: 34px; border-radius: 32px; background: #6E1022; color: #F1EFEC; display: flex; flex-direction: column; justify-content: space-between">
+<div class="pil clip" style="position: relative; overflow: hidden; min-height: 560px; box-sizing: border-box; padding: 34px; border-radius: 32px; background: var(--nbg); color: #F1EFEC; display: flex; flex-direction: column; justify-content: space-between">
 <div aria-hidden="true" style="position: relative; width: 180px; height: 180px; align-self: center">
 <div class="spin" style="position: absolute; inset: 0; border-radius: 50%; border: 2px dashed rgba(241,239,236,.45); animation-duration: 20s"></div>
 <div class="spin-r" style="position: absolute; inset: 18%; border-radius: 50%; border: 10px solid rgba(241,239,236,.85); border-right-color: transparent; animation-duration: 6s"></div>
-<div style="position: absolute; inset: 40%; border-radius: 50%; background: #6E1022"></div>
+<div style="position: absolute; inset: 40%; border-radius: 50%; background: var(--nbg)"></div>
 </div>
 <div style="position: relative; display: flex; flex-direction: column; gap: 12px"><span style="font-size: 12px; font-weight: 600; letter-spacing: .24em">SÜRDÜRÜLEBİLİRLİK</span><h3 style="margin: 0; font-weight: 600; font-size: 30px; line-height: 1.1; letter-spacing: -0.03em">Hammaddeden ambalaja.</h3><p style="margin: 0; font-size: 15px; line-height: 1.65">Çevre dostu malzemeleri, sorumlu üretimi ve minimum atığı önceliklendiriyoruz. Ambalajlarımız geri dönüştürülebilir şekilde tasarlanır.</p></div>
 </div>
 </div>
 </section>
 
-<section data-sp="760" aria-label="Sonuç" style="position: relative; height: 1000px; background: #0B0B0D">
+<section data-sp="760" aria-label="Sonuç" style="position: relative; height: 1000px; background: #07070A">
 <div style="position: sticky; top: 0; height: min(760px, 100vh); display: flex; flex-direction: column; justify-content: center; gap: 40px; max-width: 1440px; margin: 0 auto; padding: 0 40px; box-sizing: border-box">
 <p style="margin: 0; max-width: 1220px; font-weight: 500; font-size: clamp(2rem, 4.2vw, 4.4rem); line-height: 1.1; letter-spacing: -0.035em">
 <span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 0), 1)">PLAYSKIN,</span>
@@ -201,17 +202,17 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 <span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 3), 1)">teknolojisiyle</span>
 <span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 4), 1)">aktif</span>
 <span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 5), 1)">bileşenleri</span>
-<span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 6), 1); color: #E8869A">cildin</span>
-<span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 7), 1); color: #E8869A">ihtiyaç</span>
-<span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 8), 1); color: #E8869A">duyduğu</span>
-<span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 9), 1); color: #E8869A">noktalara</span>
+<span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 6), 1); color: var(--nt)">cildin</span>
+<span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 7), 1); color: var(--nt)">ihtiyaç</span>
+<span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 8), 1); color: var(--nt)">duyduğu</span>
+<span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 9), 1); color: var(--nt)">noktalara</span>
 <span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 10), 1)">daha</span>
 <span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 11), 1)">etkili</span>
 <span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 12), 1)">şekilde</span>
 <span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 13), 1)">ulaştırmayı</span>
 <span style="opacity: clamp(.12, calc(var(--p, 0) * 18 - 14), 1)">hedefler.</span>
 </p>
-<a class="btn ps2-mag" href="urunler.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 30px; border-radius: 999px; background: #6E1022; color: #ECEAE7; text-decoration: none; font-weight: 600; font-size: 15px; opacity: clamp(0, calc(var(--p, 0) * 4 - 2.6), 1)">Ürünleri keşfet<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn ps2-mag" href="urunler.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 30px; border-radius: 999px; background: var(--nbg); color: #ECEAE7; text-decoration: none; font-weight: 600; font-size: 15px; opacity: clamp(0, calc(var(--p, 0) * 4 - 2.6), 1)">Ürünleri keşfet<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </section>
 
@@ -220,14 +221,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF6A4D;outline-offset:4p
 <footer style="background: #121214; color: #ECEAE7; overflow: hidden; padding: 100px 0 36px">
 <div aria-hidden="true" style="overflow: hidden; margin-bottom: 72px">
 <div class="mq-r" style="display: flex; width: max-content; font-weight: 600; font-size: clamp(3.6rem, 8vw, 8rem); line-height: 1; letter-spacing: -0.05em; white-space: nowrap">
-<div style="display: flex; align-items: center; gap: 48px; padding-right: 48px"><span>Playskin Dünyasına Katılın</span><span style="color: #E8869A">✦</span><span style="color: transparent; -webkit-text-stroke: 1.5px #ECEAE7">Playskin Dünyasına Katılın</span><span style="color: #B9A6FF">✦</span></div>
-<div style="display: flex; align-items: center; gap: 48px; padding-right: 48px"><span>Playskin Dünyasına Katılın</span><span style="color: #E8869A">✦</span><span style="color: transparent; -webkit-text-stroke: 1.5px #ECEAE7">Playskin Dünyasına Katılın</span><span style="color: #B9A6FF">✦</span></div>
+<div style="display: flex; align-items: center; gap: 48px; padding-right: 48px"><span>Playskin Dünyasına Katılın</span><span style="color: var(--nt)">✦</span><span style="color: transparent; -webkit-text-stroke: 1.5px #ECEAE7">Playskin Dünyasına Katılın</span><span style="color: #B9A6FF">✦</span></div>
+<div style="display: flex; align-items: center; gap: 48px; padding-right: 48px"><span>Playskin Dünyasına Katılın</span><span style="color: var(--nt)">✦</span><span style="color: transparent; -webkit-text-stroke: 1.5px #ECEAE7">Playskin Dünyasına Katılın</span><span style="color: #B9A6FF">✦</span></div>
 </div>
 </div>
 <div style="max-width: 1440px; margin: 0 auto; padding: 0 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 64px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding-top: 40px; border-top: 1px solid rgba(236,234,231,.16)">
 <p style="margin: 0; max-width: 640px; font-weight: 500; font-size: clamp(1.5rem, 2.4vw, 2.2rem); line-height: 1.15; letter-spacing: -0.03em">Detaylı bilgi almak için bizimle iletişime geçebilirsiniz.</p>
-<a class="btn ps2-mag" href="iletisim.html" style="display: inline-flex; align-items: center; gap: 12px; min-height: 60px; padding: 0 32px; border-radius: 999px; background: #6E1022; color: #F1EFEC; text-decoration: none; font-weight: 600; font-size: 17px">Bize ulaşın</a>
+<a class="btn ps2-mag" href="iletisim.html" style="display: inline-flex; align-items: center; gap: 12px; min-height: 60px; padding: 0 32px; border-radius: 999px; background: var(--nbg); color: #F1EFEC; text-decoration: none; font-weight: 600; font-size: 17px">Bize ulaşın</a>
 </div>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px 40px; font-size: 14px; font-weight: 500">
 <nav aria-label="Alt menü" style="display: flex; flex-wrap: wrap; gap: 12px 32px"><a class="hl" href="urunler.html">Ürünler</a><a class="hl" href="blog.html">Blog</a><a class="hl" href="iletisim.html">İletişim</a><a class="hl" href="#">Politikalarımız</a></nav>

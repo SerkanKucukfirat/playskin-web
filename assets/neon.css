@@ -1,0 +1,31 @@
+/* Playskin neon katmanı: koyu zemin üstünde ışık hüzmeleri, parlayan vurgular */
+:root{
+  --n-pink:#FF3D9A; --n-orange:#FF8A3D; --n-violet:#9B6BFF; --n-cyan:#3DD9FF;
+  --nt:#FF5FAE;
+  --nbg:linear-gradient(120deg,#FF3D9A 0%,#FF6A5C 55%,#FF8A3D 100%);
+}
+html{background:#07070A}
+/* ortam ışığı: tüm sayfanın üstünde, screen karışımla */
+body::after{content:"";position:fixed;inset:-10%;z-index:40;pointer-events:none;mix-blend-mode:screen;opacity:.9;
+  background:
+    radial-gradient(38% 30% at 8% 6%,rgba(255,61,154,.20),transparent 70%),
+    radial-gradient(34% 34% at 96% 92%,rgba(155,107,255,.22),transparent 70%),
+    radial-gradient(26% 22% at 92% 12%,rgba(255,138,61,.10),transparent 70%),
+    linear-gradient(115deg,transparent 30%,rgba(255,61,154,.10) 41%,rgba(255,180,220,.16) 43%,rgba(155,107,255,.10) 45%,transparent 56%);
+  animation:nDrift 18s ease-in-out infinite alternate}
+@keyframes nDrift{from{transform:translate3d(-2%,-1%,0)}to{transform:translate3d(2%,1.5%,0)}}
+/* neon dolgu: butonlar, rozetler, vurgu kartları */
+[style*="var(--nbg)"]{box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 10px 40px -8px rgba(255,61,154,.55),0 0 60px -10px rgba(255,138,61,.45);color:#fff}
+a[style*="var(--nbg)"],button[style*="var(--nbg)"]{transition:box-shadow .35s,transform .35s}
+a[style*="var(--nbg)"]:hover,button[style*="var(--nbg)"]:hover{box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,0 14px 60px -6px rgba(255,61,154,.8),0 0 90px -6px rgba(255,138,61,.6);transform:translateY(-2px)}
+[style*="var(--nbg)"] *{color:#fff !important;text-shadow:none !important}
+[style*="var(--nbg)"] [style*="border"]{border-color:rgba(255,255,255,.55) !important}
+/* neon yazı */
+[style*="color: var(--nt)"],[style*="color:var(--nt)"]{text-shadow:0 0 18px rgba(255,61,154,.55),0 0 42px rgba(255,61,154,.25)}
+/* cam kartlar */
+[style*="background: #161619"],[style*="background: #1C1C21"],[style*="background:#161619"],[style*="background:#1C1C21"]{
+  background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02)) !important;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 30px 80px -40px rgba(0,0,0,.8);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+a[style*="background: #161619"]:hover,a[style*="background: #1C1C21"]:hover{box-shadow:inset 0 0 0 1px rgba(255,61,154,.45),0 0 50px -10px rgba(255,61,154,.5)}
+@media (prefers-reduced-motion:reduce){body::after{animation:none}}
