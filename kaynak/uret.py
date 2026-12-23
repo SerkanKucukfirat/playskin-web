@@ -70,10 +70,19 @@ def kapanis(k,soz,alt,href):return f'<section class="son2" aria-label="{e(soz.ca
 from urllib.parse import quote
 kart=lambda u,k='',h='h3':f'<a href="{k}urun/{u["slug"]}.html"><span class="kab2"><img src="{k}assets/urun/{u["slug"]}-k.webp" alt="" width="560" height="560" loading="lazy"></span><{h}>{e(u["ad"])}</{h}><p>{e(u["kat"])}</p></a>'
 
+# kaydırmalı ürün şeridi: ilk başta verilenler, sonra her kategoriden sırayla birer ürün
+def cesit(L,n,ilk=(),haric=()):
+    haric=set(haric)|{u['slug'] for u in ilk};gr=[[u for u in L if u['kat']==ad and u['slug'] not in haric] for _,ad in KAT]
+    sira=[g[i] for i in range(max(map(len,gr))) for g in gr if i<len(g)]
+    return (list(ilk)+sira)[:n]
+def slider(L,k,href,yazi):return f'<section class="urun-serit" aria-labelledby="diger"><div class="bas"><h2 class="h" id="diger">Diğer ürünler</h2><div class="sag"><a class="dg s" href="{k}{href}"><span>{yazi}</span></a><div class="oklar" hidden><button type="button" aria-label="Önceki ürünler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="Sonraki ürünler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div></div><ul class="serit" tabindex="0" aria-label="Diğer ürünler">{"".join("<li>"+kart(u,k)+"</li>" for u in L)}</ul></section>'
+VIT={'nad-peptide-boosting-concentrate-serum','vitamin-c-hexapeptide-serum','cc-cream','mesoclean-pink-cleansing-mist'}
+
 # elle yazılan sayfalar
 for f in sorted((K/'sayfalar').glob('*.html')):
     s=f.read_text();m=dict(re.findall(r'^(?:<!-- )?(\w+): (.*?)(?: -->)?$',s[:s.index('-->')+3],flags=re.M))
     ic=s[s.index('-->')+3:]
+    if f.name=='index.html':assert '<!-- slider -->' in ic;ic=ic.replace('<!-- slider -->',slider(cesit(U,18,haric=VIT),'','urunler.html','Tüm ürünler'))
     if f.name=='iletisim.html':ic=ic.replace('</main>',kapanis('','ARAYIN','+90 (216) 369-1369','tel:+902163691369'))
     sayfa(f.name,m['baslik'],m['aciklama'],ic,m['js'],m.get('film',''))
 
@@ -93,7 +102,7 @@ sayfa('urunler.html','Ürünler: 69 profesyonel bakım ürünü | Playskin','Lip
 {kapanis('','BİLGİ AL','Ürünler ve iş ortaklığı için size dönelim.','iletisim.html')}''')
 for i,u in enumerate(sirali):
     n=u['ad'];k='../'
-    ayni=[x for x in sirali if x['kat']==u['kat'] and x is not u];j=[x['slug'] for x in sirali if x['kat']==u['kat']].index(u['slug']);ayni=(ayni[j:]+ayni[:j])[:4]
+    ayni=[x for x in sirali if x['kat']==u['kat'] and x is not u];j=[x['slug'] for x in sirali if x['kat']==u['kat']].index(u['slug']);ayni=(ayni[j:]+ayni[:j])[:6]
     P=lambda L:''.join(f'<p{" class=bas" if len(s)<45 and s[-1] not in ".!" else ""}>{e(s)}</p>' for s in L)
     b=[]
     if u['bilgi'] or len(u['ozet'])>1 or u['tip']:b.append(f'<section class="iki"><h2 class="h">Ürün hakkında</h2><div class="metin">{P(u["ozet"][1:]+u["bilgi"])}'+(f'<p><strong>Cilt tipi:</strong> {e(u["tip"])}</p>' if u['tip'] else '')+'</div></section>')
@@ -106,7 +115,7 @@ for i,u in enumerate(sirali):
         ad=u['kullanim'] if len(u['kullanim'])>1 else re.split(r'(?<=[a-zçğıöşü]\.)\s+(?=[A-ZÇĞİÖŞÜ])',u['kullanim'][0])
         b.append(f'<section class="iki" id="kullanim" style="scroll-margin-top:90px"><h2 class="h">Uygulama şekli</h2><ol class="adim">{"".join(f"<li><span>{e(s)}</span></li>" for s in ad)}</ol></section>')
     if u['son']:b.append(f'<section class="iki"><span></span><div class="metin">{P(u["son"])}</div></section>')
-    b.append(f'<section><div class="bas ustbilgi"><h2 class="h k">{e(u["kat"])}</h2><p><a class="dg s" href="../urunler.html#{KID[u["kat"]]}"><span>Kategorinin tamamı</span></a></p></div><ul class="izgara" style="margin-top:34px">{"".join("<li>"+kart(x,k)+"</li>" for x in ayni)}</ul></section>')
+    b.append(slider(cesit(sirali,14,ayni,[u['slug']]),k,'urunler.html#'+KID[u['kat']],'Kategorinin tamamı'))
     bilgi='iletisim.html?konu='+quote(n)
     sayfa(f'urun/{u["slug"]}.html',f'{n} | Playskin',u['kisa'],f'''<main>
 <section class="vitrin uv"><div class="isik"><img src="../assets/urun/{u['slug']}.webp" alt="{e(n)}" width="1000" height="1000"></div>
@@ -163,7 +172,7 @@ for eski,kid,baslik in TIP:
         elif ad:ad[-1][3].append(s)
         else:giris.append(s)
     lis.append(f'<li><a href="#{kid}">{baslik}<small>{len(ad)} adım</small></a></li>')
-    bol.append(f'<section class="rutin" id="{kid}"><div class="ustbilgi"><h2 class="h">{baslik}</h2></div><div class="metin iki-p" style="margin-top:28px">{"".join(f"<p>{e(s)}</p>" for s in giris)}</div><ol class="serit" tabindex="0" aria-label="{baslik} rutini">{"".join(f"""<li><a href="urun/{s}.html"><span class="kab2"><img src="assets/urun/{s}-k.webp" alt="" width="560" height="560" loading="lazy"></span><b>{n+1}. {e(t)}</b><h3>{e(a)}</h3></a>{"".join(f"<p>{e(x)}</p>" for x in p)}</li>""" for n,(t,s,a,p) in enumerate(ad))}</ol></section>')
+    bol.append(f'<section class="rutin" id="{kid}"><div class="iki tip-ust"><h2 class="h">{baslik}</h2><p>{e(" ".join(giris)).replace("dokusununun","dokusunun")}</p></div><ol class="serit" tabindex="0" aria-label="{baslik} rutini">{"".join(f"""<li><a href="urun/{s}.html"><span class="kab2"><img src="assets/urun/{s}-k.webp" alt="" width="560" height="560" loading="lazy"></span><b>{n+1}. {e(t)}</b><h3>{e(a)}</h3></a>{"".join(f"<p>{e(x)}</p>" for x in p)}</li>""" for n,(t,s,a,p) in enumerate(ad))}</ol></section>')
 sayfa('cilt-tipleri.html','Cilt tipine göre bakım rutinleri | Playskin','Yağlı, kuru, karma, hiperpigmente ve olgun ciltler için Playskin ürünleriyle adım adım bakım rutinleri.',f'''<main>
 <section class="vitrin uv bv"><h1 class="dev c"><span>CİLDİNİ</span><span>TANI.</span></h1><div class="isik"><img src="assets/yazi/cilt-tipinizi-nasil-anlarsiniz-cilt-tipleri-ve-ozellikleri.webp" alt="" width="1200" height="1131"></div><div class="alt"><p>Beş cilt tipi için, Playskin ürünleriyle adım adım bakım.</p><a class="dg" href="#icerik">Cilt tipini seç</a></div></section>
 <div class="panel" id="icerik"><section><h2 class="h k">Bugün cildin neye ihtiyaç duyuyor?</h2><ul class="tipler" style="margin-top:34px">{''.join(lis)}</ul></section>{''.join(bol)}</div>

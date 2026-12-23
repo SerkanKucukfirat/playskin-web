@@ -23,3 +23,14 @@ addEventListener('scroll',renk,{passive:true});addEventListener('resize',renk);r
 document.addEventListener('click',e=>{const a=e.target.closest?.('a[href^="#"]'),h=a&&document.getElementById(a.getAttribute('href').slice(1));if(!h||!lenis||e.ctrlKey||e.metaKey||e.shiftKey)return;
   e.preventDefault();history.pushState(null,'',a.hash);const y=a.classList.contains('atla')||h.id!='ust'?h.getBoundingClientRect().top+scrollY-(parseFloat(getComputedStyle(h).scrollMarginTop)||0):0;
   lenis.scrollTo(y,{force:true,immediate:a.classList.contains('atla')});h.tabIndex<0&&!h.hasAttribute('tabindex')&&h.setAttribute('tabindex','-1');h.focus({preventScroll:true})});
+
+// Ürün şeridi: ok düğmeleri ve fareyle sürükleme. Dokunmatikte tarayıcının kendi kaydırması çalışır.
+$$('.urun-serit').forEach(b=>{const s=$('.serit',b),o=$('.oklar',b),[g,i]=$$('button',o);let x0=null,s0=0,sur=false;
+  const du=()=>{const son=s.scrollWidth-s.clientWidth;o.hidden=son<4;g.disabled=s.scrollLeft<4;i.disabled=s.scrollLeft>son-4};
+  const git=y=>{const li=s.children,ad=li[1].offsetLeft-li[0].offsetLeft;s.scrollBy({left:y*ad*Math.max(1,Math.floor(s.clientWidth/ad)-1),behavior:az?'auto':'smooth'})};
+  g.addEventListener('click',()=>git(-1));i.addEventListener('click',()=>git(1));s.addEventListener('scroll',du,{passive:true});addEventListener('resize',du);du();
+  s.addEventListener('dragstart',e=>e.preventDefault());
+  s.addEventListener('pointerdown',e=>{sur=false;if(e.pointerType=='mouse'&&!e.button){x0=e.clientX;s0=s.scrollLeft}});
+  addEventListener('pointermove',e=>{if(x0===null)return;const d=e.clientX-x0;if(!sur&&Math.abs(d)>6){sur=true;s.classList.add('suruklenir')}if(sur)s.scrollLeft=s0-d});
+  const bit=()=>{if(x0===null)return;x0=null;s.classList.remove('suruklenir');if(sur){const ad=s.children[1].offsetLeft-s.children[0].offsetLeft;s.scrollTo({left:(s.scrollLeft>s0?Math.ceil:Math.floor)(s.scrollLeft/ad-(s.scrollLeft>s0?.15:-.15))*ad,behavior:az?'auto':'smooth'})}};addEventListener('pointerup',bit);addEventListener('pointercancel',bit);
+  s.addEventListener('click',e=>{if(sur){e.preventDefault();sur=false}},true)});

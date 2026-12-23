@@ -1,4 +1,4 @@
-import{c as ka,e as Vl,f as Va,g as Gl}from"./ortak-NZLEAIBE.js";/**
+import{c as ka,e as Vl,f as Va,g as Gl}from"./ortak-RNAISARV.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT

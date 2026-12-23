@@ -61,7 +61,6 @@ ol.adim{list-style:none;margin:0;padding:0;counter-reset:a;display:grid;gap:14px
 /* cilt tipleri */
 .tipler a{display:flex;justify-content:space-between;align-items:center;gap:24px;text-decoration:none;border-top:1px solid #c5c9d5;padding:22px 0;font-weight:300;font-size:clamp(1.4rem,2.5vw,2.4rem);line-height:1.15;letter-spacing:-.025em}.tipler li:last-child a{border-bottom:1px solid #c5c9d5}.tipler a:hover{color:var(--koz)}.tipler small{font-size:17px;letter-spacing:0;font-weight:500;white-space:nowrap}
 .rutin{scroll-margin-top:96px}.serit{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(250px,25vw,350px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--kn);margin:36px calc(var(--kn)*-1) 0;padding:0 var(--kn) 18px;list-style:none}.serit>li{scroll-snap-align:start;min-width:0}.serit a{text-decoration:none;display:block}.serit h3{font-size:1.25rem;font-weight:600;line-height:1.2;margin:14px 0 6px}.serit b{display:block;font-weight:500;color:var(--koz);margin-top:14px}.serit b+h3{margin-top:2px}.serit p{font-size:15.5px;color:#3f4352}
-.metin.iki-p{grid-template-columns:1fr 1fr;max-width:none;gap:18px clamp(28px,5vw,90px)}
 
 /* iletişim */
 .yv2 .alt{flex-wrap:wrap}.yv2 .bilgiler{display:flex;flex-wrap:wrap;gap:14px clamp(24px,4vw,64px);font-size:clamp(1.05rem,1.25vw,1.2rem)}.yv2 .bilgiler a{padding:8px 0}
@@ -90,7 +89,7 @@ address{font-style:normal}
 
   .canli .yan,.canli .yan.sag{left:var(--kn);right:var(--kn);width:auto;top:auto;bottom:26px;transform:none;gap:10px}.canli .kose{max-width:none}.kose.uzun p{font-size:1rem}.etiket{gap:6px;font-size:1rem}
   .siseler{gap:1vw;padding-bottom:25vh}.siseler img{height:calc(var(--b)*.62vh)}.vitrin>.dev{top:36%}.vitrin .alt{flex-direction:column;align-items:flex-start;gap:14px;padding-bottom:26px}
-  .ustbilgi,.iki,.foto-yazi,.metin.iki-p{grid-template-columns:minmax(0,1fr)}.foto-yazi.ters>:first-child{order:0}.izgara{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
+  .ustbilgi,.iki,.foto-yazi{grid-template-columns:minmax(0,1fr)}.foto-yazi.ters>:first-child{order:0}.izgara{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
   .suz{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--kn)*-1);padding:4px var(--kn)}.suz button{flex:none}
   .uv{height:auto;min-height:100svh;position:relative}.uv .isik{position:relative;right:auto;top:auto;translate:none;width:min(74vw,42vh);margin:92px auto 0;transform:none;border-radius:26px}.uv{align-content:start}.uv .yaz{padding:30px var(--kn) 56px;gap:16px;transform:none}.uv h1:not(.dev){font-size:clamp(1.9rem,8.4vw,2.4rem);max-width:none}.uv .oz{max-width:none}
   .yv h1:not(.dev){font-size:clamp(1.7rem,7.4vw,2.2rem)}.bv{display:grid}.bv .isik{position:absolute;margin:0;right:50%;top:47%;translate:50% 0;transform:translateY(-50%);width:78vw}.bv>.dev{top:20%}
@@ -152,3 +151,8 @@ address{font-style:normal}
 @media(max-width:760px){:root{--b1:min(10.4vw,3.4rem)}}
 .foto-yazi .tekfoto.yatay{aspect-ratio:4/3}
 .is .tipler li{padding:0;border:0}.is .tipler a{padding:20px 0}.is .tipler small{display:block;color:#4d5160}.tip-not{max-width:34ch;text-wrap:balance;margin:18px 0 26px;font-size:clamp(1.05rem,1.25vw,1.25rem);line-height:1.5;color:#3f4352}
+.tip-ust p{margin:0;max-width:68ch;font-size:clamp(1.1rem,1.4vw,1.45rem);line-height:1.55;text-wrap:pretty}
+.urun-serit{margin-top:clamp(80px,10vw,160px)}.urun-serit .bas,.urun-serit .sag,.oklar{display:flex;align-items:center;gap:12px}.urun-serit .bas{justify-content:space-between;flex-wrap:wrap;gap:20px}.oklar[hidden]{display:none}
+.oklar button{width:48px;height:48px;border-radius:50%;border:1.5px solid #0b0d14;background:none;color:#0b0d14;display:grid;place-items:center;cursor:pointer;padding:0}.oklar button:hover:not(:disabled){background:var(--koz);border-color:var(--koz);color:#fff}.oklar button:disabled{opacity:.3;cursor:default}.oklar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.urun-serit .serit{scrollbar-width:none;cursor:grab;user-select:none}.urun-serit .serit::-webkit-scrollbar{display:none}.serit.suruklenir{cursor:grabbing}@media(hover:hover) and (pointer:fine){.urun-serit .serit{scroll-snap-type:none}}.serit.suruklenir a{cursor:grabbing}
+@media(max-width:760px){.urun-serit .oklar{display:none}.urun-serit .serit{grid-auto-columns:58vw}}
