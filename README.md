@@ -6,7 +6,9 @@ Playskin için hazırlanan yeni, animasyonlu web sitesi. Düz HTML, CSS ve tek b
 
 | Dosya | Sayfa |
 |---|---|
-| `index.html` | Ana sayfa: "Play Your Skin" sinematik laboratuvar deneyimi (`assets/lab/`) |
+| `index.html` | Ana sayfa: 3B Red Night cihazı etrafında kurulan kaydırmalı akış (`assets/red/`) |
+| `red-night.html` | Red Night ürün sayfası |
+| `lab.html` | "3D deneyim": önceki laboratuvar ana sayfası (`assets/lab/`) |
 | `klasik.html` | Önceki ana sayfa (WebGL krom molekül sahnesi, ürün galerisi, lipozom bölümü) |
 | `hakkimizda.html` | Hakkımızda |
 | `urunler.html` | Ürünler (kategori filtresiyle 69 ürün, 24’er gösterim) |
@@ -15,7 +17,7 @@ Playskin için hazırlanan yeni, animasyonlu web sitesi. Düz HTML, CSS ve tek b
 | `blog.html` | Blog listesi |
 | `iletisim.html` | İletişim formu ve adres |
 
-Görseller ve logo `assets/` klasöründedir. Ortak davranışlar (imleç, mıknatıslı butonlar, kaydırma efektleri, menü, formlar, ürün filtresi, WebGL) `assets/site.js` içindedir. Yazı tipi Poppins, Google Fonts üzerinden yüklenir.
+Görseller ve logo `assets/` klasöründedir. Ortak davranışlar (imleç, mıknatıslı butonlar, kaydırma efektleri, menü, formlar, ürün filtresi, WebGL) `assets/site.js` içindedir. Yazı tipi Urbanist (SIL OFL), `assets/red/font/` içinden yüklenir. Alt sayfaların renkleri `assets/neon.css` içindedir.
 
 ## Yerelde açmak
 
@@ -37,7 +39,20 @@ Site GitHub Pages ile yayınlanır: **Settings → Pages → Source: Deploy from
 - Görseller katalog PDF'inden alındı. 11 görsel katalog PSD'lerinden yüksek çözünürlüklü sürümle değiştirildi (aha-bha, cica-shield, cover-clean, derma-calm, eye-complex, hiq-box, hydrogel-cream, lab-robot, nad-cream, nad-serum, early-booster sheet mask). Diğerlerinin katalogdaki karşılığı farklı sahne veya ambalaj olduğundan değiştirilmedi.
 - Laboratuvar sayfasındaki "Bilim, Etik, Sürdürülebilirlik" metinleri onay bekliyor.
 
-## Ana sayfa deneyimi (`assets/lab/`)
+## Ana sayfa (`assets/red/`)
+
+Kaynak `kaynak/red-night/`: `cihaz.js` 3B modeli fotoğraflardan alınan ölçülerle kurar, `ana.js` kaydırma akışını yönetir. Derlemek için:
+
+```bash
+npm i --no-save three@0.188.0 lenis esbuild
+npx esbuild kaynak/red-night/ana.js --bundle --minify --format=iife --target=es2020 --legal-comments=inline --outfile=assets/red/ana.js
+```
+
+- Cihazın ışığı kırmızıdır (650 nm). Mavi yalnızca ortam ışığı ve EMS çizgilerinde kullanılır.
+- Model fotoğraflara göre yapılmıştır, üretici CAD dosyası değildir.
+- WebGL yoksa veya hareket azaltma açıksa sayfa durağan sürümle açılır.
+
+## 3D deneyim sayfası (`lab.html`, `assets/lab/`)
 
 Tek bir three.js (r160, jsDelivr) sahnesi sayfa boyunca yaşar; kaydırma gecikmesiz bir zaman çizelgesini sürer (`lab.js`).
 

@@ -73,3 +73,8 @@ html:has(.rn){background:#0E0A0B}
   .rn .film-t{left:var(--g);right:var(--g);top:14vh;bottom:auto;align-items:flex-start;text-align:left}
   .rn .film-t .mid{font-size:clamp(2.4rem,13vw,3.6rem)}
 }
+
+/* yeni yazı düzeni: Urbanist */
+em{font-style:normal;font-weight:300}
+.big,.mid,.huge,.sp-t b,.ft-slogan{letter-spacing:-.03em;line-height:.92}
+.pill{border-radius:99px;min-height:44px;padding:0 20px;font-size:15px;font-weight:600;letter-spacing:0;text-transform:none}
