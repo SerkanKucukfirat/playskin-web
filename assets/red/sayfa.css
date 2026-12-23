@@ -112,3 +112,25 @@ address{font-style:normal}
 .bv>.dev.c{padding-block:.16em}
 .siseler{pointer-events:none}.vitrin .alt{position:relative;z-index:2}
 [tabindex="-1"]:focus{outline:none}
+/* Büyük başlıklar nesnenin arkasında kalmaz: yazı solda, nesne sağda; dar ekranda yazı üstte */
+.canli [data-film=lab] .geri,.canli [data-film=biz] .geri{z-index:3}
+.canli [data-film=lab] .geri .dev.c,.canli [data-film=biz] .geri .dev.c{justify-content:flex-start;padding-top:18vh;font-size:min(8.6vw,17vh);line-height:1;background-image:linear-gradient(100deg,#ff3a2a,#ffb3a8 55vw)}
+.canli [data-film=lab] .geri .dev.c.b9,.canli [data-film=biz] .geri .dev.c.b9{font-size:min(5.7vw,13vh)}
+.canli .acilis .geri .dev.c.b9{justify-content:center!important;padding-block:0!important}
+.canli [data-film] .geri .dev.c.m{background-image:linear-gradient(100deg,#4a74ff,#b7c8ff 55vw)}
+.canli [data-film=lab] .dev.c .ara,.canli [data-film=biz] .dev.c .ara{text-align:left}
+.dev .by{color:#fff}
+@media(min-width:761px){
+  .bv .isik{right:var(--kn);translate:none;width:min(39vw,62vh)}
+  .vitrin.bv>.dev{text-align:left;padding-left:var(--kn);font-size:min(19vw,44vh)}.vitrin.bv>.dev.c{display:block;font-size:min(12.4vw,27vh);line-height:.98}
+  .vitrin:not(.bv)>.dev:not(.c){font-size:min(14.5vw,28vh);top:27%}.siseler img{height:calc(var(--b)*.72vh)}
+}
+@media(max-width:760px){
+  .canli [data-film=lab] .geri .dev.c,.canli [data-film=biz] .geri .dev.c{font-size:13vw;padding:96px var(--kn) 0}
+  .canli [data-film=lab] .geri .dev.c.b9,.canli [data-film=biz] .geri .dev.c.b9{font-size:10.4vw}
+  .canli .acilis .geri .dev.c.b9{justify-content:flex-start!important;padding-top:96px!important}
+  .vitrin:not(.bv)>.dev:not(.c){top:20%}
+}
+.canli .ust:not(.koyu)::before{content:"";position:absolute;inset:0 0 -34px;z-index:-1;pointer-events:none;background:linear-gradient(rgba(5,5,7,.92) 35%,transparent)}
+.canli [data-film=lab] .kose.uzun::before,.canli [data-film=biz] .kose.uzun::before{inset:-110px -160px -120px -120px;background:radial-gradient(closest-side,rgba(5,5,7,.96) 55%,transparent)}
+@media(max-width:760px){.canli [data-film=biz] .acilis .geri::before{content:"";position:absolute;inset:0 0 auto;height:270px;background:linear-gradient(#050507 62%,transparent)}.canli [data-film=biz] .acilis .geri .dev{position:relative}}
