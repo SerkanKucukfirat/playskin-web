@@ -136,7 +136,7 @@ address{font-style:normal}
   .vitrin:not(.bv)>.dev:not(.c){top:20%}
 }
 .canli .ust:not(.koyu)::before{content:"";position:absolute;inset:0 0 -34px;z-index:-1;pointer-events:none;background:linear-gradient(rgba(5,5,7,.92) 35%,transparent)}
-.canli [data-film=lab] .kose.uzun::before,.canli [data-film=biz] .kose.uzun::before{inset:-110px -160px -120px -120px;background:radial-gradient(closest-side,rgba(5,5,7,.96) 55%,transparent)}
+.canli .kose.uzun::before{content:none}
 @media(max-width:760px){.canli [data-film=biz] .acilis .geri::before{content:"";position:absolute;inset:0 0 auto;height:270px;background:linear-gradient(#050507 62%,transparent)}.canli [data-film=biz] .acilis .geri .dev{position:relative}}
 /* cihaz sahneleri: başlık cihazın üstünde, ortada tek satır */
 .canli [data-film=ana] .geri .dev,.canli [data-film=tur] .geri .dev{align-self:start;justify-self:center;display:flex;flex-direction:row;justify-content:center;gap:.26em;padding:12.5vh var(--kn) .1em;text-align:center;line-height:1.06}

@@ -35,12 +35,14 @@ function kur(){
   (F.S.includes('logo')?g.decode():Promise.resolve()).then(()=>{
     const geo=new THREE.BufferGeometry();F.S.forEach((s,j)=>{const L=SEKIL[s](N,s=='logo'?g:0),k=s=='logo'?1:Math.sqrt(7200/N),a=new Float32Array(N*4),c=new Float32Array(N*3);L.forEach((v,i)=>{a.set([v[0],v[1],v[2],v[3]*k],i*4);c.set(v.slice(4,7),i*3)});geo.setAttribute('a'+j,new THREE.BufferAttribute(a,4));geo.setAttribute('c'+j,new THREE.BufferAttribute(c,3))});
     geo.setAttribute('position',new THREE.BufferAttribute(new Float32Array(N*3),3));geo.setAttribute('h',new THREE.BufferAttribute(Float32Array.from({length:N},rs),1));
-    const mat=new THREE.ShaderMaterial({uniforms:{f:{value:0},t:{value:0},b:{value:1},ac:{value:0},ks:{value:1}},
-      vertexShader:`attribute vec4 a0,a1,a2,a3;attribute vec3 c0,c1,c2,c3;attribute float h;uniform float f,t,b,ac;varying vec3 c;varying float d;
+    const mat=new THREE.ShaderMaterial({uniforms:{f:{value:0},t:{value:0},b:{value:1},ac:{value:0},ks:{value:1},lif:{value:F.S[2]=='cilt'?1:0},kx:{value:new THREE.Vector2()}},
+      vertexShader:`attribute vec4 a0,a1,a2,a3;attribute vec3 c0,c1,c2,c3;attribute float h;uniform float f,t,b,ac,lif;uniform vec2 kx;varying vec3 c;varying float d;
       float g(float i){float x=clamp((f-i)*1.7-h*.7,0.,1.);return x*x*(3.-2.*x);}
       void main(){float x=g(0.),y=g(1.),z=g(2.);vec4 p=mix(mix(mix(a0,a1,x),a2,y),a3,z);c=mix(mix(mix(c0,c1,x),c2,y),c3,z);
       float s=4.*(x*(1.-x)+y*(1.-y)+z*(1.-z));vec3 q=p.xyz;q+=s*1.9*vec3(sin(h*40.+q.y),cos(h*63.+q.x),sin(h*91.));q+=.045*vec3(sin(t+h*50.),cos(t*1.2+h*70.),sin(t*.8+h*30.));q*=mix(1.6+h,1.,ac);
-      vec4 m=modelViewMatrix*vec4(q,1.);d=clamp((-m.z-30.)/16.,0.,1.);gl_Position=projectionMatrix*m;gl_PointSize=p.w*b*length(modelMatrix[0].xyz)/-m.z*mix(.2,1.,ac);}`,
+      vec4 m=modelViewMatrix*vec4(q,1.);d=clamp((-m.z-30.)/16.,0.,1.);gl_Position=projectionMatrix*m;gl_PointSize=p.w*b*length(modelMatrix[0].xyz)/-m.z*mix(.2,1.,ac);
+      // kesitteki ağ, sol alttaki yazıya doğru incelip biter (yazının arkası boş kalır)
+      vec2 e=gl_Position.xy/gl_Position.w;gl_PointSize*=1.-lif*step(c2.r,.2)*y*(1.-z)*(1.-smoothstep(-.64,-.34,e.y))*(1.-smoothstep(kx.x,kx.y,e.x));if(lif*step(c2.r,.2)*y*(1.-z)>.5&&gl_PointSize<p.w*b*length(modelMatrix[0].xyz)/-m.z*.3)gl_Position=vec4(2.,2.,2.,1.);}`,
       fragmentShader:`varying vec3 c;varying float d;uniform float ac,ks;void main(){vec2 u=gl_PointCoord*2.-1.;float k=dot(u,u);if(k>1.)discard;vec3 n=vec3(u.x,-u.y,sqrt(1.-k));
       float a=max(dot(n,normalize(vec3(-.5,.75,.6))),0.),s=pow(max(dot(n,normalize(vec3(-.35,.6,.9))),0.),34.),m=pow(1.-n.z,2.2)*max(n.x*.8+.3,0.);float e=max(c.r-c.b,0.);
       vec3 o=c*(.1+a*.95+e*.5)+s*.65+vec3(.12,.28,1.)*m*.8;gl_FragColor=vec4(o*mix(1.05,.16,d)*ac*ks,1.);
@@ -48,7 +50,7 @@ function kur(){
       }`});
     const nokta=new THREE.Points(geo,mat);nokta.frustumCulled=false;const T=new THREE.Group();T.add(nokta);const sahne=new THREE.Scene();sahne.add(T);const kam=new THREE.PerspectiveCamera(24,1,1,120);kam.position.z=38;let taban;
     sahneler({
-      boyut(W,H){const d=Math.min(devicePixelRatio,kucuk()?1.75:2);r.setPixelRatio(d);r.setSize(W,H,false);kam.aspect=W/H;kam.updateProjectionMatrix();mat.uniforms.b.value=H*d/(2*Math.tan(12*Math.PI/180))*2;taban=W/H<.8?.56:1},
+      boyut(W,H){const d=Math.min(devicePixelRatio,kucuk()?1.75:2);r.setPixelRatio(d);r.setSize(W,H,false);kam.aspect=W/H;kam.updateProjectionMatrix();mat.uniforms.b.value=H*d/(2*Math.tan(12*Math.PI/180))*2;taban=W/H<.8?.56:1;W<=760?mat.uniforms.kx.value.set(2,3):mat.uniforms.kx.value.set(-.25,.45)},
       ciz({p,t,g,fx,fy,dar}){const k=ara(F.K,p),u=mat.uniforms;u.f.value=k[1];u.t.value=t*.001;u.ac.value=ad(0,1500,g);if(F.sis)u.ks.value=1-.87*ad(F.sis[0],F.sis[1],p)*(1-ad(F.sis[2],F.sis[3],p));
         const s=F.S[Math.round(k[1])],duz=s=='logo'||s=='cilt'?1:0,ry=duz?Math.sin(t*.0003)*.12+(s=='logo'?(k[2]-6.283):0):k[2]+t*.00008;
         T.rotation.set(k[3]+fy*.2,ry+fx*.35,k[4]);const w=s=='logo'&&dar?.33:1;T.position.set(k[5]*8.08*kam.aspect*(dar?(s=='dna'?.7:0):1),k[6]*(dar?.8:1),0);T.scale.setScalar(k[7]*(s=='logo'?w:taban));
