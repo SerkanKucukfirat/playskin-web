@@ -8,8 +8,8 @@ const kure=(i,n,R)=>{const y=1-2*(i+.5)/n,q=Math.sqrt(1-y*y),a=i*2.39996;return[
 
 const SEKIL={
  dna(N){const o=[],om=N*.62|0;for(let i=0;i<N;i++){let y,a,q,s,c;
-   if(i<om){const k=i%2;y=(i/om-.5)*30;a=y*.62+k*Math.PI;const f=rs()*6.28,d=.42*Math.sqrt(rs());q=3.1;o.push([Math.cos(a)*q+Math.cos(f)*d,y,Math.sin(a)*q+Math.sin(f)*d,.3+rs()*.16,...(k?KIRMIZI:MAVI)])}
-   else{const b=(i-om)%11,n=((i-om)/11|0)/((N-om)/11);y=(n-.5)*30;a=y*.62;q=3*(1-2*(b+.5)/11);o.push([Math.cos(a)*q,y,Math.sin(a)*q,.2,...(b<5?BUZ:b>5?[.55,.65,1]:BUZ)])}}return o},
+   if(i<om){const k=i%2;y=(i/om-.5)*30;a=y*.62+k*Math.PI;const f=rs()*6.28,d=.42*Math.sqrt(rs());q=3.1;o.push([Math.cos(a)*q+Math.cos(f)*d,y,Math.sin(a)*q+Math.sin(f)*d,.3+rs()*.16,...BUZ])}
+   else{const b=(i-om)%11,n=((i-om)/11|0)/((N-om)/11);y=(n-.5)*30;a=y*.62;q=3*(1-2*(b+.5)/11);o.push([Math.cos(a)*q,y,Math.sin(a)*q,.2,...(b<5?MAVI:b>5?KIRMIZI:BUZ)])}}return o},
  lipozom(N,acik=0){const o=[],d=N*.3|0,i2=N*.17|0,k=N*.33|0,c=N-d-i2-k;
    const it=(p,x)=>{if(acik&&p[0]+p[1]*.55+p[2]*1.25>x)return[p[0]+5.8,p[1]+1.6,p[2]-1];return p};
    for(let i=0;i<d;i++)o.push([...it(kure(i,d,5.2),2.2),.36,...BUZ]);
@@ -49,7 +49,7 @@ function kur(){
     const nokta=new THREE.Points(geo,mat);nokta.frustumCulled=false;const T=new THREE.Group();T.add(nokta);const sahne=new THREE.Scene();sahne.add(T);const kam=new THREE.PerspectiveCamera(24,1,1,120);kam.position.z=38;let taban;
     sahneler({
       boyut(W,H){const d=Math.min(devicePixelRatio,kucuk()?1.75:2);r.setPixelRatio(d);r.setSize(W,H,false);kam.aspect=W/H;kam.updateProjectionMatrix();mat.uniforms.b.value=H*d/(2*Math.tan(12*Math.PI/180))*2;taban=W/H<.8?.56:1},
-      ciz({p,t,g,fx,fy,dar}){const k=ara(F.K,p),u=mat.uniforms;u.f.value=k[1];u.t.value=t*.001;u.ac.value=ad(0,1500,g);if(F.sis)u.ks.value=1-.76*ad(F.sis[0],F.sis[1],p)*(1-ad(F.sis[2],F.sis[3],p));
+      ciz({p,t,g,fx,fy,dar}){const k=ara(F.K,p),u=mat.uniforms;u.f.value=k[1];u.t.value=t*.001;u.ac.value=ad(0,1500,g);if(F.sis)u.ks.value=1-.87*ad(F.sis[0],F.sis[1],p)*(1-ad(F.sis[2],F.sis[3],p));
         const s=F.S[Math.round(k[1])],duz=s=='logo'||s=='cilt'?1:0,ry=duz?Math.sin(t*.0003)*.12+(s=='logo'?(k[2]-6.283):0):k[2]+t*.00008;
         T.rotation.set(k[3]+fy*.2,ry+fx*.35,k[4]);const w=s=='logo'&&dar?.33:1;T.position.set(k[5]*8.08*kam.aspect*(dar?(s=='dna'?.7:0):1),k[6]*(dar?.8:1),0);T.scale.setScalar(k[7]*(s=='logo'?w:taban));
         kok.style.setProperty('--guc',u.ac.value.toFixed(3));kok.style.setProperty('--zem',(u.ac.value*(1-ad(4.9,5.6,p))).toFixed(3));r.render(sahne,kam)}});
