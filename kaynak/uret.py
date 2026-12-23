@@ -92,7 +92,7 @@ sayfa('urunler.html','Ürünler: 69 profesyonel bakım ürünü | Playskin','Lip
 <ul class="izgara">{''.join(li)}</ul><div id="bos" hidden><p>Bu aramayla eşleşen ürün yok.</p><button class="dg" type="button" id="sifirla">Tüm ürünleri göster</button></div></section></div>
 {kapanis('','BİLGİ AL','Ürünler ve iş ortaklığı için size dönelim.','iletisim.html')}''')
 for i,u in enumerate(sirali):
-    n=u['ad'];w=max(len(x) for x in re.split(r'[\s–]+',n));f=min(8.2,58/(.62*w),46/(len(n)**.62));fm=min(13,88/(.62*w),70/(len(n)**.5));k='../'
+    n=u['ad'];k='../'
     ayni=[x for x in sirali if x['kat']==u['kat'] and x is not u];j=[x['slug'] for x in sirali if x['kat']==u['kat']].index(u['slug']);ayni=(ayni[j:]+ayni[:j])[:4]
     P=lambda L:''.join(f'<p{" class=bas" if len(s)<45 and s[-1] not in ".!" else ""}>{e(s)}</p>' for s in L)
     b=[]
@@ -109,7 +109,7 @@ for i,u in enumerate(sirali):
     b.append(f'<section><div class="bas ustbilgi"><h2 class="h k">{e(u["kat"])}</h2><p><a class="dg s" href="../urunler.html#{KID[u["kat"]]}"><span>Kategorinin tamamı</span></a></p></div><ul class="izgara" style="margin-top:34px">{"".join("<li>"+kart(x,k)+"</li>" for x in ayni)}</ul></section>')
     bilgi='iletisim.html?konu='+quote(n)
     sayfa(f'urun/{u["slug"]}.html',f'{n} | Playskin',u['kisa'],f'''<main>
-<section class="vitrin uv" style="--f:{f:.2f}vw;--fm:{fm:.2f}vw"><div class="isik"><img src="../assets/urun/{u['slug']}.webp" alt="{e(n)}" width="1000" height="1000"></div>
+<section class="vitrin uv"><div class="isik"><img src="../assets/urun/{u['slug']}.webp" alt="{e(n)}" width="1000" height="1000"></div>
 <div class="yaz"><p class="iz"><a href="../urunler.html">Ürünler</a> / <a href="../urunler.html#{KID[u['kat']]}">{e(u['kat'])}</a></p><h1>{e(n)}</h1><p class="oz">{e(u['ozet'][0])}</p><p class="dgl"><a class="dg" href="../{e(bilgi)}">Bilgi al</a>{'<a class="dg s" href="#kullanim"><span>Uygulama şekli</span></a>' if u['kullanim'] else ''}</p></div></section>
 <div class="panel" id="icerik">{''.join(b)}</div>
 {kapanis(k,'BİLGİ AL',e(n)+' için size dönelim. Ürünlerimiz profesyonel işletmelere yöneliktir, bireysel satış yapılmamaktadır.',e(bilgi))}''',og=f'assets/urun/{u["slug"]}.webp')
@@ -147,7 +147,7 @@ for i,y in enumerate(Y):
     g=govde(y['govde'],y['ad']);oz=next(duz(s) for t,s in y['govde'] if t=='p' and len(duz(s))>80);oz=oz if len(oz)<230 else oz[:230].rsplit(' ',1)[0]+'…'
     d=[Y[(i+1)%len(Y)],Y[(i+2)%len(Y)]]
     sayfa(f'yazi/{y["slug"]}.html',f'{y["ad"]} | Playskin',oz,f'''<main>
-<section class="vitrin uv yv" style="--fm:9vw"><div class="isik"><img src="../assets/yazi/{y['slug']}.webp" alt="" width="1200" height="1131"></div><div class="yaz"><p class="iz"><a href="../blog.html">Blog</a> / <time datetime="{y['tarih']}">{tarih(y['tarih'])}</time></p><h1>{e(y['ad'])}</h1></div></section>
+<section class="vitrin uv yv"><div class="isik"><img src="../assets/yazi/{y['slug']}.webp" alt="" width="1200" height="1131"></div><div class="yaz"><p class="iz"><a href="../blog.html">Blog</a> / <time datetime="{y['tarih']}">{tarih(y['tarih'])}</time></p><h1>{e(y['ad'])}</h1></div></section>
 <div class="panel" id="icerik"><article class="makale">{g}</article><section><h2 class="h k">Sıradaki yazılar</h2><ul class="yazilar" style="margin-top:34px">{''.join('<li>'+yk(x,'../','h3').replace('<h3>','<h2>').replace('</h3>','</h2>')+'</li>' for x in d)}</ul></section></div>
 {kapanis('../','ÜRÜNLER','Lipozom ve eksozom teknolojileriyle geliştirilen profesyonel bakım.','urunler.html')}''',og=f'assets/yazi/{y["slug"]}.webp')
 
@@ -183,7 +183,7 @@ for t,s in o:
     if (t=='li')!=l:g+='<ul>' if t=='li' else '</ul>';l=t=='li'
     g+=s+'\n'
 sayfa('politikalar.html','Politikalarımız | Playskin','Çerez politikası, gizlilik politikası ve kişisel verilerin korunmasına ilişkin aydınlatma metni.',f'''<main>
-<section class="vitrin uv yv" style="height:62vh;min-height:400px;--fm:12vw"><div class="yaz"><h1 style="font-size:min(9vw,16vh);max-width:none">Politikalarımız</h1><p class="dgl">{''.join(f'<a class="dg s" href="#{i}"><span>{t if len(t)<30 else "Aydınlatma metni"}</span></a>' for i,t in bs)}</p></div></section>
+<section class="vitrin uv yv" style="height:62vh;min-height:400px"><div class="yaz"><h1>Politikalarımız</h1><p class="dgl">{''.join(f'<a class="dg s" href="#{i}"><span>{t if len(t)<30 else "Aydınlatma metni"}</span></a>' for i,t in bs)}</p></div></section>
 <div class="panel" id="icerik"><article class="makale belge">{g}</article></div></main>''')
 sayfa('404.html','Sayfa bulunamadı | Playskin','Aradığınız sayfa bulunamadı.','''<main id="icerik"><section class="son2" style="min-height:88vh"><h1 class="dev" style="padding:.1em .04em">404</h1><p>Aradığınız sayfa taşınmış ya da kaldırılmış olabilir.</p><p class="dgl"><a class="dg" href="/playskin-web/index.html">Ana sayfaya dön</a><a class="dg s" href="/playskin-web/urunler.html"><span>Ürünlere bak</span></a></p></section></main>''',taban='/playskin-web/')
 (R/'urun.html').write_text('<!doctype html><html lang="tr"><meta charset="utf-8"><title>NAD+ Peptide Serum | Playskin</title><meta http-equiv="refresh" content="0;url=urun/nad-peptide-boosting-concentrate-serum.html"><link rel="canonical" href="urun/nad-peptide-boosting-concentrate-serum.html"><a href="urun/nad-peptide-boosting-concentrate-serum.html">NAD+ Peptide Serum</a></html>\n')
