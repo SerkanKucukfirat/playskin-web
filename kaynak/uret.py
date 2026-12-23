@@ -26,9 +26,9 @@ for u in U:
     u['kisa']=re.split(r'(?<=[.!])\s+(?=[A-ZÇĞİÖŞÜ])',u['ozet'][0])[0]
 SL={u['slug'] for u in U};YS={y['eski']:y['slug'] for y in Y}
 V=lambda p:hashlib.md5((R/p).read_bytes()).hexdigest()[:8]
-MENU=[('index.html','Ana sayfa'),('red-night.html','Red Night'),('urunler.html','Ürünler'),('cilt-tipleri.html','Cilt tipleri'),('laboratuvar.html','Laboratuvar'),('hakkimizda.html','Hakkımızda'),('blog.html','Blog'),('iletisim.html','İletişim')]
+MENU=[('index.html','Ana sayfa'),('red-light.html','Red Light'),('urunler.html','Ürünler'),('cilt-tipleri.html','Cilt tipleri'),('laboratuvar.html','Laboratuvar'),('hakkimizda.html','Hakkımızda'),('blog.html','Blog'),('iletisim.html','İletişim')]
 SOS=[('Instagram','https://www.instagram.com/playskin.turkiye/'),('YouTube','https://www.youtube.com/@playskin.turkiye'),('Facebook','https://www.facebook.com/playskinglobalofficial/')]
-def sayfa(yol,baslik,aciklama,ic,js='sayfa',film='',og='assets/red/paylasim.jpg',taban=None):
+def sayfa(yol,baslik,aciklama,ic,js='sayfa',film='',og='assets/red/red-light-paylasim.jpg',taban=None):
     k='../'*yol.count('/') if taban is None else taban;nav=yol.split('/')[0].replace('urun','urunler.html') if yol.startswith('urun/') else 'blog.html' if yol.startswith('yazi/') else yol
     a=lambda h,t:f'<a href="{k}{h}"'+(' aria-current="page"' if h==nav else '')+f'>{t}</a>'
     duz='' if film else ' class="duz"'
@@ -90,7 +90,7 @@ for f in sorted((K/'sayfalar').glob('*.html')):
 sis=[('pink-mist',66,-1.5,.5),('nad-serum',50,-.5,1.1),('cc-cream',72,.4,.7),('vitamin-c',54,1.5,.95)]
 sirali=[u for _,ad in KAT for u in U if u['kat']==ad]
 li=[f'<li data-k="{KID[u["kat"]]}">{kart(u)}</li>' for u in sirali]
-li.insert(6,'<li class="ara-kart"><a href="red-night.html"><img src="assets/rednight/isik-yuz.webp" alt="" loading="lazy" style="object-position:50% 45%"><span>Red Night<small>Göz çevresi için kırmızı LED ve EMS</small></span></a></li>')
+li.insert(6,'<li class="ara-kart"><a href="red-light.html"><img src="assets/rednight/isik-yuz.webp" alt="" loading="lazy" style="object-position:50% 45%"><span>Red Light<small>Göz çevresi için kırmızı LED ve EMS</small></span></a></li>')
 li.insert(24,'<li class="ara-kart"><a href="cilt-tipleri.html"><img src="assets/katalog/lab-model.webp" alt="" loading="lazy" style="object-position:50% 22%"><span>Cildin neye ihtiyaç duyuyor?<small>Beş cilt tipi için adım adım rutin</small></span></a></li>')
 sayfa('urunler.html','Ürünler: 69 profesyonel bakım ürünü | Playskin','Lipozom ve eksozom teknolojileriyle geliştirilen profesyonel bakım ürünleri: mezoterapi, serum, nemlendirici, temizleyici, peeling, güneş, vücut, göz bakımı ve maskeler.',f'''<main>
 <section class="vitrin"><h1 class="dev">ÜRÜNLER</h1><div class="siseler" aria-hidden="true">{''.join(f'<img src="assets/lab/{n}.webp" alt="" style="--b:{b};--d:{d};--y:{y}">' for n,b,d,y in sis)}</div>
@@ -197,3 +197,6 @@ sayfa('politikalar.html','Politikalarımız | Playskin','Çerez politikası, giz
 sayfa('404.html','Sayfa bulunamadı | Playskin','Aradığınız sayfa bulunamadı.','''<main id="icerik"><section class="son2" style="min-height:88vh"><h1 class="dev" style="padding:.1em .04em">404</h1><p>Aradığınız sayfa taşınmış ya da kaldırılmış olabilir.</p><p class="dgl"><a class="dg" href="/playskin-web/index.html">Ana sayfaya dön</a><a class="dg s" href="/playskin-web/urunler.html"><span>Ürünlere bak</span></a></p></section></main>''',taban='/playskin-web/')
 (R/'urun.html').write_text('<!doctype html><html lang="tr"><meta charset="utf-8"><title>NAD+ Peptide Serum | Playskin</title><meta http-equiv="refresh" content="0;url=urun/nad-peptide-boosting-concentrate-serum.html"><link rel="canonical" href="urun/nad-peptide-boosting-concentrate-serum.html"><a href="urun/nad-peptide-boosting-concentrate-serum.html">NAD+ Peptide Serum</a></html>\n')
 print(len(U),'ürün,',len(Y),'yazı,',len(TIP),'cilt tipi')
+
+# eski adres: red-night.html'e verilmiş bağlantılar yeni sayfaya gider
+(R/'red-night.html').write_text('<!doctype html>\n<html lang="tr"><meta charset="utf-8"><title>Playskin Red Light</title><meta name="robots" content="noindex"><link rel="canonical" href="red-light.html"><meta http-equiv="refresh" content="0;url=red-light.html"><script>location.replace("red-light.html"+location.search+location.hash)</script><p><a href="red-light.html">Red Light sayfasına git</a></p></html>\n')

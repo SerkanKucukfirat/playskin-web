@@ -7,7 +7,7 @@ Playskin için hazırlanan animasyonlu web sitesi. Yayınlanan dosyalar düz HTM
 | Adres | Sayfa | Kaynağı |
 |---|---|---|
 | `index.html` | Ana sayfa | `kaynak/sayfalar/` |
-| `red-night.html` | Red Night, 3B tur | `kaynak/sayfalar/` |
+| `red-light.html` | Red Light, 3B tur | `kaynak/sayfalar/` |
 | `urunler.html`, `urun/*.html` | Katalog ve 69 ürün sayfası | `kaynak/veri/urunler.json` |
 | `cilt-tipleri.html` | Beş cilt tipi için bakım rutini | `kaynak/veri/cilt-tipleri.json` |
 | `laboratuvar.html`, `hakkimizda.html` | 3B parçacık sahneli sayfalar | `kaynak/sayfalar/` |

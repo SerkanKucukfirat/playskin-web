@@ -1,4 +1,4 @@
-/* Playskin · Red Night ürün sayfası — yeni.css üstüne kırmızı ışık katmanı */
+/* Playskin · Red Light ürün sayfası — yeni.css üstüne kırmızı ışık katmanı */
 .rn{--pink:#FF2E2E;--pink-2:#FF6A5C;--ink:#0E0A0B;--ink-2:#1A1112}
 html:has(.rn){background:#0E0A0B}
 .rn .pill{box-shadow:0 6px 24px -6px rgba(255,46,46,.7)}
