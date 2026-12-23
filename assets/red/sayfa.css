@@ -151,3 +151,4 @@ address{font-style:normal}
 @media(max-width:760px){.vitrin.yv2>.dev,.vitrin.yv2::after{top:36%}}
 @media(max-width:760px){:root{--b1:min(10.4vw,3.4rem)}}
 .foto-yazi .tekfoto.yatay{aspect-ratio:4/3}
+.is .tipler li{padding:0;border:0}.is .tipler a{padding:20px 0}.is .tipler small{display:block;color:#4d5160}.tip-not{max-width:34ch;text-wrap:balance;margin:18px 0 26px;font-size:clamp(1.05rem,1.25vw,1.25rem);line-height:1.5;color:#3f4352}
