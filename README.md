@@ -1,23 +1,33 @@
 # Playskin web sitesi
 
-Playskin için hazırlanan yeni, animasyonlu web sitesi. Düz HTML, CSS ve tek bir JavaScript dosyasıyla çalışır; derleme adımı yoktur.
+Playskin için hazırlanan animasyonlu web sitesi. Yayınlanan dosyalar düz HTML, CSS ve JavaScript'tir. Sayfalar `kaynak/` klasöründen üretilir; **kökteki `.html` dosyalarını elle değiştirmeyin**, bir sonraki üretimde silinir.
 
 ## Sayfalar
 
-| Dosya | Sayfa |
-|---|---|
-| `index.html` | Ana sayfa: 3B Red Night cihazı etrafında kurulan kaydırmalı akış (`assets/red/`) |
-| `red-night.html` | Red Night ürün sayfası |
-| `lab.html` | "3D deneyim": önceki laboratuvar ana sayfası (`assets/lab/`) |
-| `klasik.html` | Önceki ana sayfa (WebGL krom molekül sahnesi, ürün galerisi, lipozom bölümü) |
-| `hakkimizda.html` | Hakkımızda |
-| `urunler.html` | Ürünler (kategori filtresiyle 69 ürün, 24’er gösterim) |
-| `urun.html` | Ürün detay şablonu (NAD+ Peptide Serum) |
-| `laboratuvar.html` | Laboratuvarımız ve lipozom teknolojisi |
-| `blog.html` | Blog listesi |
-| `iletisim.html` | İletişim formu ve adres |
+| Adres | Sayfa | Kaynağı |
+|---|---|---|
+| `index.html` | Ana sayfa | `kaynak/sayfalar/` |
+| `red-night.html` | Red Night, 3B tur | `kaynak/sayfalar/` |
+| `urunler.html`, `urun/*.html` | Katalog ve 69 ürün sayfası | `kaynak/veri/urunler.json` |
+| `cilt-tipleri.html` | Beş cilt tipi için bakım rutini | `kaynak/veri/cilt-tipleri.json` |
+| `laboratuvar.html`, `hakkimizda.html` | 3B parçacık sahneli sayfalar | `kaynak/sayfalar/` |
+| `blog.html`, `yazi/*.html` | Blog ve 19 yazı | `kaynak/veri/yazilar.json` |
+| `iletisim.html` | İletişim | `kaynak/sayfalar/` |
+| `politikalar.html` | Çerez, gizlilik, aydınlatma metni | `kaynak/veri/politikalar.json` |
+| `urun.html` | Eski adres, NAD+ serum sayfasına yönlendirir | `kaynak/uret.py` |
+| `lab.html`, `klasik.html`, `neon.html`, `yeni.html` | Önceki tasarımlar, menüde yer almaz | elle |
 
-Görseller ve logo `assets/` klasöründedir. Ortak davranışlar (imleç, mıknatıslı butonlar, kaydırma efektleri, menü, formlar, ürün filtresi, WebGL) `assets/site.js` içindedir. Yazı tipi Urbanist (SIL OFL), `assets/red/font/` içinden yüklenir. Alt sayfaların renkleri `assets/neon.css` içindedir.
+Üst menü, alt bilgi ve sayfa iskeleti `kaynak/uret.py` içindedir. Stil `assets/red/ana.css` ve `assets/red/sayfa.css`, davranış `kaynak/js/` içindedir.
+
+## Değişiklik yapmak
+
+```bash
+npm i --no-save three@0.188.0 lenis@1.3.32 esbuild
+npx esbuild kaynak/js/cihaz-sayfasi.js kaynak/js/bilim.js kaynak/js/sayfa.js --bundle --splitting --minify --format=esm --target=es2021 --legal-comments=inline --chunk-names=ortak-[hash] --outdir=assets/js
+python3 kaynak/uret.py
+```
+
+Yalnızca metin değiştiyse son satır yeterlidir. JavaScript değiştiyse önce `assets/js` klasörünü silin.
 
 ## Yerelde açmak
 
@@ -33,24 +43,17 @@ Site GitHub Pages ile yayınlanır: **Settings → Pages → Source: Deploy from
 
 ## Bilinen eksikler
 
-- Formlar (bülten ve iletişim) henüz bir sunucuya bağlı değil; gönderimde yalnızca teşekkür mesajı gösterilir.
-- Ürün detay sayfası tek şablondur; diğer ürünler bu sayfaya bağlanır.
-- Blog yazılarının kendi sayfaları yok.
-- Görseller katalog PDF'inden alındı. 11 görsel katalog PSD'lerinden yüksek çözünürlüklü sürümle değiştirildi (aha-bha, cica-shield, cover-clean, derma-calm, eye-complex, hiq-box, hydrogel-cream, lab-robot, nad-cream, nad-serum, early-booster sheet mask). Diğerlerinin katalogdaki karşılığı farklı sahne veya ambalaj olduğundan değiştirilmedi.
-- Laboratuvar sayfasındaki "Bilim, Etik, Sürdürülebilirlik" metinleri onay bekliyor.
+- İletişim formu bir sunucuya bağlı değildir; mesajı ziyaretçinin kendi e-posta uygulamasında hazırlar.
+- Ürün, yazı ve politika metinleri playskin.com.tr'den alınmıştır. İngilizce kalmış açıklamalar (Pearl, Rose Petal ve Calendula maskeleri, karma cilt rutinindeki Vital Shot adımı) Türkçeye çevrilmiştir; çeviriler `kaynak/uret.py` başındadır ve onay bekler.
+- Laboratuvar sayfasındaki etik ve sürdürülebilirlik metinleri onay bekler.
 
-## Ana sayfa (`assets/red/`)
-
-Kaynak `kaynak/red-night/`: `cihaz.js` 3B modeli fotoğraflardan alınan ölçülerle kurar, `ana.js` kaydırma akışını yönetir. Derlemek için:
-
-```bash
-npm i --no-save three@0.188.0 lenis esbuild
-npx esbuild kaynak/red-night/ana.js --bundle --minify --format=iife --target=es2020 --legal-comments=inline --outfile=assets/red/ana.js
-```
+## 3B sahneler
 
 - Cihazın ışığı kırmızıdır (650 nm). Mavi yalnızca ortam ışığı ve EMS çizgilerinde kullanılır.
 - Model fotoğraflara göre yapılmıştır, üretici CAD dosyası değildir.
 - WebGL yoksa veya hareket azaltma açıksa sayfa durağan sürümle açılır.
+
+- Lipozom, DNA ve cilt kesiti temsilidir, ölçekli değildir.
 
 ## 3D deneyim sayfası (`lab.html`, `assets/lab/`)
 

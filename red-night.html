@@ -2,140 +2,72 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Red Night — Playskin Red Light EMS Eye Therapy</title>
-<meta name="description" content="Playskin Red Night: kırmızı LED ışık (650 nm) ve göz çevresinde EMS (10–1000 Hz) bir arada. Göz çevresindeki ince çizgilerin görünümüne yönelik bakım.">
-<meta name="theme-color" content="#0E0A0B">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Red Night: 650 nm kırmızı LED ve EMS göz çevresi cihazı | Playskin</title>
+<meta name="description" content="Red Night, 650 nm kırmızı LED ışığı ve 10–1000 Hz EMS&#x27;i göz çevresine özel tasarlanmış tek formda birleştirir.">
+<meta name="theme-color" content="#050507">
+<meta property="og:title" content="Red Night: 650 nm kırmızı LED ve EMS göz çevresi cihazı | Playskin">
+<meta property="og:description" content="Red Night, 650 nm kırmızı LED ışığı ve 10–1000 Hz EMS&#x27;i göz çevresine özel tasarlanmış tek formda birleştirir.">
+<meta property="og:image" content="https://serkankucukfirat.github.io/playskin-web/assets/red/paylasim.jpg">
 <link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="assets/yeni/yeni.css">
-<link rel="stylesheet" href="assets/rednight/rn.css">
+<link rel="preload" href="assets/red/font/urbanist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/red/ana.css?1b468520">
+<link rel="stylesheet" href="assets/red/sayfa.css?3bc508b8">
 </head>
-<body class="rn">
-
-<header class="hd">
-  <a class="hd-logo" href="index.html" aria-label="Playskin ana sayfa"><img src="assets/logo-light.png" alt="Playskin" width="1400" height="147"></a>
-  <nav class="hd-r" aria-label="Ana menü">
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç"><span></span><span></span></button>
-  </nav>
+<body id="ust" data-film="tur">
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+  <a class="logo" href="index.html" aria-label="Playskin ana sayfa"><img class="b" src="assets/logo-light.png" alt="Playskin" width="1400" height="147"><img class="k" src="assets/logo-dark.png" alt="" width="1400" height="147"></a>
+  <nav aria-label="Hızlı menü"><a href="red-night.html" aria-current="page">Red Night</a><a href="urunler.html">Ürünler</a><a href="cilt-tipleri.html">Cilt tipleri</a><a href="laboratuvar.html">Laboratuvar</a><a href="hakkimizda.html">Hakkımızda</a></nav>
+  <div class="sag"><a class="dg" href="iletisim.html">Bilgi al</a><button class="dg s menu-ac" type="button" aria-expanded="false" aria-controls="menu"><span>Menü</span></button></div>
 </header>
-<div class="hd-shop"><a class="pill" href="iletisim.html">Bilgi al</a></div>
-
-<div class="menu" id="menu" hidden>
-  <div class="menu-in">
-    <ul>
-      <li><a href="index.html">Ana Sayfa</a></li>
-      <li><a href="red-night.html" aria-current="page">Red Night</a></li>
-      <li><a href="urunler.html">Ürünler</a></li>
-      <li><a href="laboratuvar.html">Laboratuvar</a></li>
-      <li><a href="hakkimizda.html">Hakkımızda</a></li>
-      <li><a href="iletisim.html">İletişim</a></li>
-    </ul>
-  </div>
+<div id="menu" hidden>
+  <nav aria-label="Ana menü"><ul><li><a href="index.html">Ana sayfa</a></li><li><a href="red-night.html" aria-current="page">Red Night</a></li><li><a href="urunler.html">Ürünler</a></li><li><a href="cilt-tipleri.html">Cilt tipleri</a></li><li><a href="laboratuvar.html">Laboratuvar</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="blog.html">Blog</a></li><li><a href="iletisim.html">İletişim</a></li></ul></nav>
+  <div><a href="tel:+902163691369">+90 (216) 369-1369</a><a href="mailto:info@playskin.com.tr">info@playskin.com.tr</a><a href="https://www.instagram.com/playskin.turkiye/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@playskin.turkiye" target="_blank" rel="noopener">YouTube</a><a href="https://www.facebook.com/playskinglobalofficial/" target="_blank" rel="noopener">Facebook</a></div>
 </div>
-
+<canvas id="cihaz" aria-hidden="true"></canvas>
 <main>
-
-<!-- 1 · Açılış -->
-<section class="hero dark" aria-label="Açılış">
-  <canvas class="topo" aria-hidden="true"></canvas>
-  <div class="glow" aria-hidden="true"></div>
-  <h1 class="visually-hidden">Playskin Red Night — Red Light EMS Eye Therapy</h1>
-  <div class="tick-wrap" aria-hidden="true">
-    <div class="tick" data-dir="-1"><span>RED NIGHT · RED NIGHT · RED NIGHT · </span><span>RED NIGHT · RED NIGHT · RED NIGHT · </span></div>
-    <div class="tick tick-o" data-dir="1"><span>650 NM · 10–1000 HZ · RED LIGHT · EMS · </span><span>650 NM · 10–1000 HZ · RED LIGHT · EMS · </span></div>
-    <div class="tick" data-dir="-1"><span>EYE THERAPY · GÖZ ÇEVRESİ · </span><span>EYE THERAPY · GÖZ ÇEVRESİ · </span></div>
-  </div>
-  <figure class="hero-face">
-    <img src="assets/rednight/isik-yuz.webp" alt="Red Night cihazını takmış, gözleri kapalı model; cihazın altından kırmızı ışık yayılıyor" width="540" height="720">
-  </figure>
-  <p class="cap hero-cap-l">PLAYSKIN · RED LIGHT EMS EYE THERAPY</p>
-  <p class="cap hero-cap-r">Kaydır, keşfet ↓</p>
+<section class="sahne acilis" data-p="0,1" style="--h:140" aria-label="Red Night">
+  <div class="geri" data-a="-1,-.5,.5,.95"><h1 class="dev c kb"><span class="gorsuz">Red Night: </span><span>KARANLIKTA</span><span class="ara">IŞIĞIN RİTMİ.</span></h1></div>
+  <img class="yedek" src="assets/red/cihaz.webp" alt="Playskin Red Night göz çevresi cihazı" width="1600" height="900">
+</section>
+<section class="sahne" data-p="1,2" style="--h:190" aria-label="Kırmızı LED ışık">
+  <div class="on" data-a="1.05,1.35,1.8,2"><div class="yan"><p class="olcu">650<small>nm</small></p><h2 class="ince">Kırmızı LED ışık</h2><p>LED paneller cihazın iç yüzünde, göz çevresine bakar.</p></div></div>
+</section>
+<section class="sahne" data-p="2,3.1" style="--h:230" aria-label="EMS">
+  <div class="geri"><canvas id="dalga" aria-hidden="true"></canvas></div>
+  <div class="on" data-a="2.15,2.4,2.95,3.12"><div class="yan sag"><p class="olcu"><span id="hz" aria-hidden="true">10–1000</span><small aria-hidden="true">Hz</small></p><h2 class="ince">Göz çevresinde EMS</h2><p>Frekans aralığı 10 ile 1000 Hz arasındadır. Dalgalar temsilidir.</p></div></div>
+</section>
+<section class="sahne" data-p="3.1,4" style="--h:170" aria-label="Form ve düğmeler">
+  <div class="on" data-a="3.25,3.5,3.82,4"><div class="yan"><h2 class="ince">Göz çevresine özel form</h2><p>Kırmızı LED ışık ve EMS aynı cihazda. Açma düğmesi ile artı ve eksi düğmesi ön yüzde.</p></div></div>
+</section>
+<section class="sahne" data-p="4,5.1" style="--h:200" aria-label="Cihazı çevir">
+  <div class="geri" data-a="4.05,4.35,4.95,5.15"><p class="dev c"><span>ELİNLE</span><span class="ara">ÇEVİR.</span></p></div>
+  <div class="on" data-a="4.05,4.35,4.95,5.15"><div class="tut" tabindex="0" role="application" aria-label="3B cihaz. Sürükleyerek ya da sol ve sağ ok tuşlarıyla çevir."></div><div class="kose"><p>Cihazı sağa sola sürükle, her yanına bak.</p></div></div>
 </section>
 
-<!-- 2 · Manifesto -->
-<section class="manifest dark" aria-label="Red Night nedir">
-  <canvas class="topo" aria-hidden="true"></canvas>
-  <p class="big words">GÖZ ÇEVRESİNDEKİ İNCE ÇİZGİLERİN <em>görünümüne</em> YÖNELİK BAKIM. <em>Işık</em> VE <em>ritim</em> TEK CİHAZDA.</p>
-  <figure class="ph ph-a" data-speed="-0.12"><img src="assets/rednight/takma.webp" alt="Model Red Night cihazını gözlerine yerleştiriyor" loading="lazy" width="540" height="720"><figcaption>RED NIGHT · RİTÜEL</figcaption></figure>
-  <aside class="quote q-r" data-speed="0.08">
-    <p>Gözlerini kapat. <b>Kırmızı ışık ve ritim</b> göz çevrene eşlik etsin.</p>
-    <span class="sig">Playskin Lab</span>
-  </aside>
-  <p class="cap m-cap">GÖRSELLER TEMSİLİDİR</p>
+<div class="panel" id="icerik">
+  <section>
+    <h2 class="h">Gözlerini kapat.</h2>
+    <div class="uclu"><figure><img src="assets/red/model-1.webp" alt="Gözleri kapalı bir kadın, yüzünde ışığı açık Red Night" width="1200" height="1200" loading="lazy"></figure><figure><img src="assets/rednight/takma.webp" alt="Model Red Night cihazını gözlerine yerleştiriyor" width="540" height="720" loading="lazy"></figure><figure><img src="assets/rednight/isik-yuz.webp" alt="Cihazın altından yüze yayılan kırmızı ışık" width="540" height="720" loading="lazy"></figure></div>
+    <p class="metin" style="margin-top:28px">Kırmızı ışık ve ritim göz çevrene eşlik etsin.</p>
+  </section>
+  <section class="iki">
+    <h2 class="h">Işık ve ritim, tek cihazda.</h2>
+    <dl class="tablo"><div><dt>Işık</dt><dd>Kırmızı LED, 650 nm</dd></div><div><dt>EMS</dt><dd>10–1000 Hz</dd></div><div><dt>Bölge</dt><dd>Göz çevresi</dd></div><div><dt>Bakım</dt><dd>Göz çevresindeki ince çizgilerin görünümüne yönelik</dd></div></dl>
+  </section>
+  <div class="film"><video src="assets/lab/video/redlight.mp4" poster="assets/lab/video/redlight-poster.jpg" muted loop playsinline preload="none" aria-label="Red Night tanıtım filmi"></video></div>
+  <section class="foto-yazi">
+    <figure class="tekfoto"><img src="assets/red/model-2.webp" alt="Red Night takılıyken yandan görünüm" width="1200" height="1200" loading="lazy"></figure>
+    <div><h2 class="h k">Merkezin için Red Night</h2><div class="metin"><p>Fiyat, teslimat ve iş ortaklığı için ekibimizle konuş.</p><p class="dgl"><a class="dg" href="iletisim.html?konu=Red%20Night">Red Night için bilgi al</a><a class="dg s" href="tel:+902163691369"><span>+90 (216) 369-1369</span></a></p><p class="not">Görseller temsilidir. Kullanmadan önce kullanım kılavuzunu okuyun.</p></div></div>
+  </section>
+</div>
+<section class="sahne kapanis" data-p="6,7" style="--h:150" aria-label="Bilgi al">
+  <img class="yedek" src="assets/red/cihaz.webp" alt="" width="1600" height="900" loading="lazy">
+  <div class="on" data-a="6.05,6.4"><a class="bilgi" href="iletisim.html?konu=Red%20Night">BİLGİ AL</a><p>Red Night için size dönelim: fiyat, teslimat, iş ortaklığı.</p></div>
 </section>
-
-<!-- 3 · İki teknoloji -->
-<section class="split tech light" aria-label="Teknolojiler">
-  <canvas class="topo" aria-hidden="true"></canvas>
-  <img class="burst b-l" src="assets/rednight/paket.webp" alt="" aria-hidden="true" width="600" height="300">
-  <div class="sp sp-l">
-    <p class="cap">01 · IŞIK</p>
-    <h2 class="sp-t"><b>650</b><em>nm</em></h2>
-    <p class="sp-k">KIRMIZI LED IŞIK</p>
-  </div>
-  <div class="sp sp-r">
-    <p class="cap">02 · RİTİM</p>
-    <h2 class="sp-t"><b>10–1000</b><em>Hz</em></h2>
-    <p class="sp-k">GÖZ ÇEVRESİNDE EMS</p>
-  </div>
-</section>
-
-<!-- 4 · Tam ekran video -->
-<section class="film" aria-label="Red Night tanıtım filmi">
-  <video autoplay muted loop playsinline preload="metadata" poster="assets/lab/video/redlight-poster.jpg" aria-label="Playskin Red Light EMS Eye Therapy tanıtım videosu"><source src="assets/lab/video/redlight.mp4" type="video/mp4"></video>
-  <div class="film-t"><p class="cap">RED NIGHT · TANITIM FİLMİ</p><p class="mid">KARANLIKTA <em>ışığın</em> RİTMİ.</p></div>
-</section>
-
-<!-- 5 · Kolaj -->
-<section class="collage light" aria-label="Red Night yakın plan">
-  <canvas class="topo" aria-hidden="true"></canvas>
-  <aside class="quote q-l" data-speed="0.05">
-    <p>Göz çevresine özel tasarlanmış form: <b>kırmızı LED ışık ve EMS</b> aynı cihazda.</p>
-    <span class="sig">Red Night</span>
-  </aside>
-  <figure class="ph c1" data-speed="-0.18"><img src="assets/rednight/urun-on.webp" alt="Red Night cihazı önden" loading="lazy" width="1000" height="520"><figcaption>RED LIGHT EMS · ÖNDEN</figcaption></figure>
-  <figure class="ph c2" data-speed="0.1"><img src="assets/rednight/urun-yan.webp" alt="Red Night cihazı yandan, kırmızı LED paneli görünüyor" loading="lazy" width="900" height="560"><figcaption>LED PANEL · YAN PROFİL</figcaption></figure>
-  <figure class="ph c3" data-speed="-0.06"><img src="assets/rednight/isik-yan.webp" alt="Cihazın altından yanağa düşen kırmızı ışık" loading="lazy" width="820" height="620"><figcaption>650 NM · KIRMIZI LED</figcaption></figure>
-  <figure class="ph c4" data-speed="0.16"><img src="assets/rednight/takma.webp" alt="" loading="lazy" width="540" height="720"><figcaption>KULLANIM</figcaption></figure>
-  <figure class="ph c5" data-speed="-0.1"><img src="assets/rednight/ems.webp" alt="Göz çevresinde EMS'in temsili görselleştirmesi" loading="lazy" width="860" height="600"><figcaption>10–1000 HZ · EMS · TEMSİLİ</figcaption></figure>
-</section>
-
-<!-- 6 · Bant -->
-<section class="band light" aria-label="Özellikler">
-  <svg class="stroke" viewBox="0 0 1600 420" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 300 C 180 80, 380 60, 520 220 S 820 380, 960 200 S 1250 20, 1380 170 S 1560 330, 1660 120" pathLength="1"/></svg>
-  <div class="band-row" aria-hidden="true"><span>RED NIGHT ✦ 650 NM ✦ 10–1000 HZ ✦ RED LIGHT ✦ EMS ✦ EYE THERAPY ✦ </span><span>RED NIGHT ✦ 650 NM ✦ 10–1000 HZ ✦ RED LIGHT ✦ EMS ✦ EYE THERAPY ✦ </span></div>
-  <p class="visually-hidden">Red Night: 650 nm kırmızı LED ışık ve 10–1000 Hz EMS.</p>
-</section>
-
-<!-- 7 · Çağrı -->
-<section class="camp dark" aria-labelledby="rn-cta">
-  <canvas class="topo" aria-hidden="true"></canvas>
-  <div class="camp-t">
-    <p class="cap">PLAYSKIN · RED LIGHT EMS EYE THERAPY</p>
-    <h2 id="rn-cta" class="huge">RED <em>Night</em></h2>
-    <p class="body">Kırmızı LED ışık (650 nm) ve göz çevresinde EMS (10–1000 Hz) bir arada. Göz çevresindeki ince çizgilerin görünümüne yönelik bakım.</p>
-    <div class="cta-row"><a class="pill" href="iletisim.html">Bilgi al ↗</a><a class="pill ghost" href="urunler.html">Tüm ürünler</a></div>
-    <p class="note">Görseller temsilidir. Kullanmadan önce kullanım kılavuzunu okuyun.</p>
-  </div>
-  <figure class="ph k1" data-speed="-0.1"><img src="assets/rednight/isik-yuz.webp" alt="" loading="lazy" width="540" height="720"></figure>
-  <figure class="ph k2" data-speed="0.12"><img src="assets/rednight/isik-yan.webp" alt="" loading="lazy" width="820" height="620"></figure>
-</section>
-
 </main>
-
-<!-- 8 · Alt bilgi -->
-<footer class="ft">
-  <div class="ft-panel">
-    <canvas class="topo" aria-hidden="true"></canvas>
-    <p class="ft-slogan">PLAY <em>your</em><br>SKIN.</p>
-    <span class="sig ft-sig">Red Night</span>
-    <img class="ft-prod" src="assets/rednight/paket.webp" alt="" aria-hidden="true" width="600" height="300">
-    <div class="ft-col ft-l"><p class="cap">SAYFALAR</p><a href="index.html">Ana Sayfa</a><a href="urunler.html">Ürünler</a><a href="laboratuvar.html">Laboratuvar</a><a href="hakkimizda.html">Hakkımızda</a><a class="pk" href="iletisim.html">İletişim</a></div>
-    <div class="ft-col ft-r"><p class="cap">BİZE ULAŞ</p><a href="iletisim.html">Bilgi al</a><a href="tel:+902163691369">+90 (216) 369-1369</a></div>
-    <div class="ft-bot"><span>© Tüm hakları saklıdır · Slimwell Group</span><a class="pill" href="iletisim.html">İş birlikleri ↗</a><span>İçerenköy, İstanbul</span></div>
-  </div>
-</footer>
-
-<script src="assets/yeni/yeni.js" defer></script>
+<footer class="dip"><div><span>© Playskin, Slimwell Group</span><span>İçerenköy, İstanbul</span><a href="mailto:info@playskin.com.tr">info@playskin.com.tr</a></div><div><a href="https://www.instagram.com/playskin.turkiye/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@playskin.turkiye" target="_blank" rel="noopener">YouTube</a><a href="https://www.facebook.com/playskinglobalofficial/" target="_blank" rel="noopener">Facebook</a><a href="politikalar.html">Politikalarımız</a><a href="#ust">Başa dön ↑</a></div></footer>
+<script type="module" src="assets/js/cihaz-sayfasi.js?467dc7f9"></script>
 </body>
 </html>
