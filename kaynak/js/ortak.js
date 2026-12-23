@@ -34,3 +34,21 @@ $$('.urun-serit').forEach(b=>{const s=$('.serit',b),o=$('.oklar',b),[g,i]=$$('bu
   addEventListener('pointermove',e=>{if(x0===null)return;const d=e.clientX-x0;if(!sur&&Math.abs(d)>6){sur=true;s.classList.add('suruklenir')}if(sur)s.scrollLeft=s0-d});
   const bit=()=>{if(x0===null)return;x0=null;s.classList.remove('suruklenir');if(sur){const ad=s.children[1].offsetLeft-s.children[0].offsetLeft;s.scrollTo({left:(s.scrollLeft>s0?Math.ceil:Math.floor)(s.scrollLeft/ad-(s.scrollLeft>s0?.15:-.15))*ad,behavior:az?'auto':'smooth'})}};addEventListener('pointerup',bit);addEventListener('pointercancel',bit);
   s.addEventListener('click',e=>{if(sur){e.preventDefault();sur=false}},true)});
+
+// Ana sayfadaki ürün slider'ı: ok, isim, sürükleme ve kendiliğinden geçiş. Zamanı alttaki çizginin dolması tutar.
+{const v=$('.kampanya');if(v){const K=$$('.vt-kare',v),D=$$('.vt-cubuk li button',v),sh=$('.vt-sahne',v),dg=$('.vt-dur',v),SURE=7000;let i=0,gec=0,durdu=az,uzer=false,odak=false,gorunur=false,son=0,A=[];
+  const isaret=()=>{K.forEach((k,j)=>{k.classList.toggle('vt-acik',j==i);k.inert=j!=i});D.forEach((d,j)=>{j==i?d.setAttribute('aria-current','true'):d.removeAttribute('aria-current');d.style.setProperty('--d',j==i&&durdu?1:0)})};
+  const git=(j,yon)=>{j=(j+K.length)%K.length;if(j==i)return;A.forEach(a=>a.finish());A=[];const e=K[i],y=K[j];i=j;gec=0;isaret();if(az)return;
+    e.classList.add('vt-gecis');y.style.zIndex=2;const s={duration:850,easing:'cubic-bezier(.7,0,.2,1)'};
+    A=[y.animate({clipPath:[yon>0?'inset(0 0 0 100%)':'inset(0 100% 0 0)','inset(0)']},s),$('img',y).animate({transform:[`translateX(${yon*9}%) scale(1.06)`,'none']},s),e.animate({transform:['none',`translateX(${-yon*7}%)`]},s)];
+    A[0].onfinish=()=>{e.classList.remove('vt-gecis');y.style.zIndex=''}};
+  const say=t=>{requestAnimationFrame(say);const f=Math.min(600,t-son);son=t;if(durdu||uzer||odak||!gorunur||document.hidden)return;gec+=f;if(gec>=SURE)git(i+1,1);D[i].style.setProperty('--d',(gec/SURE).toFixed(4))};
+  const dugme=()=>{dg.classList.toggle('vt-durdu',durdu);dg.setAttribute('aria-label',durdu?'Otomatik geçişi başlat':'Otomatik geçişi durdur')};
+  $('.vt-geri',v).addEventListener('click',()=>git(i-1,-1));$('.vt-ileri',v).addEventListener('click',()=>git(i+1,1));D.forEach((d,j)=>d.addEventListener('click',()=>git(j,j>i?1:-1)));
+  dg.addEventListener('click',()=>{durdu=!durdu;gec=0;dugme();isaret()});if(az)dg.hidden=true;
+  sh.addEventListener('pointerenter',e=>uzer=e.pointerType=='mouse');sh.addEventListener('pointerleave',()=>uzer=false);
+  v.addEventListener('focusin',e=>odak=e.target.matches(':focus-visible')&&e.target!=dg);v.addEventListener('focusout',()=>odak=false);
+  let x0=null,y0=0,sur=false;sh.addEventListener('pointerdown',e=>{sur=false;if(!e.button&&!e.target.closest('.vt-ok')){x0=e.clientX;y0=e.clientY}});
+  addEventListener('pointerup',e=>{if(x0===null)return;const d=e.clientX-x0;x0=null;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(e.clientY-y0)){sur=true;git(i+(d<0?1:-1),d<0?1:-1)}});addEventListener('pointercancel',()=>x0=null);
+  sh.addEventListener('dragstart',e=>e.preventDefault());sh.addEventListener('click',e=>{if(sur){e.preventDefault();sur=false}},true);
+  new IntersectionObserver(E=>gorunur=E.at(-1).isIntersecting,{threshold:.35}).observe(sh);v.classList.add('vt-hazir');dugme();isaret();if(!az)requestAnimationFrame(say)}}
