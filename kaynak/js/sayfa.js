@@ -5,6 +5,21 @@ const v=$('.vitrin');
 if(v&&!az){const g=()=>v.style.setProperty('--k',sik(0,1.2,scrollY/innerHeight).toFixed(4));addEventListener('scroll',g,{passive:true});g();
   addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){v.style.setProperty('--mx',(e.clientX/innerWidth-.5).toFixed(3));v.style.setProperty('--my',(e.clientY/innerHeight-.5).toFixed(3))}},{passive:true})}
 
+// Ürünler açılışı: kampanya duvarı. Sütunlar ters yönde akar; açılışta hızlı döner, kaydırmayı duyar, üzerine gelinen sütun durur.
+{const d=$('.duvar');if(d&&!az){const dg=$('.duvar-dur'),S=$$('ul',d).map((u,i)=>({u,L:$$('li',u),yon:i%2?1:-1,x:0,h:1}));let H,bosluk,durdu=false,gorunur=false,son=0,bas=0,sy=scrollY;
+  const olc=()=>{H=S[0].u.clientHeight;bosluk=parseFloat(getComputedStyle(S[0].u).getPropertyValue('--ara'))||18;S.forEach(s=>{let t=0;s.b=s.L.map(l=>{const h=l.offsetHeight,r=[t,h];t+=h+bosluk;return r});s.top=t;s.enb=Math.max(...s.b.map(r=>r[1]))+bosluk})};
+  const yaz=()=>S.forEach(s=>s.L.forEach((l,i)=>{const y=((s.b[i][0]+s.x+s.enb)%s.top+s.top)%s.top-s.enb;l.style.transform=`translate3d(0,${y.toFixed(1)}px,0)`;l.style.opacity=y<H?1:0}));
+  const ciz=t=>{if(!gorunur)return;requestAnimationFrame(ciz);const f=Math.min(50,Math.max(0,t-son))/1000;son=t;bas+=f;const ks=Math.min(700,Math.abs(scrollY-sy)*14);sy=scrollY;
+    S.forEach((s,i)=>{const od=s.u.contains(document.activeElement)&&document.activeElement.matches(':focus-visible'),dur=durdu||od||s.u.matches(':hover');s.h+=((dur?0:1)-s.h)*Math.min(1,f*6);if(dur&&s.h<.01)s.h=0;
+      s.x+=s.yon*s.h*((26+i*7)+1500*Math.exp(-bas*2.6)+ks)*f});yaz()};
+  const oyna=()=>$$('video',d).forEach(v=>{const r=v.getBoundingClientRect();gorunur&&!durdu&&r.bottom>0&&r.top<innerHeight?v.play().catch(()=>{}):v.pause()});
+  // vitrin yapışkan: üstünü katalog örtünce gözlemci bunu görmez, kaydırmaya bakılır
+  const bak=()=>{const g=scrollY<innerHeight&&!document.hidden;if(g==gorunur)return;gorunur=g;d.classList.toggle('akis-durdu',!g||durdu);oyna();if(g){son=performance.now();sy=scrollY;requestAnimationFrame(ciz)}};
+  d.classList.add('duvar-hazir');olc();yaz();new ResizeObserver(()=>{olc();yaz()}).observe(d);addEventListener('scroll',bak,{passive:true});document.addEventListener('visibilitychange',bak);bak();
+  d.addEventListener('dragstart',e=>e.preventDefault());
+  d.addEventListener('focusin',e=>{d.scrollTop=d.scrollLeft=0;if(!e.target.matches(':focus-visible'))return;const l=e.target.closest('li'),s=S.find(s=>s.L.includes(l)),r=s.b[s.L.indexOf(l)];let h=(H-r[1])/2-r[0]-s.x;h=((h+s.top/2)%s.top+s.top)%s.top-s.top/2;s.x+=h;s.h=0;yaz();requestAnimationFrame(()=>scrollTo({top:0,behavior:'instant'}))});
+  dg.addEventListener('click',()=>{durdu=!durdu;dg.classList.toggle('vt-durdu',durdu);dg.setAttribute('aria-label',durdu?'Görselleri oynat':'Görselleri durdur');d.classList.toggle('akis-durdu',durdu);oyna()})}}
+
 const kt=$('#katalog');
 if(kt){const B=$$('.suz button',kt),K=$$('.izgara li[data-k]',kt),ar=$('#ara'),say=$('#say'),bos=$('#bos'),sade=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
   const T=K.map(e=>sade(e.textContent));let sec='';

@@ -89,14 +89,22 @@ for f in sorted((K/'sayfalar').glob('*.html')):
     sayfa(f.name,m['baslik'],m['aciklama'],ic,m['js'],m.get('film',''))
 
 # ürünler
-sis=[('pink-mist',66,-1.5,.5),('nad-serum',50,-.5,1.1),('cc-cream',72,.4,.7),('vitamin-c',54,1.5,.95)]
+# açılıştaki duvar: sütun sütun kampanya görselleri ve videolar (dosya, en, boy, ürün sayfası, ad)
+G='assets/lab/gallery/';VD='assets/lab/video/';CC=('urun/cc-cream.html','CC Cream');DC=('urun/derma-calm-recovery-cream.html','Derma Calm')
+DUVAR=[
+ [(G+'nad-serum-ed.webp',1080,1350,'urun/nad-peptide-boosting-concentrate-serum.html','NAD+ Peptide'),(G+'cc-hands.webp',720,1279,*CC),(G+'vitalshot-city.webp',720,1279,'urun/vital-shot-100-300.html','Vital Shot 300'),(G+'derma-water.webp',720,1279,*DC)],
+ [(VD+'dermacalm',540,960,*DC),(G+'vitamin-c-ed.webp',1080,1350,'urun/vitamin-c-hexapeptide-serum.html','Vitamin C Hexapeptide'),(G+'cc-street.webp',720,1279,*CC),('assets/katalog/aha-bha.webp',900,1256,'urun/aha-bha-red-peel-booster.html','AHA BHA Red Peel')],
+ [(G+'pink-mist-ed.webp',1080,1350,'urun/mesoclean-pink-cleansing-mist.html','Pink Cleansing Mist'),(VD+'cc-model',540,960,*CC),(G+'derma-splash.webp',720,1279,*DC),(VD+'led-story',720,1280,'iletisim.html?konu=LED%20Face%20Mask','LED Face Mask')]]
+def kare(d,w,h,l,ad):
+    m=f'<img src="{d}" alt="" width="{w}" height="{h}" draggable="false">' if d.endswith('.webp') else f'<video src="{d}.mp4" poster="{d}-poster.jpg" width="{w}" height="{h}" muted loop playsinline preload="none" aria-hidden="true"></video>'
+    return f'<li style="--o:{w}/{h}"><a href="{l}" draggable="false">{m}<span>{ad}</span></a></li>'
 sirali=[u for _,ad in KAT for u in U if u['kat']==ad]
 li=[f'<li data-k="{KID[u["kat"]]}">{kart(u)}</li>' for u in sirali]
 li.insert(6,'<li class="ara-kart"><a href="red-light.html"><img src="assets/rednight/isik-yuz.webp" alt="" loading="lazy" style="object-position:50% 45%"><span>Red Light<small>Göz çevresi için kırmızı LED ve EMS</small></span></a></li>')
 li.insert(24,'<li class="ara-kart"><a href="cilt-tipleri.html"><img src="assets/katalog/lab-model.webp" alt="" loading="lazy" style="object-position:50% 22%"><span>Cildin neye ihtiyaç duyuyor?<small>Beş cilt tipi için adım adım rutin</small></span></a></li>')
 sayfa('urunler.html','Ürünler: 69 profesyonel bakım ürünü | Playskin','Lipozom ve eksozom teknolojileriyle geliştirilen profesyonel bakım ürünleri: mezoterapi, serum, nemlendirici, temizleyici, peeling, güneş, vücut, göz bakımı ve maskeler.',f'''<main>
-<section class="vitrin"><h1 class="dev">ÜRÜNLER</h1><div class="siseler" aria-hidden="true">{''.join(f'<img src="assets/lab/{n}.webp" alt="" style="--b:{b};--d:{d};--y:{y}">' for n,b,d,y in sis)}</div>
-<div class="alt"><p>Lipozom ve eksozom teknolojileriyle geliştirilen profesyonel bakım ürünleri.</p><a class="dg" href="#katalog">Kataloğa geç</a></div></section>
+<section class="vitrin duvarli"><div class="tanit"><h1 class="dev">ÜRÜNLER</h1><p>Lipozom ve eksozom teknolojileriyle geliştirilen profesyonel bakım ürünleri.</p><div class="sag"><a class="dg" href="#katalog">Kataloğa geç</a><button type="button" class="vt-dur duvar-dur" aria-label="Görselleri durdur"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="d" d="M8 5v14M16 5v14"/><path class="o" d="M8 5l11 7-11 7z"/></svg></button></div></div>
+<div class="duvar" role="group" aria-label="Kampanya görselleri"><div class="egik">{''.join('<ul>'+''.join(kare(*x) for x in S)+'</ul>' for S in DUVAR)}</div></div></section>
 <div class="panel" id="icerik"><section id="katalog" style="scroll-margin-top:60px"><div class="ustbilgi"><h2 class="h">Katalog</h2><p>Mezoterapi ürünleri kabin içindir. Diğer sekiz kategori hem kabinde hem ev devam bakımında yer alır. Ürünlerimiz güzellik merkezleri, klinikler ve profesyonel işletmelere yöneliktir.</p></div>
 <div class="suz" role="group" aria-label="Kategori"><button type="button" data-k="" aria-pressed="true">Tümü</button>{''.join(f'<button type="button" data-k="{a}" aria-pressed="false">{b}</button>' for a,b in KAT)}</div>
 <div class="arac"><input id="ara" type="search" placeholder="Ürün ara" aria-label="Ürün ara"><p id="say" role="status">{len(U)} ürün</p></div>
