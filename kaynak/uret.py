@@ -39,7 +39,7 @@ def sayfa(yol,baslik,aciklama,ic,js='sayfa',film='',og='assets/red/red-light-pay
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(baslik)}</title>
 <meta name="description" content="{e(aciklama)}">
-<meta name="theme-color" content="#cfcec9">
+<meta name="theme-color" content="#e3e0da">
 <meta property="og:title" content="{e(baslik)}">
 <meta property="og:description" content="{e(aciklama)}">
 <meta property="og:image" content="https://serkankucukfirat.github.io/playskin-web/{og}">
@@ -93,7 +93,7 @@ li=[f'<li data-k="{KID[u["kat"]]}">{kart(u)}</li>' for u in sirali]
 li.insert(6,'<li class="ara-kart"><a href="red-light.html"><img src="assets/rednight/isik-yuz.webp" alt="" loading="lazy" style="object-position:50% 45%"><span>Red Light<small>Göz çevresi için kırmızı LED ve EMS</small></span></a></li>')
 li.insert(24,'<li class="ara-kart"><a href="cilt-tipleri.html"><img src="assets/katalog/lab-model.webp" alt="" loading="lazy" style="object-position:50% 22%"><span>Cildin neye ihtiyaç duyuyor?<small>Beş cilt tipi için adım adım rutin</small></span></a></li>')
 sayfa('urunler.html','Ürünler: 69 profesyonel bakım ürünü | Playskin','Lipozom ve eksozom teknolojileriyle geliştirilen profesyonel bakım ürünleri: mezoterapi, serum, nemlendirici, temizleyici, peeling, güneş, vücut, göz bakımı ve maskeler.',f'''<main>
-<section class="vitrin"><h1 class="dev kz">ÜRÜNLER</h1><div class="siseler" aria-hidden="true">{''.join(f'<img src="assets/lab/{n}.webp" alt="" style="--b:{b};--d:{d};--y:{y}">' for n,b,d,y in sis)}</div>
+<section class="vitrin"><h1 class="dev">ÜRÜNLER</h1><div class="siseler" aria-hidden="true">{''.join(f'<img src="assets/lab/{n}.webp" alt="" style="--b:{b};--d:{d};--y:{y}">' for n,b,d,y in sis)}</div>
 <div class="alt"><p>Lipozom ve eksozom teknolojileriyle geliştirilen profesyonel bakım ürünleri.</p><a class="dg" href="#katalog">Kataloğa geç</a></div></section>
 <div class="panel" id="icerik"><section id="katalog" style="scroll-margin-top:60px"><div class="ustbilgi"><h2 class="h">Katalog</h2><p>Mezoterapi ürünleri kabin içindir. Diğer sekiz kategori hem kabinde hem ev devam bakımında yer alır. Ürünlerimiz güzellik merkezleri, klinikler ve profesyonel işletmelere yöneliktir.</p></div>
 <div class="suz" role="group" aria-label="Kategori"><button type="button" data-k="" aria-pressed="true">Tümü</button>{''.join(f'<button type="button" data-k="{a}" aria-pressed="false">{b}</button>' for a,b in KAT)}</div>
@@ -148,7 +148,7 @@ def govde(b,ad=''):
 duz=lambda s:html.unescape(re.sub('<[^>]+>','',s)).strip()
 yk=lambda y,k='',h='h2':f'<a href="{k}yazi/{y["slug"]}.html"><figure><img src="{k}assets/yazi/{y["slug"]}.webp" alt="" width="1200" height="1131" loading="lazy"></figure><{h}>{e(y["ad"])}</{h}><time datetime="{y["tarih"]}">{tarih(y["tarih"])}</time></a>'
 sayfa('blog.html','Blog: cilt bilimi ve bakım rutinleri | Playskin','Cilt bilimi, içerikler ve bakım rutinleri üzerine yazılar.',f'''<main>
-<section class="vitrin uv bv"><h1 class="dev m">BLOG</h1><a class="isik" href="yazi/{Y[2]['slug']}.html" aria-label="{e(Y[2]['ad'])}"><img src="assets/yazi/{Y[2]['slug']}.webp" alt="" width="1200" height="1131"></a>
+<section class="vitrin uv bv"><h1 class="dev">BLOG</h1><a class="isik" href="yazi/{Y[2]['slug']}.html" aria-label="{e(Y[2]['ad'])}"><img src="assets/yazi/{Y[2]['slug']}.webp" alt="" width="1200" height="1131"></a>
 <div class="alt"><p>Cilt bilimi, içerikler ve bakım rutinleri üzerine yazılar.</p><p>{len(Y)} yazı</p></div></section>
 <div class="panel" id="icerik"><ul class="yazilar">{''.join('<li>'+yk(y)+'</li>' for y in Y)}</ul></div>
 {kapanis('','ÜRÜNLER','Yazılarda geçen ürünlerin hepsi katalogda.','urunler.html')}''')
@@ -174,7 +174,7 @@ for eski,kid,baslik in TIP:
     lis.append(f'<li><a href="#{kid}">{baslik}<small>{len(ad)} adım</small></a></li>')
     bol.append(f'<section class="rutin" id="{kid}"><div class="iki tip-ust"><h2 class="h">{baslik}</h2><p>{e(" ".join(giris)).replace("dokusununun","dokusunun")}</p></div><ol class="serit" tabindex="0" aria-label="{baslik} rutini">{"".join(f"""<li><a href="urun/{s}.html"><span class="kab2"><img src="assets/urun/{s}-k.webp" alt="" width="560" height="560" loading="lazy"></span><b>{n+1}. {e(t)}</b><h3>{e(a)}</h3></a>{"".join(f"<p>{e(x)}</p>" for x in p)}</li>""" for n,(t,s,a,p) in enumerate(ad))}</ol></section>')
 sayfa('cilt-tipleri.html','Cilt tipine göre bakım rutinleri | Playskin','Yağlı, kuru, karma, hiperpigmente ve olgun ciltler için Playskin ürünleriyle adım adım bakım rutinleri.',f'''<main>
-<section class="vitrin uv bv"><h1 class="dev c kz"><span>CİLDİNİ</span><span>TANI.</span></h1><div class="isik"><img src="assets/yazi/cilt-tipinizi-nasil-anlarsiniz-cilt-tipleri-ve-ozellikleri.webp" alt="" width="1200" height="1131"></div><div class="alt"><p>Beş cilt tipi için, Playskin ürünleriyle adım adım bakım.</p><a class="dg" href="#icerik">Cilt tipini seç</a></div></section>
+<section class="vitrin uv bv"><h1 class="dev c"><span>CİLDİNİ</span><span>TANI.</span></h1><div class="isik"><img src="assets/yazi/cilt-tipinizi-nasil-anlarsiniz-cilt-tipleri-ve-ozellikleri.webp" alt="" width="1200" height="1131"></div><div class="alt"><p>Beş cilt tipi için, Playskin ürünleriyle adım adım bakım.</p><a class="dg" href="#icerik">Cilt tipini seç</a></div></section>
 <div class="panel" id="icerik"><section><h2 class="h k">Bugün cildin neye ihtiyaç duyuyor?</h2><ul class="tipler" style="margin-top:34px">{''.join(lis)}</ul></section>{''.join(bol)}</div>
 {kapanis('','BİLGİ AL','Cildine uygun rutin için uzmanımıza danış.','iletisim.html')}''')
 
@@ -194,7 +194,7 @@ for t,s in o:
 sayfa('politikalar.html','Politikalarımız | Playskin','Çerez politikası, gizlilik politikası ve kişisel verilerin korunmasına ilişkin aydınlatma metni.',f'''<main>
 <section class="vitrin uv yv" style="height:62vh;min-height:400px"><div class="yaz"><h1>Politikalarımız</h1><p class="dgl">{''.join(f'<a class="dg s" href="#{i}"><span>{t if len(t)<30 else "Aydınlatma metni"}</span></a>' for i,t in bs)}</p></div></section>
 <div class="panel" id="icerik"><article class="makale belge">{g}</article></div></main>''')
-sayfa('404.html','Sayfa bulunamadı | Playskin','Aradığınız sayfa bulunamadı.','''<main id="icerik"><section class="son2" style="min-height:88vh"><h1 class="dev kz" style="padding:.1em .04em">404</h1><p>Aradığınız sayfa taşınmış ya da kaldırılmış olabilir.</p><p class="dgl"><a class="dg" href="/playskin-web/index.html">Ana sayfaya dön</a><a class="dg s" href="/playskin-web/urunler.html"><span>Ürünlere bak</span></a></p></section></main>''',taban='/playskin-web/')
+sayfa('404.html','Sayfa bulunamadı | Playskin','Aradığınız sayfa bulunamadı.','''<main id="icerik"><section class="son2" style="min-height:88vh"><h1 class="dev" style="padding:.1em .04em">404</h1><p>Aradığınız sayfa taşınmış ya da kaldırılmış olabilir.</p><p class="dgl"><a class="dg" href="/playskin-web/index.html">Ana sayfaya dön</a><a class="dg s" href="/playskin-web/urunler.html"><span>Ürünlere bak</span></a></p></section></main>''',taban='/playskin-web/')
 (R/'urun.html').write_text('<!doctype html><html lang="tr"><meta charset="utf-8"><title>NAD+ Peptide Serum | Playskin</title><meta http-equiv="refresh" content="0;url=urun/nad-peptide-boosting-concentrate-serum.html"><link rel="canonical" href="urun/nad-peptide-boosting-concentrate-serum.html"><a href="urun/nad-peptide-boosting-concentrate-serum.html">NAD+ Peptide Serum</a></html>\n')
 print(len(U),'ürün,',len(Y),'yazı,',len(TIP),'cilt tipi')
 

@@ -47,7 +47,7 @@ function kur(){
       float a=max(dot(n,normalize(vec3(-.5,.75,.6))),0.),s=pow(max(dot(n,normalize(vec3(-.35,.6,.9))),0.),34.);float e=max(c.r-c.b,0.);
       // gümüş: yansıyan sedef oda (üstte ışık, ufukta koyu bant, altta geri yansıma)
       vec3 w=reflect(vec3(0.,0.,-1.),n);float o1=smoothstep(-.05,.62,w.y-w.x*.3),o2=exp(-pow((w.y+.2-w.x*.12)*2.7,2.)),o3=smoothstep(-.45,-.95,w.y),o4=exp(-pow((w.y-.5+w.x*.2)*5.,2.));float y=.3+.78*o1-.24*o2+.42*o3+.22*o4;
-      vec3 o=c*y*(.62+.45*a)+s*.9+e*c*.25;vec3 sis=vec3(.68,.67,.64);gl_FragColor=vec4(mix(sis,o,(1.-.72*d)*ac*ks),1.);
+      vec3 o=c*y*(.62+.45*a)+s*.9+e*c*.25;vec3 sis=vec3(.79,.77,.73);gl_FragColor=vec4(mix(sis,o,(1.-.72*d)*ac*ks),1.);
       #include <colorspace_fragment>
       }`});
     const nokta=new THREE.Points(geo,mat);nokta.frustumCulled=false;const T=new THREE.Group();T.add(nokta);const sahne=new THREE.Scene();sahne.add(T);const kam=new THREE.PerspectiveCamera(24,1,1,120);kam.position.z=38;let taban;
