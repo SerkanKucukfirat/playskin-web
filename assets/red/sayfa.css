@@ -188,3 +188,14 @@ address{font-style:normal}
 .canli [data-film=tur] #dalga{-webkit-mask-image:linear-gradient(90deg,#000 46%,transparent 62%);mask-image:linear-gradient(90deg,#000 46%,transparent 62%)}
 @media(max-width:760px){.canli [data-film=tur] #dalga{-webkit-mask-image:linear-gradient(#000 52%,transparent 66%);mask-image:linear-gradient(#000 52%,transparent 66%)}}
 .menu-acik .ust::before{content:none!important}
+
+/* ana sayfa: videolar ve kampanya görselleri, kavisli akış */
+.akis{margin-top:clamp(80px,10vw,160px)}.akis .bas,.akis .sag{display:flex;align-items:center;gap:12px}.akis .bas{justify-content:space-between;flex-wrap:wrap;gap:20px}
+.akis-dur{display:none}.akis-hazir .akis-dur{display:grid}.akis-dur svg{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.akis-durdu .akis-dur .d{display:none}.akis-durdu .akis-dur .o{display:block}
+.akis-yol{--ky:clamp(360px,min(58svh,42vw),680px);display:flex;gap:18px;overflow-x:auto;margin:36px calc(var(--kn)*-1) 0;padding:0 var(--kn) 18px;list-style:none}
+.akis-yol li{flex:none;height:var(--ky);aspect-ratio:var(--o);margin-bottom:44px}.akis-yol a{display:block;height:100%;text-decoration:none;color:var(--murekkep)}
+.akis-yol img,.akis-yol video{width:100%;height:100%;object-fit:cover;border-radius:clamp(16px,1.6vw,26px);background:#d9d6cf;box-shadow:0 26px 50px -26px rgba(40,36,28,.5);pointer-events:none}
+.akis-yol span{display:block;padding-top:12px;font-weight:500;font-size:clamp(1rem,1.15vw,1.2rem);line-height:1.3;white-space:nowrap}
+.akis-hazir .akis-yol{display:block;position:relative;overflow:hidden;height:calc(var(--ky)*1.34 + 60px);margin-top:0;padding:0;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}.akis-hazir .akis-yol.suruklenir,.akis-hazir .suruklenir a{cursor:grabbing}
+.akis-hazir .akis-yol li{position:absolute;left:50%;top:calc(var(--ky)*.15);margin:0;translate:-50% 0;will-change:transform}
+@media(max-width:760px){.akis-yol{--ky:clamp(330px,54svh,460px)}}

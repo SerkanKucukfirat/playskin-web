@@ -76,13 +76,11 @@ def cesit(L,n,ilk=(),haric=()):
     sira=[g[i] for i in range(max(map(len,gr))) for g in gr if i<len(g)]
     return (list(ilk)+sira)[:n]
 def slider(L,k,href,yazi):return f'<section class="urun-serit" aria-labelledby="diger"><div class="bas"><h2 class="h" id="diger">Diğer ürünler</h2><div class="sag"><a class="dg s" href="{k}{href}"><span>{yazi}</span></a><div class="oklar" hidden><button type="button" aria-label="Önceki ürünler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="Sonraki ürünler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div></div><ul class="serit" tabindex="0" aria-label="Diğer ürünler">{"".join("<li>"+kart(u,k)+"</li>" for u in L)}</ul></section>'
-VIT={'nad-peptide-boosting-concentrate-serum','vitamin-c-hexapeptide-serum','cc-cream','mesoclean-pink-cleansing-mist'}
 
 # elle yazılan sayfalar
 for f in sorted((K/'sayfalar').glob('*.html')):
     s=f.read_text();m=dict(re.findall(r'^(?:<!-- )?(\w+): (.*?)(?: -->)?$',s[:s.index('-->')+3],flags=re.M))
     ic=s[s.index('-->')+3:]
-    if f.name=='index.html':assert '<!-- slider -->' in ic;ic=ic.replace('<!-- slider -->',slider(cesit(U,18,haric=VIT),'','urunler.html','Tüm ürünler'))
     if f.name=='iletisim.html':ic=ic.replace('</main>',kapanis('','ARAYIN','+90 (216) 369-1369','tel:+902163691369'))
     sayfa(f.name,m['baslik'],m['aciklama'],ic,m['js'],m.get('film',''))
 

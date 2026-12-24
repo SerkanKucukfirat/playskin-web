@@ -12,8 +12,8 @@ mb.addEventListener('click',()=>menu(mn.hidden));
 addEventListener('keydown',e=>{if(mn.hidden)return;if(e.key=='Escape')menu(false);
   if(e.key=='Tab'){const L=[mb,...$$('a',mn)],i=L.indexOf(document.activeElement);if(e.shiftKey?i<=0:i==L.length-1){e.preventDefault();L[e.shiftKey?L.length-1:0].focus()}}});
 
-const vg=new IntersectionObserver(E=>E.forEach(e=>e.isIntersecting&&!az?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.2});
-$$('video').forEach(v=>{if(az)v.controls=true;vg.observe(v)});
+const vg=new IntersectionObserver(E=>E.forEach(e=>e.isIntersecting&&!az&&!e.target.closest('.akis-durdu')?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.2});
+$$('video').forEach(v=>{if(az&&!v.closest('a'))v.controls=true;vg.observe(v)});
 
 const ust=$('.ust'),acik=$$('.panel');
 const renk=()=>ust.classList.toggle('koyu',acik.some(p=>{const r=p.getBoundingClientRect();return r.top<40&&r.bottom>40}));
@@ -52,3 +52,26 @@ $$('.urun-serit').forEach(b=>{const s=$('.serit',b),o=$('.oklar',b),[g,i]=$$('bu
   addEventListener('pointerup',e=>{if(x0===null)return;const d=e.clientX-x0;x0=null;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(e.clientY-y0)){sur=true;git(i+(d<0?1:-1),d<0?1:-1)}});addEventListener('pointercancel',()=>x0=null);
   sh.addEventListener('dragstart',e=>e.preventDefault());sh.addEventListener('click',e=>{if(sur){e.preventDefault();sur=false}},true);
   new IntersectionObserver(E=>gorunur=E.at(-1).isIntersecting,{threshold:.35}).observe(sh);v.classList.add('vt-hazir');dugme();isaret();if(!az)requestAnimationFrame(say)}}
+
+// Ana sayfadaki akış: videolar ve kampanya görselleri kavisli bir şeritte döner. Bölüm ekrana girerken desteden açılır, sürüklenir, kaydırma hızını duyar.
+{const b=$('.akis');if(b&&!az){const kap=$('.akis-yol',b),L=$$('li',kap),dg=$('.akis-dur',b);let W,R,top,yer,x=0,hiz=0,acik=0,durdu=false,uzer=false,hedef=null,son=0,gorunur=false,sy=scrollY,tut=null,x0=0,surdu=false,tz=0;
+  const olc=()=>{W=kap.clientWidth;R=Math.max(W*.72,640);kap.style.perspective=Math.max(W*.95,900)+'px';const ar=W<760?14:24;top=0;yer=L.map(l=>{const w=l.offsetWidth,m=top+w/2;top+=w+ar;return m})};
+  const sar=v=>(((v+top/2)%top)+top)%top-top/2;
+  const ciz=t=>{if(!gorunur)return;requestAnimationFrame(ciz);const f=Math.min(50,Math.max(0,t-son))/1000;son=t;
+    const a=sik(0,1,(innerHeight*1.02-kap.getBoundingClientRect().top)/(innerHeight*.62));acik+=(a-acik)*Math.min(1,f*7);const e=ad(0,1,acik),k=1-e;
+    const ks=Math.abs(scrollY-sy),od=document.activeElement;sy=scrollY;
+    if(tut===null){if(hedef!==null){const d=sar(hedef-x);x+=d*Math.min(1,f*6);if(Math.abs(d)<.5)hedef=null;hiz=0}
+      else{hiz*=Math.pow(.06,f);x+=hiz*f;if(!durdu&&!uzer&&!(kap.contains(od)&&od.matches(':focus-visible')))x+=(38+Math.min(420,ks*9))*f*e}}
+    L.forEach((l,i)=>{const q=sar(yer[i]-x)*e/R,g=Math.abs(q)<1.15;l.style.opacity=g?1:0;l.style.pointerEvents=g&&e>.6?'':'none';if(!g)return;
+      l.style.transform=`translate3d(${(R*Math.sin(q)).toFixed(1)}px,${(k*70).toFixed(1)}px,${(R*(1-Math.cos(q))-k*(120+i*3)).toFixed(1)}px) rotateY(${(-q).toFixed(4)}rad) rotateZ(${(k*((i*37%17)-8)*1.3).toFixed(2)}deg)`})};
+  new IntersectionObserver(E=>{const g=E.at(-1).isIntersecting;if(g&&!gorunur){gorunur=true;son=performance.now();sy=scrollY;$$('img',kap).forEach(i=>i.loading='eager');requestAnimationFrame(ciz)}else gorunur=g},{rootMargin:'25% 0px'}).observe(kap);
+  b.classList.add('akis-hazir');olc();new ResizeObserver(olc).observe(kap);
+  kap.addEventListener('pointerover',e=>uzer=e.pointerType=='mouse'&&!!e.target.closest('a'));kap.addEventListener('pointerleave',()=>uzer=false);
+  kap.addEventListener('pointerdown',e=>{surdu=false;if(!e.button){tut=x0=e.clientX;hedef=null;hiz=0}});
+  addEventListener('pointermove',e=>{if(tut===null)return;if(!surdu&&Math.abs(e.clientX-x0)>6){surdu=true;kap.classList.add('suruklenir')}
+    if(surdu){const d=tut-e.clientX,n=performance.now();x+=d;hiz=hiz*.6+d/Math.max(.008,(n-tz)/1000)*.4;tz=n;tut=e.clientX}});
+  const bit=()=>{if(tut===null)return;tut=null;hiz=performance.now()-tz>90?0:sik(-2200,2200,hiz);kap.classList.remove('suruklenir')};addEventListener('pointerup',bit);addEventListener('pointercancel',bit);
+  kap.addEventListener('dragstart',e=>e.preventDefault());kap.addEventListener('click',e=>{if(surdu){e.preventDefault();surdu=false}},true);
+  kap.addEventListener('focusin',e=>{kap.scrollLeft=0;if(e.target.matches(':focus-visible'))hedef=yer[L.indexOf(e.target.closest('li'))]});
+  dg.addEventListener('click',()=>{durdu=!durdu;b.classList.toggle('akis-durdu',durdu);dg.setAttribute('aria-label',durdu?'Akışı başlat':'Akışı durdur');
+    $$('video',kap).forEach(v=>{const r=v.getBoundingClientRect();if(durdu)v.pause();else if(r.right>0&&r.left<innerWidth)v.play().catch(()=>{})})})}}
