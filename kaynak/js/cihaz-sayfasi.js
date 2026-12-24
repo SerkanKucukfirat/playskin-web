@@ -1,4 +1,4 @@
-// Red Night cihazının oynadığı sayfalar: ana sayfa ve red-night.html
+// Red Light cihazının oynadığı sayfalar: ana sayfa ve red-light.html
 import * as THREE from 'three';
 import {$,az,sik,ad,kok,kaydirma} from './ortak.js';
 import {sahneler,ara,kucuk} from './sahne.js';
@@ -18,20 +18,20 @@ function kur(){
   const F=FILM[document.body.dataset.film||'ana'];
   r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=1.12;
   const sahne=new THREE.Scene(),kam=new THREE.PerspectiveCamera(24,1,1,120);kam.position.z=38;
-  // stüdyo: yumuşak ışık kutuları, kenarda mavi
+  // stüdyo: açık sedef oda; koyu şeritler beyaz gövdenin kenarını belirginleştirir
   const st=new THREE.Scene(),kutu=(w,h,x,y,z,c,g)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:new THREE.Color(c).multiplyScalar(g),side:THREE.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);st.add(m)};
-  st.background=new THREE.Color(0x050507);
-  kutu(12,4,-3,10,5,0xffffff,5.5);kutu(3,10,-11,2,3,0xfff4f0,2.6);kutu(2.4,12,11,1,-1,0x3a6bff,5);kutu(14,1.2,0,-9,6,0x8fa4d8,.9);kutu(5,3,6,5,10,0xffffff,1.3);kutu(9,5,0,4,-12,0xffffff,1.1);
+  st.background=new THREE.Color(0x8d8c88);
+  kutu(12,4,-3,10,5,0xffffff,5.5);kutu(3,10,-11,2,3,0xfff4f0,2.6);kutu(2.4,12,11,1,-1,0xffffff,3);kutu(3,9,8,-1,-9,0x15151a,1);kutu(3,9,-9,-2,-8,0x15151a,1);kutu(16,5,0,-10,3,0x1c1c20,1);kutu(5,3,6,5,10,0xffffff,1.3);kutu(9,5,0,4,-12,0xffffff,1.1);
   const pm=new THREE.PMREMGenerator(r);sahne.environment=pm.fromScene(st,.02).texture;pm.dispose();sahne.environmentIntensity=.8;
-  const mavi=new THREE.DirectionalLight(0x2b5bff,2.2);mavi.position.set(12,3,-6);sahne.add(mavi);
+  const mavi=new THREE.DirectionalLight(0x2b5bff,.25);mavi.position.set(12,3,-6);sahne.add(mavi);
   const ana=new THREE.DirectionalLight(0xffffff,.7);ana.position.set(-6,10,9);sahne.add(ana);
   const TL=new THREE.TextureLoader();
   Promise.all(['logo-cihaz.webp','oluk.webp'].map(f=>TL.loadAsync('assets/red/'+f))).then(([logo,normal])=>{
     logo.colorSpace=THREE.SRGBColorSpace;
     const D=cihaz({logo,normal,az:kucuk()}),T=new THREE.Group();T.add(D);sahne.add(T);
-    const hc=document.createElement('canvas');hc.width=hc.height=256;const hx=hc.getContext('2d'),hg=hx.createRadialGradient(128,128,0,128,128,128);hg.addColorStop(0,'rgba(255,40,24,.75)');hg.addColorStop(.35,'rgba(230,20,14,.26)');hg.addColorStop(1,'rgba(160,0,0,0)');hx.fillStyle=hg;hx.fillRect(0,0,256,256);
+    const hc=document.createElement('canvas');hc.width=hc.height=256;const hx=hc.getContext('2d'),hg=hx.createRadialGradient(128,128,0,128,128,128);hg.addColorStop(0,'rgba(255,40,24,.62)');hg.addColorStop(.35,'rgba(255,50,36,.24)');hg.addColorStop(1,'rgba(255,70,55,0)');hx.fillStyle=hg;hx.fillRect(0,0,256,256);
     const ht=new THREE.CanvasTexture(hc);ht.colorSpace=THREE.SRGBColorSpace;
-    const hale=[-1,1].map(k=>{const s=new THREE.Sprite(new THREE.SpriteMaterial({map:ht,blending:THREE.AdditiveBlending,depthWrite:false,transparent:true}));s.position.set(k*4.9,-.1,-1.4);D.add(s);return s});
+    const hale=[-1,1].map(k=>{const s=new THREE.Sprite(new THREE.SpriteMaterial({map:ht,depthWrite:false,transparent:true}));s.position.set(k*4.9,-.1,-1.4);D.add(s);return s});
     // sürükleyerek çevirme
     let sur=0,hiz=0,tut=null;const te=$('.tut');
     if(te){te.addEventListener('pointerdown',e=>{tut=e.clientX;te.setPointerCapture(e.pointerId)});te.addEventListener('pointermove',e=>{if(tut!==null){hiz=(e.clientX-tut)*.009;sur+=hiz;tut=e.clientX}});
@@ -42,7 +42,7 @@ function kur(){
       const f=sik(0,1,(p-F.hz[0])/F.hz[1]),n=kucuk()?16:26;
       for(let i=0;i<n;i++){const u=i/(n-1)-.5,y0=H*(.5+u*.62),amp=H*(.115-.12*Math.abs(u))*(1-.45*f),k=(2+f*26)*(1+u*.12);
         dx.beginPath();for(let x=-4;x<=W+4;x+=f>.6?3:5){const q=x/W,z=Math.exp(-Math.pow((q-.5)*2.5,2)),y=y0+Math.sin(q*k*6.283-t*(.0014+.002*f)+u*5)*amp*z;x<0?dx.moveTo(x,y):dx.lineTo(x,y)}
-        const a=1-Math.abs(u)*2;dx.strokeStyle=`rgba(${70+60*a|0},${115+50*a|0},255,${g*(.75-Math.abs(u)*1.1)})`;dx.lineWidth=1.4;dx.stroke()}};
+        const a=1-Math.abs(u)*2;dx.strokeStyle=`rgba(${60-30*a|0},${95-25*a|0},214,${g*(.7-Math.abs(u)*1.05)})`;dx.lineWidth=1.4;dx.stroke()}};
     sahneler({
       boyut(W,H){const d=Math.min(devicePixelRatio,kucuk()?1.75:2),q=Math.min(1.5,d);r.setPixelRatio(d);r.setSize(W,H,false);kam.aspect=W/H;kam.updateProjectionMatrix();
         const gen=2*38*Math.tan(12*Math.PI/180)*kam.aspect;taban=W/H<.8?gen*.86/15:Math.min(1.12,gen*.56/15);dalga.width=W*q;dalga.height=H*q;dx.setTransform(q,0,0,q,0,0)},
@@ -52,7 +52,7 @@ function kur(){
         const buyuk=dar?Math.min(k[6],F.sur?.92:1.12):k[6];
         T.position.set(dar?0:k[4]*Math.min(1,W/H/1.7),k[5]*(dar&&p>5?.1:1)+(dar&&F.sur&&p>1&&p<4?2.2:0)+Math.sin(t*.0011)*.12,0);T.scale.setScalar(buyuk*taban);
         const guc=k[7]*yanis;D.userData.guc(guc,buyuk*taban);hale.forEach(s=>{s.material.opacity=Math.min(1,.62*guc);s.scale.setScalar(11.5+2.5*guc)});
-        mavi.intensity=2.2+3.2*ad(F.ems[0],F.ems[1],p)*(1-ad(F.ems[2],F.ems[3],p));
+        mavi.intensity=.25+3.6*ad(F.ems[0],F.ems[1],p)*(1-ad(F.ems[2],F.ems[3],p));
         kok.style.setProperty('--guc',yanis.toFixed(3));kok.style.setProperty('--zem',(yanis*(1-ad(4.9,5.6,p))).toFixed(3));
         dalgaCiz(p,t,W,H);const h=Math.round(10*Math.pow(100,sik(0,1,(p-F.hz[0])/F.hz[1])));if(h!==sonHz){sonHz=h;hz.textContent=h.toLocaleString('tr-TR')}
         r.render(sahne,kam)}});

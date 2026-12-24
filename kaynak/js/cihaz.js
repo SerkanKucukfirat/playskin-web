@@ -1,4 +1,4 @@
-// Playskin Red Night: fotoğraflardan ölçülerek kurulan 3B model. Birim: yaklaşık cm.
+// Playskin Red Light: fotoğraflardan ölçülerek kurulan 3B model. Birim: yaklaşık cm.
 import * as THREE from 'three';
 
 // monoton kübik ara değerleme
