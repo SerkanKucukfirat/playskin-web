@@ -4,8 +4,8 @@
   "ad": "Derma Calm Recovery Cream",
   "kat": "Vücut Bakımı",
   "ozet": [
-   "Lazer ve benzeri uygulamalar sonrasında hassaslaşan cildi yatıştırmaya, kızarıklık ve gerginlik hissini azaltmaya yardımcı olan bakım kremidir. Cildin ihtiyaç duyduğu nemi desteklerken bariyer fonksiyonunun güçlenmesine ve doğal yenilenme sürecine katkı sağlar. Lipozom Teknolojisi ve PROLICELL-SLIMSTEM exosome teknolojisi ile geliştirilen formülü, işlem sonrası cildin onarım ve yenilenme süreçlerini destekleyerek DAHA sakin, dengeli ve konforlu bir cilt görünümüne yardımcı olur.",
-   "Ürün Hakkında Daha Fazla BilgiSyriCalm ve aloe vera ciltte rahat ve ferah bir his sağlarken; lipozomal hyalüronik asit ve panthenol nem desteği sunar. Kenevir yağı ve allantoin ile zenginleştirilen formül, cildin yumuşak ve dengeli görünümünün korunmasına katkı sağlar.",
+   "Lazer ve benzeri uygulamalar sonrasında hassaslaşan cildi yatıştırmaya, kızarıklık ve gerginlik hissini azaltmaya yardımcı olan bakım kremidir. Cildin ihtiyaç duyduğu nemi desteklerken bariyer fonksiyonunun güçlenmesine ve doğal yenilenme sürecine katkı sağlar. Liposome Teknolojisi ve PROLICELL-SLIMSTEM exosome teknolojisi ile geliştirilen formülü, işlem sonrası cildin onarım ve yenilenme süreçlerini destekleyerek DAHA sakin, dengeli ve konforlu bir cilt görünümüne yardımcı olur.",
+   "Ürün Hakkında Daha Fazla BilgiSyriCalm ve aloe vera ciltte rahat ve ferah bir his sağlarken; liposomal hyaluronic acid ve panthenol nem desteği sunar. Hemp oil ve allantoin ile zenginleştirilen formül, cildin yumuşak ve dengeli görünümünün korunmasına katkı sağlar.",
    "Kullanım ŞekliUygulama sonrasında ihtiyaç duyulan bölgeye yeterli miktarda ürün alınarak nazikçe uygulanır. Özellikle lazer ve benzeri işlemler sonrasında cildi yatıştırmaya ve rahatlatmaya yardımcı olmak amacıyla kullanılabilir"
   ],
   "tip": "Hassas, nem ihtiyacı olan ve profesyonel uygulamalar sonrası bakıma ihtiyaç duyan ciltler için uygundur.",
@@ -15,8 +15,8 @@
    "SyriCalm: Hassasiyet hisseden cildin daha sakin ve rahat görünümünü destekler.",
    "Aloe Vera: Cilde ferah ve rahat bir his kazandırır.",
    "Panthenol: Cildin nemli ve yumuşak hissedilmesine yardımcı olur.",
-   "Lipozomal Hyalüronik Asit: Yoğun nem desteğiyle daha dolgun ve pürüzsüz bir görünümü destekler.",
-   "Kenevir Yağı: Cildin nemli ve bakımlı görünmesine katkı sağlar.",
+   "Liposomal Hyaluronic Acid: Yoğun nem desteğiyle daha dolgun ve pürüzsüz bir görünümü destekler.",
+   "Hemp Oil: Cildin nemli ve bakımlı görünmesine katkı sağlar.",
    "Allantoin: Cildin yumuşak ve pürüzsüz hissedilmesine yardımcı olur."
   ],
   "son": [
@@ -28,7 +28,7 @@
   "ad": "CC Cream",
   "kat": "Güneş Ürünleri",
   "ozet": [
-   "PLAYSKIN CC Cream, lipozom teknolojisiyle desteklenen formülü sayesinde cilt tonunu eşitlemeye, kusur görünümünü azaltmaya ve cilde daha aydınlık bir görünüm kazandırmaya yardımcı olan çok yönlü bakım kremidir. Lipozomal taşıma sistemi, formüldeki aktif bileşenlerin ciltle etkili şekilde buluşmasını destekler."
+   "PLAYSKIN CC Cream, liposome teknolojisiyle desteklenen formülü sayesinde cilt tonunu eşitlemeye, kusur görünümünü azaltmaya ve cilde daha aydınlık bir görünüm kazandırmaya yardımcı olan çok yönlü bakım kremidir. Liposomal taşıma sistemi, formüldeki aktif bileşenlerin ciltle etkili şekilde buluşmasını destekler."
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
@@ -38,12 +38,12 @@
    "Sabah bakım rutininin son adımında, temiz yüz ve boyun bölgesine eşit miktarda uygulayın. Tek başına veya makyaj bazı olarak kullanılabilir. Gün içinde ihtiyaç halinde uygulamayı yenileyebilirsiniz."
   ],
   "icerik": [
-   "Alfa Arbutin: Daha aydınlık ve eşit tonlu bir cilt görünümünü destekler.",
-   "Hyalüronik Asit: Cildin nemli ve dolgun görünmesine yardımcı olur.",
+   "Alpha Arbutin: Daha aydınlık ve eşit tonlu bir cilt görünümünü destekler.",
+   "Hyaluronic Acid: Cildin nemli ve dolgun görünmesine yardımcı olur.",
    "Allantoin: Yumuşak ve pürüzsüz bir cilt hissini destekler.",
-   "Okaliptus Yaprağı Yağı: Cilde ferah ve bakımlı bir his kazandırır.",
-   "Ayçiçek Tohumu Yağı: Cildin nemli ve yumuşak kalmasına katkı sağlar.",
-   "E Vitamini: Antioksidan özelliğiyle cilt bakımını destekler."
+   "Eucalyptus Leaf Oil: Cilde ferah ve bakımlı bir his kazandırır.",
+   "Sunflower Seed Oil: Cildin nemli ve yumuşak kalmasına katkı sağlar.",
+   "Vitamin E: Antioksidan özelliğiyle cilt bakımını destekler."
   ],
   "son": [
    "Günlük kullanıma uygun CC Cream; cildin daha eşit tonlu, aydınlık ve bakımlı görünümünü destekler"
@@ -54,22 +54,22 @@
   "ad": "NAD+ Peptide Boosting Concentrate Serum",
   "kat": "Serumlar",
   "ozet": [
-   "NAD+, güçlü peptit kompleksi ve bariyer destekleyici aktifleri bir araya getirerek yaşlanma belirtilerine karşı çok yönlü bakım sunar. Cildin yenilenme süreçlerini ve canlı görünümünü desteklerken elastikiyet kaybı, ince çizgi ve kırışıklık görünümünün azalmasına yardımcı olur."
+   "NAD+, güçlü peptide kompleksi ve bariyer destekleyici aktifleri bir araya getirerek yaşlanma belirtilerine karşı çok yönlü bakım sunar. Cildin yenilenme süreçlerini ve canlı görünümünü desteklerken elastikiyet kaybı, ince çizgi ve kırışıklık görünümünün azalmasına yardımcı olur."
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
-   "NAD+ ve peptit kompleksi, ince çizgi ve kırışıklık görünümünün daha yumuşak görünmesini destekler. Beta glukan, allantoin, panthenol ve niacinamide ile zenginleştirilen formül ise cildin nemli, pürüzsüz ve bakımlı görünmesine yardımcı olur. Yoğun nem ve bariyer desteği sağlayarak cildin daha güçlü, dolgun ve pürüzsüz görünmesine katkı sağlar. Düzenli kullanımda cilt dokusunun daha sıkı, dengeli ve canlı bir görünüm kazanmasını destekler."
+   "NAD+ ve peptide kompleksi, ince çizgi ve kırışıklık görünümünün daha yumuşak görünmesini destekler. Beta glucan, allantoin, panthenol ve niacinamide ile zenginleştirilen formül ise cildin nemli, pürüzsüz ve bakımlı görünmesine yardımcı olur. Yoğun nem ve bariyer desteği sağlayarak cildin daha güçlü, dolgun ve pürüzsüz görünmesine katkı sağlar. Düzenli kullanımda cilt dokusunun daha sıkı, dengeli ve canlı bir görünüm kazanmasını destekler."
   ],
   "kullanim": [
    "Temizlenmiş cilde yeterli miktarda serumu uygulayın. Yüz ve boyun bölgesine nazik masaj hareketleriyle yedirin. Ardından NAD+ Peptide Krem ile cildi nemlendirin."
   ],
   "icerik": [
    "NAD+: Cildin canlı ve bakımlı görünümünü destekler.",
-   "Peptit Kompleksi: Daha sıkı ve pürüzsüz bir cilt görünümüne yardımcı olur.",
-   "Beta Glukan: Cildin nemli ve yumuşak hissedilmesini destekler.",
+   "Peptide Complex: Daha sıkı ve pürüzsüz bir cilt görünümüne yardımcı olur.",
+   "Beta Glucan: Cildin nemli ve yumuşak hissedilmesini destekler.",
    "Allantoin: Pürüzsüz ve yumuşak bir cilt hissine katkı sağlar.",
    "Panthenol: Cildin nemli ve rahat hissedilmesine yardımcı olur.",
-   "Niacinamide (B3 Vitamini): Cilt tonu, gözenek ve yağlı görünümün daha dengeli görünmesini destekler."
+   "Niacinamide (Vitamin B3): Cilt tonu, gözenek ve yağlı görünümün daha dengeli görünmesini destekler."
   ],
   "son": [
    "NAD+ Peptide Boosting Concentrate Serum, cildin daha sıkı, canlı ve pürüzsüz görünümünü destekler."
@@ -80,21 +80,21 @@
   "ad": "NAD+ Peptide Cream",
   "kat": "Nemlendiriciler",
   "ozet": [
-   "PLAYSKIN NAD+ Peptide Cream, cildin yaşlanma belirtilerine karşı bakımını desteklemek ve daha güçlü, canlı ve pürüzsüz bir görünüm kazandırmaya yardımcı olmak amacıyla geliştirilmiş yoğun bakım kremidir. NAD+ ve peptit odaklı bakım yaklaşımı sayesinde cildin nem dengesinin korunmasına, bariyer fonksiyonunun desteklenmesine ve elastikiyet görünümünün iyileştirilmesine yardımcı olur"
+   "PLAYSKIN NAD+ Peptide Cream, cildin yaşlanma belirtilerine karşı bakımını desteklemek ve daha güçlü, canlı ve pürüzsüz bir görünüm kazandırmaya yardımcı olmak amacıyla geliştirilmiş yoğun bakım kremidir. NAD+ ve peptide odaklı bakım yaklaşımı sayesinde cildin nem dengesinin korunmasına, bariyer fonksiyonunun desteklenmesine ve elastikiyet görünümünün iyileştirilmesine yardımcı olur"
   ],
   "tip": "Kuru ve nemsiz ciltler için uygundur.",
   "bilgi": [
-   "Hyalüronik asit ve Shea Butter içeren formülü, cildin nem seviyesinin korunmasına yardımcı olurken yumuşak ve esnek bir cilt hissini destekler.",
-   "D-panthenol ve Allantoin cildin daha rahat ve pürüzsüz hissedilmesine katkı sağlarken; Postbiyotik LTW 35 ve E vitamini ile zenginleştirilen formül, cildin dengeli ve bakımlı görünümünü destekler."
+   "Hyaluronic acid ve shea butter içeren formülü, cildin nem seviyesinin korunmasına yardımcı olurken yumuşak ve esnek bir cilt hissini destekler.",
+   "D-panthenol ve allantoin cildin daha rahat ve pürüzsüz hissedilmesine katkı sağlarken; postbiotic LTW 35 ve vitamin E ile zenginleştirilen formül, cildin dengeli ve bakımlı görünümünü destekler."
   ],
   "kullanim": [
    "Temizlenmiş cilde yeterli miktarda uygulayın. Yüz ve boyun bölgesine nazik masaj hareketleriyle dağıtın. Sabah ve akşam bakım rutininde kullanılabilir.",
    "Temel İçerikler ve Faydaları:",
-   "Hyalüronik Asit: Cildin nemli, dolgun ve pürüzsüz görünümünü destekler.",
+   "Hyaluronic Acid: Cildin nemli, dolgun ve pürüzsüz görünümünü destekler.",
    "Shea Butter: Cildin nemini korumaya yardımcı olur ve yumuşak bir his sağlar.",
    "D-Panthenol: Cildin rahat ve yumuşak hissedilmesine katkı sağlar.",
-   "Postbiyotik LTW 35: Cildin dengeli ve bakımlı görünümünün korunmasına yardımcı olur.",
-   "E Vitamini: Antioksidan özelliğiyle cilt bakımını destekler.",
+   "Postbiotic LTW 35: Cildin dengeli ve bakımlı görünümünün korunmasına yardımcı olur.",
+   "Vitamin E: Antioksidan özelliğiyle cilt bakımını destekler.",
    "Allantoin: Cildin pürüzsüz ve yumuşak hissedilmesine yardımcı olur.",
    "Günlük kullanım için uygun olan HYA BIOM Cream; cildin nemli, yumuşak, dolgun ve bakımlı görünümünü destekler."
   ],
@@ -110,19 +110,19 @@
   ],
   "tip": "Elastikiyet kaybı ve yaşlanma belirtileri görülen ciltler için uygundur.",
   "bilgi": [
-   "Prolicell Prunella Vulgaris, hidrolize elastin ve N-Prolyl Palmitoyl Tripeptide-56 Acetate içeren formülü, cildin daha sıkı, esnek ve pürüzsüz görünümünü destekler. İnce çizgi, kırışıklık ve gevşek görünümün daha az belirgin görünmesine yardımcı olur.",
-   "Physiogenyl ve Betain cildin nemli ve canlı görünümünün korunmasına katkı sağlarken; panthenol ile A, C ve E vitaminlerinden oluşan kompleks cildin daha aydınlık, dengeli ve bakımlı görünümünü destekler."
+   "Prolicell Prunella Vulgaris, hydrolyzed elastin ve N-Prolyl Palmitoyl Tripeptide-56 Acetate içeren formülü, cildin daha sıkı, esnek ve pürüzsüz görünümünü destekler. İnce çizgi, kırışıklık ve gevşek görünümün daha az belirgin görünmesine yardımcı olur.",
+   "Physiogenyl ve betain cildin nemli ve canlı görünümünün korunmasına katkı sağlarken; panthenol ile vitamin A, C ve E'den oluşan kompleks cildin daha aydınlık, dengeli ve bakımlı görünümünü destekler."
   ],
   "kullanim": [
    "Temizlenmiş cilde uygun miktarda uygulayın. Ürünü yüz, boyun ve dekolte bölgesine nazik hareketlerle dağıtarak bakım rutininize dahil edin."
   ],
   "icerik": [
    "Prolicell Prunella Vulgaris: Cildin daha sıkı ve esnek görünümünü destekler; kırışıklık ve gevşek görünümün daha az belirgin görünmesine yardımcı olur.",
-   "Hidrolize Elastin: Cildin daha esnek, dolgun ve pürüzsüz görünümünü destekler.",
-   "N-Prolyl Palmitoyl Tripeptide-56 Acetate: Cildin daha sıkı, pürüzsüz ve bakımlı görünümünü destekleyen peptit türevidir.",
+   "Hydrolyzed Elastin: Cildin daha esnek, dolgun ve pürüzsüz görünümünü destekler.",
+   "N-Prolyl Palmitoyl Tripeptide-56 Acetate: Cildin daha sıkı, pürüzsüz ve bakımlı görünümünü destekleyen peptide türevidir.",
    "Physiogenyl: Yorgun ve mat cilt görünümünün daha canlı ve ışıltılı görünmesine yardımcı olur.",
    "Betain: Cildin neminin korunmasına yardımcı olur ve kuruluk hissine karşı bakım sağlar.",
-   "Panthenol & A, C, E Vitaminleri Kompleksi: Cildin nemli, canlı ve aydınlık görünümünü destekler; antioksidan özellikleriyle bakım rutinine katkı sağlar."
+   "Panthenol & Vitamin A, C, E Complex: Cildin nemli, canlı ve aydınlık görünümünü destekler; antioksidan özellikleriyle bakım rutinine katkı sağlar."
   ],
   "son": [
    "Düzenli bakım rutinine eşlik eden EXOYOUTH Lifting Complex; cildin daha sıkı, esnek, dolgun ve pürüzsüz görünümünü destekler."
@@ -138,7 +138,7 @@
   "tip": "Mat, solgun, ton eşitsizliği görünümü bulunan ve nem ihtiyacı olan ciltler için uygundur.",
   "bilgi": [
    "Prolicell Meadow Glow (Spiraea ulmaria) teknolojisiyle geliştirilen formül, cildin daha aydınlık ve eşit tonlu görünümünü destekler. Matlık ve donukluk görünümünün azalmasına yardımcı olarak cildin doğal ışıltısını ön plana çıkarmaya katkı sağlar.",
-   "Physiogenyl, Allantoin ve Betain cildin nemli, yumuşak ve pürüzsüz görünümünü desteklerken; panthenol ile A, C ve E vitaminlerinden oluşan kompleks cildin daha canlı ve bakımlı görünmesine katkı sağlar."
+   "Physiogenyl, allantoin ve betain cildin nemli, yumuşak ve pürüzsüz görünümünü desteklerken; panthenol ile vitamin A, C ve E'den oluşan kompleks cildin daha canlı ve bakımlı görünmesine katkı sağlar."
   ],
   "kullanim": [
    "Temizlenmiş cilde uygun miktarda uygulayın. Ürünü cilde nazik hareketlerle dağıtarak bakım rutininize dahil edin."
@@ -148,7 +148,7 @@
    "Physiogenyl: Yorgun ve mat cilt görünümünün daha canlı ve ışıltılı görünmesini destekler.",
    "Allantoin: Cildin daha yumuşak, pürüzsüz ve rahat hissedilmesine yardımcı olur.",
    "Betain: Cildin neminin korunmasına yardımcı olur ve kuruluk hissine karşı bakım sağlar.",
-   "Panthenol & A, C, E Vitaminleri Kompleksi: Cildin nemli, canlı ve aydınlık görünümünü destekler; antioksidan özellikleriyle bakım rutinine katkı sağlar."
+   "Panthenol & Vitamin A, C, E Complex: Cildin nemli, canlı ve aydınlık görünümünü destekler; antioksidan özellikleriyle bakım rutinine katkı sağlar."
   ],
   "son": [
    "Düzenli bakım rutinine eşlik eden EXOGLOW Vitamin Fusion Complex; cildin daha canlı, aydınlık, pürüzsüz ve eşit tonlu görünümünü destekler."
@@ -159,7 +159,7 @@
   "ad": "Exobiom Repair Complex",
   "kat": "Mezoterapi",
   "ozet": [
-   "Prolicell Centella, EGF, hyalüronik asit, Physiogenyl, betain, allantoin, panthenol, C ve E vitaminleri ile zenginleştirilen bu yoğun bakım kompleksi, yaşlanma belirtilerinin görünümüne yönelik çok yönlü bir bakım sunar. Cildin nemli ve dolgun görünümünü desteklerken ince çizgi ve ton eşitsizliği görünümünün daha dengeli görünmesine yardımcı olur. Cilt daha canlı, aydınlık ve pürüzsüz bir görünüm kazanır."
+   "Prolicell Centella, EGF, hyaluronic acid, Physiogenyl, betain, allantoin, panthenol, vitamin C ve E ile zenginleştirilen bu yoğun bakım kompleksi, yaşlanma belirtilerinin görünümüne yönelik çok yönlü bir bakım sunar. Cildin nemli ve dolgun görünümünü desteklerken ince çizgi ve ton eşitsizliği görünümünün daha dengeli görünmesine yardımcı olur. Cilt daha canlı, aydınlık ve pürüzsüz bir görünüm kazanır."
   ],
   "tip": "Yaşlanma belirtileri görülen, mat, yorgun ve nem ihtiyacı olan ciltler için uygundur.",
   "bilgi": [
@@ -171,11 +171,11 @@
   "icerik": [
    "Prolicell Centella: Cildin daha sıkı, pürüzsüz ve eşit tonlu görünümünü destekler.",
    "EGF (Epidermal Growth Factor): Cildin daha dolgun ve bakımlı görünmesine yardımcı olur.",
-   "Hyalüronik Asit: Cildin nemli ve dolgun görünümünü destekler, ince çizgi görünümünün daha yumuşak görünmesine yardımcı olur.",
+   "Hyaluronic Acid: Cildin nemli ve dolgun görünümünü destekler, ince çizgi görünümünün daha yumuşak görünmesine yardımcı olur.",
    "Physiogenyl: Mat ve yorgun cilt görünümünün daha canlı ve ışıltılı görünmesini destekler.",
    "Betain: Cildin neminin korunmasına yardımcı olur ve kuruluk hissine karşı bakım sağlar.",
    "Allantoin: Cildin daha yumuşak ve pürüzsüz hissedilmesine yardımcı olur.",
-   "Panthenol, C & E Vitaminleri Kompleksi: Cildin nemli, canlı ve aydınlık görünümünü destekler; antioksidan özellikleriyle bakım rutinine katkı sağlar."
+   "Panthenol, Vitamin C & E Complex: Cildin nemli, canlı ve aydınlık görünümünü destekler; antioksidan özellikleriyle bakım rutinine katkı sağlar."
   ],
   "son": [
    "Günlük bakım rutinine eşlik eden EXOBIOM Repair Complex; cildin daha nemli, dolgun, pürüzsüz ve aydınlık görünümünü destekler."
@@ -186,20 +186,20 @@
   "ad": "ACN Biom Cream",
   "kat": "Nemlendiriciler",
   "ozet": [
-   "Lipozomal taşıyıcı sistem ile güçlendirilmiş bu akne karşıtı formül, cildin yağ dengesini düzenlerken mikrobiyotasını destekler. Gözenek görünümünü azaltmaya yardımcı olur, cildi arındırır ve daha berrak, dengeli ve pürüzsüz bir görünüm kazandırır."
+   "Liposomal taşıyıcı sistem ile güçlendirilmiş bu akne karşıtı formül, cildin yağ dengesini düzenlerken mikrobiyotasını destekler. Gözenek görünümünü azaltmaya yardımcı olur, cildi arındırır ve daha berrak, dengeli ve pürüzsüz bir görünüm kazandırır."
   ],
   "tip": "Yağlı, karma ve problemli ciltler için uygundur.",
   "bilgi": [
-   "Azelaik asit içeren formülü, fazla sebum görünümünün dengelenmesine ve gözeneklerin daha arınmış görünmesine yardımcı olur. Düzenli kullanımda daha eşit ve pürüzsüz bir cilt görünümünü destekler.",
-   "Postbiyotik, üzüm çekirdeği yağı, E vitamini, D-panthenol ve allantoin ile zenginleştirilen formül; cildin nemli, dengeli ve bakımlı görünümünün korunmasına katkı sağlar."
+   "Azelaic acid içeren formülü, fazla sebum görünümünün dengelenmesine ve gözeneklerin daha arınmış görünmesine yardımcı olur. Düzenli kullanımda daha eşit ve pürüzsüz bir cilt görünümünü destekler.",
+   "Postbiotic, grape seed oil, vitamin E, D-panthenol ve allantoin ile zenginleştirilen formül; cildin nemli, dengeli ve bakımlı görünümünün korunmasına katkı sağlar."
   ],
   "kullanim": [
    "Temizlenmiş cilde yeterli miktarda uygulayın. Yüz bölgesine nazik masaj hareketleriyle dağıtın. Sabah ve akşam bakım rutininde kullanılabilir.",
    "Temel İçerikler ve Faydaları:",
-   "Azelaik Asit: Yağlanmaya ve kusurlu görünüme eğilimli ciltlerde daha dengeli, berrak ve pürüzsüz bir görünümü destekler.",
-   "Postbiyotik Lysate Extract: Cildin dengeli ve bakımlı görünümünün korunmasına yardımcı olur.",
-   "Üzüm Çekirdeği Yağı: Hafif yapısıyla cildin yumuşak ve bakımlı hissedilmesine katkı sağlar.",
-   "E Vitamini: Antioksidan özelliğiyle cilt bakımını destekler.",
+   "Azelaic Acid: Yağlanmaya ve kusurlu görünüme eğilimli ciltlerde daha dengeli, berrak ve pürüzsüz bir görünümü destekler.",
+   "Postbiotic Lysate Extract: Cildin dengeli ve bakımlı görünümünün korunmasına yardımcı olur.",
+   "Grape Seed Oil: Hafif yapısıyla cildin yumuşak ve bakımlı hissedilmesine katkı sağlar.",
+   "Vitamin E: Antioksidan özelliğiyle cilt bakımını destekler.",
    "D-Panthenol & Allantoin: Cildin daha rahat, yumuşak ve pürüzsüz hissedilmesine yardımcı olur.",
    "Günlük kullanım için uygun olan ACN BIOM Cream; yağlanmaya ve kusurlu görünüme eğilimli ciltlerin daha dengeli, berrak ve bakımlı görünümünü destekler."
   ],
@@ -211,21 +211,21 @@
   "ad": "HYA Biom Cream",
   "kat": "Nemlendiriciler",
   "ozet": [
-   "Yoğun nem, güçlü bariyer ve biyoteknolojik onarım etkisini tek adımda sunar. Lipozom teknolojisi sayesinde aktif içerikler cilde maksimum etki sağlar. Ciltte uzun süreli nem, konfor ve sağlıklı bir görünüm oluşturur.Düzenli bakım rutininde cildin nemli, canlı ve bakımlı görünümünün korunmasına katkı sağlar."
+   "Yoğun nem, güçlü bariyer ve biyoteknolojik onarım etkisini tek adımda sunar. Liposome teknolojisi sayesinde aktif içerikler cilde maksimum etki sağlar. Ciltte uzun süreli nem, konfor ve sağlıklı bir görünüm oluşturur.Düzenli bakım rutininde cildin nemli, canlı ve bakımlı görünümünün korunmasına katkı sağlar."
   ],
   "tip": "Kuru ve nemsiz ciltler için uygundur.",
   "bilgi": [
-   "Hyalüronik asit ve Shea Butter içeren formülü, cildin nem seviyesinin korunmasına yardımcı olurken yumuşak ve esnek bir cilt hissini destekler.",
-   "D-panthenol ve Allantoin cildin daha rahat ve pürüzsüz hissedilmesine katkı sağlarken; Postbiyotik LTW 35 ve E vitamini ile zenginleştirilen formül, cildin dengeli ve bakımlı görünümünü destekler."
+   "Hyaluronic acid ve shea butter içeren formülü, cildin nem seviyesinin korunmasına yardımcı olurken yumuşak ve esnek bir cilt hissini destekler.",
+   "D-panthenol ve allantoin cildin daha rahat ve pürüzsüz hissedilmesine katkı sağlarken; postbiotic LTW 35 ve vitamin E ile zenginleştirilen formül, cildin dengeli ve bakımlı görünümünü destekler."
   ],
   "kullanim": [
    "Temizlenmiş cilde yeterli miktarda uygulayın. Yüz ve boyun bölgesine nazik masaj hareketleriyle dağıtın. Sabah ve akşam bakım rutininde kullanılabilir.",
    "Temel İçerikler ve Faydaları:",
-   "Hyalüronik Asit: Cildin nemli, dolgun ve pürüzsüz görünümünü destekler.",
+   "Hyaluronic Acid: Cildin nemli, dolgun ve pürüzsüz görünümünü destekler.",
    "Shea Butter: Cildin nemini korumaya yardımcı olur ve yumuşak bir his sağlar.",
    "D-Panthenol: Cildin rahat ve yumuşak hissedilmesine katkı sağlar.",
-   "Postbiyotik LTW 35: Cildin dengeli ve bakımlı görünümünün korunmasına yardımcı olur.",
-   "E Vitamini: Antioksidan özelliğiyle cilt bakımını destekler.",
+   "Postbiotic LTW 35: Cildin dengeli ve bakımlı görünümünün korunmasına yardımcı olur.",
+   "Vitamin E: Antioksidan özelliğiyle cilt bakımını destekler.",
    "Allantoin: Cildin pürüzsüz ve yumuşak hissedilmesine yardımcı olur.",
    "Günlük kullanım için uygun olan HYA BIOM Cream; cildin nemli, yumuşak, dolgun ve bakımlı görünümünü destekler."
   ],
@@ -253,14 +253,14 @@
    "Pufu cushion üzerine nazikçe bastırın ve temizlenmiş cilde hafif tampon hareketlerle uygulayın. İhtiyaca göre kapatıcılığı kademeli olarak artırın. Günlük kullanım için uygundur."
   ],
   "icerik": [
-   "Niasinamid (Vitamin B3): Cilt tonunu eşitler ve cilt bariyerini güçlendirir.",
-   "Hiyalüronik Asit: Cildi nemlendirir ve dolgunlaştırır.",
-   "Lactobacillus/Soya Ferment Özü: Sağlıklı bir cilt mikrobiyomunu destekler.",
-   "Centella Asiatica Özü: Cildi yatıştırır ve sakinleştirir.",
+   "Niacinamide (Vitamin B3): Cilt tonunu eşitler ve cilt bariyerini güçlendirir.",
+   "Hyaluronic Acid: Cildi nemlendirir ve dolgunlaştırır.",
+   "Lactobacillus/Soy Ferment Extract: Sağlıklı bir cilt mikrobiyomunu destekler.",
+   "Centella Asiatica Extract: Cildi yatıştırır ve sakinleştirir.",
    "SPF 50 PA+++: UVA ve UVB ışınlarına karşı koruma sağlar."
   ],
   "son": [
-   "Glow Cushion BB, cilt görünümünü kusursuzlaştırırken aynı zamanda bakım yapmak üzere formüle edilmiştir. Niasinamid, cilt tonunu iyileştirmeye ve kusur görünümünü azaltmaya yardımcı olurken; Hiyalüronik Asit uzun süreli nem sağlar.",
+   "Glow Cushion BB, cilt görünümünü kusursuzlaştırırken aynı zamanda bakım yapmak üzere formüle edilmiştir. Niacinamide, cilt tonunu iyileştirmeye ve kusur görünümünü azaltmaya yardımcı olurken; hyaluronic acid uzun süreli nem sağlar.",
    "Fermente özler, sağlıklı bir cilt mikrobiyomunu desteklerken; Centella Asiatica cildi yatıştırmaya ve sakinleştirmeye yardımcı olur. SPF 50 PA+++, günlük kullanım için geniş spektrumlu UVA ve UVB koruması sunar.",
    "Dermatolojiden İlham Alan Bakım",
    "Kapatıcılık ile cilt bakımını dengelemek üzere tasarlanan Glow Cushion BB, cildin doğal görünümünü her gün korumaya ve güzelleştirmeye yardımcı olur."
@@ -276,17 +276,17 @@
   "tip": "Tüm cilt tipleri için uygundur. Hassas ciltler dahil.",
   "bilgi": [
    "SPF 50+ PA++++ ile güçlü koruma sağlamak üzere formüle edilen Cica Shield Sun Stick, cildi UVA ve UVB ışınlarına karşı korurken aynı zamanda cilt konforunu ve dengesini destekler. Hafif ve nefes alabilen dokusu cilde kolayca uygulanır, bu da günlük kullanım ve hareket halindeyken tekrar uygulama için idealdir.",
-   "Centella Asiatica Özü ile zenginleştirilmiş olan bu formül, yatıştırıcı ve bariyer destekleyici özellikleri ile bilinir; cildi sakinleştirirken çevresel stres faktörlerine karşı korumasına yardımcı olur. Jojoba Yağı ve Shea Yağı, besleyici bakım sağlar, nem seviyesinin korunmasına yardımcı olur ve güneşe maruz kalma sırasında cilt konforunu artırır. Antioksidan açısından zengin bitkisel özler, cildin doğal savunma mekanizmalarını destekler ve cildin korunmuş, pürüzsüz ve rahat hissetmesini sağlar."
+   "Centella Asiatica extract ile zenginleştirilmiş olan bu formül, yatıştırıcı ve bariyer destekleyici özellikleri ile bilinir; cildi sakinleştirirken çevresel stres faktörlerine karşı korumasına yardımcı olur. Jojoba oil ve shea butter, besleyici bakım sağlar, nem seviyesinin korunmasına yardımcı olur ve güneşe maruz kalma sırasında cilt konforunu artırır. Antioksidan açısından zengin bitkisel özler, cildin doğal savunma mekanizmalarını destekler ve cildin korunmuş, pürüzsüz ve rahat hissetmesini sağlar."
   ],
   "kullanim": [
    "Temiz ve kuru cilde, cilt bakım rutininizin son adımı olarak doğrudan uygulayın. Güneşe maruz kalan bölgelere eşit şekilde yayın. Gün boyunca gerektiğinde, özellikle terleme veya uzun süreli güneşe maruz kalma sonrası tekrar uygulayın."
   ],
   "icerik": [
-   "Centella Asiatica Özü: Cildi yatıştırmaya, cilt bariyerini desteklemeye ve güneşe maruz kalmaya bağlı hassasiyeti azaltmaya yardımcı olur.",
-   "Jojoba Yağı: Cildin doğal yağlarını taklit ederek nem dengesini sağlamaya ve hafif bir besleyici etki sunmaya yardımcı olur.",
-   "Shea Yağı: Cildi besler ve yumuşatır, nem kaybına karşı koruma sağlar.",
+   "Centella Asiatica Extract: Cildi yatıştırmaya, cilt bariyerini desteklemeye ve güneşe maruz kalmaya bağlı hassasiyeti azaltmaya yardımcı olur.",
+   "Jojoba Oil: Cildin doğal yağlarını taklit ederek nem dengesini sağlamaya ve hafif bir besleyici etki sunmaya yardımcı olur.",
+   "Shea Butter: Cildi besler ve yumuşatır, nem kaybına karşı koruma sağlar.",
    "Panthenol (Provitamin B5): Cilt nemini destekler ve pürüzsüz, konforlu bir cilt hissi sağlamaya yardımcı olur.",
-   "Tokoferil Asetat (Vitamin E): Antioksidan koruma sağlar ve cildi çevresel stres faktörlerine karşı savunmaya yardımcı olur."
+   "Tocopheryl Acetate (Vitamin E): Antioksidan koruma sağlar ve cildi çevresel stres faktörlerine karşı savunmaya yardımcı olur."
   ],
   "son": []
  },
@@ -310,11 +310,11 @@
    "Hafif uyarım veya günlük destek için Vital Shot 100'ü; daha yoğun cilt bakımı ve derinlemesine canlanma için ihtiyaca göre Vital Shot 300'ü kullanın."
   ],
   "icerik": [
-   "Niasinamid (Vitamin B3): Cilt tonunu eşitlemeye, leke görünümünü azaltmaya ve cilt bariyerini güçlendirmeye yardımcı olur.",
-   "Centella Asiatica Kompleksi: Tahrişi yatıştırır, cilt onarımını destekler ve antioksidan koruma sağlar.",
-   "Sodyum Hiyalüronat ve Türevleri: Çok katmanlı nemlendirme sunarak cilde dolgun ve pürüzsüz bir görünüm kazandırır.",
-   "Macadamia Tohumu Yağı: Cildi besler ve yumuşatırken lipid bariyerini güçlendirir.",
-   "Adenosin: Cilt yenilenmesini destekler ve anti-aging (yaşlanma karşıtı) faydalar sağlar."
+   "Niacinamide (Vitamin B3): Cilt tonunu eşitlemeye, leke görünümünü azaltmaya ve cilt bariyerini güçlendirmeye yardımcı olur.",
+   "Centella Asiatica Complex: Tahrişi yatıştırır, cilt onarımını destekler ve antioksidan koruma sağlar.",
+   "Sodium Hyaluronate ve Türevleri: Çok katmanlı nemlendirme sunarak cilde dolgun ve pürüzsüz bir görünüm kazandırır.",
+   "Macadamia Seed Oil: Cildi besler ve yumuşatırken lipid bariyerini güçlendirir.",
+   "Adenosine: Cilt yenilenmesini destekler ve anti-aging (yaşlanma karşıtı) faydalar sağlar."
   ],
   "son": []
  },
@@ -323,13 +323,13 @@
   "ad": "Rice Toner",
   "kat": "Temizleyiciler",
   "ozet": [
-   "Yüksek oranda Icheon pirinç özü ile formüle edilen Rice Toner, cildi derinlemesine nemlendirirken daha aydınlık ve daha eşit bir cilt görünümünü destekler. Hafif ancak besleyici dokusu cildi ferahlatır, kuruluğu azaltır ve düzenli kullanımda sağlıklı, dengeli bir ışıltı kazandırır. Fermente pirinç ve cilt kondisyonlayıcı aktiflerle güçlendirilen bu tonik, cilt berraklığını ve konforunu artırırken cildi bakım rutininin bir sonraki adımına hazırlar."
+   "Yüksek oranda Icheon rice extract ile formüle edilen Rice Toner, cildi derinlemesine nemlendirirken daha aydınlık ve daha eşit bir cilt görünümünü destekler. Hafif ancak besleyici dokusu cildi ferahlatır, kuruluğu azaltır ve düzenli kullanımda sağlıklı, dengeli bir ışıltı kazandırır. Fermented rice ve cilt kondisyonlayıcı aktiflerle güçlendirilen bu tonik, cilt berraklığını ve konforunu artırırken cildi bakım rutininin bir sonraki adımına hazırlar."
   ],
   "tip": "Tüm cilt tipleri için uygundur; özellikle mat, nemsiz, ton eşitsizliği bulunan ve hassas ciltler için idealdir.",
   "bilgi": [
-   "Rice Toner, geleneksel olarak aydınlatıcı ve nemlendirici özellikleriyle bilinen %77 saf Icheon pirinç özü ile zenginleştirilmiştir.",
+   "Rice Toner, geleneksel olarak aydınlatıcı ve nemlendirici özellikleriyle bilinen %77 saf Icheon rice extract ile zenginleştirilmiştir.",
    "Yüksek konsantrasyonlu bu formül, cildin nem seviyesini yeniden dengelemeye yardımcı olurken daha pürüzsüz, daha berrak ve daha ışıltılı bir görünüm kazandırır.",
-   "Fermente pirinç; aydınlatıcı, antioksidan ve yatıştırıcı içeriklerle birleşerek cilt tonu eşitliğini destekler ve tahrişe yol açmadan genel cilt canlılığını artırır."
+   "Fermented rice; aydınlatıcı, antioksidan ve yatıştırıcı içeriklerle birleşerek cilt tonu eşitliğini destekler ve tahrişe yol açmadan genel cilt canlılığını artırır."
   ],
   "kullanim": [
    "Yeterli miktarda ürünü bir pamuk yardımıyla veya doğrudan avuç içine alın.",
@@ -337,12 +337,12 @@
    "Sabah ve akşam günlük bakım rutininizin bir parçası olarak kullanın."
   ],
   "icerik": [
-   "Icheon Pirinç Fermenti: Kore'nin Icheon bölgesine özgü geleneksel fermente pirinçten elde edilir. Cilt tonunu eşitlemeye, doğal ışıltıyı artırmaya ve sağlıklı bir cilt görünümünü desteklemeye yardımcı olur.",
-   "Alfa-Arbutin: Pigment eşitsizliklerini hedef alır ve daha aydınlık, daha homojen bir cilt tonu görünümünü destekler.",
-   "Glutatyon: Güçlü bir antioksidandır; cildi çevresel stres faktörlerine karşı korur ve aydınlık görünümü destekler.",
-   "Niasinamid (Vitamin B3): Cilt tonunu iyileştirir, bariyer fonksiyonunu güçlendirir ve anti-inflamatuar faydalar sağlar.",
-   "Semizotu Özü: Antioksidan ve yatıştırıcı özellikler sunarak cildi sakinleştirir ve korur.",
-   "Centella Asiatica Ekstresi: Tahrişi yatıştırır, cilt onarımını destekler ve hassas ciltlere konfor sağlar."
+   "Icheon Rice Ferment: Kore'nin Icheon bölgesine özgü geleneksel fermented rice'tan elde edilir. Cilt tonunu eşitlemeye, doğal ışıltıyı artırmaya ve sağlıklı bir cilt görünümünü desteklemeye yardımcı olur.",
+   "Alpha Arbutin: Pigment eşitsizliklerini hedef alır ve daha aydınlık, daha homojen bir cilt tonu görünümünü destekler.",
+   "Glutathione: Güçlü bir antioksidandır; cildi çevresel stres faktörlerine karşı korur ve aydınlık görünümü destekler.",
+   "Niacinamide (Vitamin B3): Cilt tonunu iyileştirir, bariyer fonksiyonunu güçlendirir ve anti-inflamatuar faydalar sağlar.",
+   "Purslane Extract: Antioksidan ve yatıştırıcı özellikler sunarak cildi sakinleştirir ve korur.",
+   "Centella Asiatica Extract: Tahrişi yatıştırır, cilt onarımını destekler ve hassas ciltlere konfor sağlar."
   ],
   "son": [
    "Günlük kullanım için ideal bir tonik; cildi nemlendirir, aydınlatır ve dengeler - bir sonraki bakım adımına hazır, taze ve ışıltılı bir görünüm kazandırır."
@@ -363,11 +363,11 @@
    "Temizlenmiş yüz ve boyun bölgesine eşit bir tabaka halinde uygulayın. Tamamen emilene kadar yukarı doğru hareketlerle nazikçe masaj yapın. Günlük cilt bakımı rutininizin bir parçası olarak sabah ve akşam kullanın."
   ],
   "icerik": [
-   "Ectoin (Ektoin): Cildi çevresel stres faktörlerinden korumaya yardımcı olan ve cildi dış etkenlere karşı destekleyen son derece etkili bir moleküldür.",
-   "Ceramide NP (Seramid NP): Cilt bariyerini onarmaya ve güçlendirmeye yardımcı olur, nem kaybını azaltır ve cilt toleransını artırır.",
+   "Ectoin: Cildi çevresel stres faktörlerinden korumaya yardımcı olan ve cildi dış etkenlere karşı destekleyen son derece etkili bir moleküldür.",
+   "Ceramide NP: Cilt bariyerini onarmaya ve güçlendirmeye yardımcı olur, nem kaybını azaltır ve cilt toleransını artırır.",
    "Acetyl Hexapeptide-8: Melanin sentezini engelleyerek daha açık ve eşit bir cilt pigmenti sağlayan yenilikçi bir içeriktir. Ayrıca cildin görünümünün gençleşmesini destekler.",
-   "Phyllanthus Emblica (Amla) Meyve Özü: Cildi aydınlatmaya ve daha eşit, radyant bir cilt tonunu desteklemeye yardımcı olan güçlü bir antioksidandır.",
-   "Linoleik, Oleik ve Linolenik Asitler: Bariyer fonksiyonunu destekleyen, kuruluğu önleyen ve cilt yumuşaklığını koruyan temel yağ asitleridir.",
+   "Phyllanthus Emblica (Amla) Fruit Extract: Cildi aydınlatmaya ve daha eşit, radyant bir cilt tonunu desteklemeye yardımcı olan güçlü bir antioksidandır.",
+   "Linoleic, Oleic ve Linolenic Acid: Bariyer fonksiyonunu destekleyen, kuruluğu önleyen ve cilt yumuşaklığını koruyan temel yağ asitleridir.",
    "Niacinamide (Vitamin B3): Bariyer onarımını destekler, cilt dokusunu görünümünü düzenler ve cilt tonunun eşitlenmesine yardımcı olur.",
    "Panthenol (Provitamin B5): Derinlemesine nemlendirir, tahrişi yatıştırır ve daha fazla yumuşaklık ve esneklik için cilt yenilenmesini destekler."
   ],
@@ -393,9 +393,9 @@
    "Az miktarda su ekleyerek emülsifiye edin, ardından bol suyla durulayın veya yumuşak bir bez ya da pamuk yardımıyla temizleyin."
   ],
   "icerik": [
-   "Shea Butter (Shea Yağı): Cildi derinlemesine besler ve nemlendirir; temizlik sırasında oluşabilecek kuruluğu önlemeye yardımcı olur.",
-   "Ayçiçeği Tohumu Yağı: Antioksidan bakımından zengindir; cildi yumuşatır ve çevresel stres faktörlerine karşı koruma sağlar.",
-   "Kakao Kabuğu Ekstresi: Antioksidan destek sunar ve cildin doğal ışıltısını artırmaya yardımcı olur."
+   "Shea Butter: Cildi derinlemesine besler ve nemlendirir; temizlik sırasında oluşabilecek kuruluğu önlemeye yardımcı olur.",
+   "Sunflower Seed Oil: Antioksidan bakımından zengindir; cildi yumuşatır ve çevresel stres faktörlerine karşı koruma sağlar.",
+   "Cocoa Shell Extract: Antioksidan destek sunar ve cildin doğal ışıltısını artırmaya yardımcı olur."
   ],
   "son": [
    "Cildi temizlerken aynı zamanda bakım yapan, nazik ama etkili bir günlük temizlik adımı - cildi arınmış, beslenmiş ve dengelenmiş bırakır."
@@ -406,12 +406,12 @@
   "ad": "H-IQ Biotechnology",
   "kat": "Mezoterapi",
   "ozet": [
-   "Hücresel düzeyde ileri yaşlanma belirtileri ve nem kaybını hedeflemek üzere geliştirilen H-IQ Biotechnology, yüksek performanslı hyaluronik asidi biyoteknoloji destekli aktiflerle bir araya getirerek cilt yenilenmesini, elastikiyeti ve uzun vadeli cilt canlılığını destekler. Formül, cildin doğal onarım mekanizmalarını güçlendirerek sıkılık, pürüzsüzlük ve genel cilt kalitesinde gözle görülür düzelme sağlamaya yardımcı olur. Biyoteknolojik kompleksler ve optimize edilmiş taşıyıcı sistemler sayesinde aktif içerikler cilde etkili biçimde nüfuz ederek belirgin bir gençleşme ve yoğun nem artışı sunar."
+   "Hücresel düzeyde ileri yaşlanma belirtileri ve nem kaybını hedeflemek üzere geliştirilen H-IQ Biotechnology, yüksek performanslı hyaluronic acid'i biyoteknoloji destekli aktiflerle bir araya getirerek cilt yenilenmesini, elastikiyeti ve uzun vadeli cilt canlılığını destekler. Formül, cildin doğal onarım mekanizmalarını güçlendirerek sıkılık, pürüzsüzlük ve genel cilt kalitesinde gözle görülür düzelme sağlamaya yardımcı olur. Biyoteknolojik kompleksler ve optimize edilmiş taşıyıcı sistemler sayesinde aktif içerikler cilde etkili biçimde nüfuz ederek belirgin bir gençleşme ve yoğun nem artışı sunar."
   ],
   "tip": "Tüm cilt tipleri için uygundur; özellikle nem kaybı yaşayan, olgun ve elastikiyet kaybına eğilimli ciltler için idealdir.",
   "bilgi": [
-   "Bu ileri düzey mezoterapi serumu; yoğun nem sağlamak, kolajen yapısını desteklemek ve cildi çevresel ve içsel yaşlanma faktörlerine karşı korumak üzere tasarlanmıştır.",
-   "Güçlü nem tutucular, peptitler, mineraller ve kolajen destekleyici bileşenlerin birleşimiyle H-IQ Biotechnology, profesyonel performans sunan çok boyutlu bir cilt yenilenmesi sağlar."
+   "Bu ileri düzey mezoterapi serumu; yoğun nem sağlamak, collagen yapısını desteklemek ve cildi çevresel ve içsel yaşlanma faktörlerine karşı korumak üzere tasarlanmıştır.",
+   "Güçlü nem tutucular, peptide'ler, mineraller ve collagen destekleyici bileşenlerin birleşimiyle H-IQ Biotechnology, profesyonel performans sunan çok boyutlu bir cilt yenilenmesi sağlar."
   ],
   "kullanim": [
    "Her kutu 5 adet flakon içerir (her biri 5 ml).",
@@ -421,12 +421,12 @@
    "Yüz, boyun ve dekolte bölgelerinde kullanıma uygundur."
   ],
   "icerik": [
-   "Mannitol (%5): Güçlü bir antioksidandır. Cildin nem tutulumunu artırır ve hyaluronik asidin nemlendirme kapasitesini maksimize eder.",
-   "Hyaluronik Asit (125 mg, 2.5–4 kDa): Yoğun nem sağlayan güçlü bir humektandır. Cildin daha dolgun, pürüzsüz ve esnek görünmesine yardımcı olur.",
-   "Argireline®: Altı doğal amino asitten oluşan peptit kompleksi; mimik çizgilerinin görünümünü azaltmaya ve kırışıklıkların derinliğini hafifletmeye yardımcı olur. Botox benzeri bir yumuşatma etkisi sağlar.",
-   "Juveleven™: Juveleven uzun ömürlü ve etkili bir heksapeptittir. Yaşlanma karşıtı bir maddedir. Cilt dayanıklılığını ve uzun ömürlülüğünü destekler.",
-   "Physiogenyl®: Sodyum PCA, Magnezyum PCA, Çinko PCA ve Manganez PCA içeren mineral bakımından zengin kompleks; cildin yenilenmesini destekler ve cilde temel vitamin ve mineralleri sağlar.",
-   "Çözünür Kolajen (Tip 1): Cilt elastikiyetini destekler, kolajen yapısını güçlendirir ve ince çizgi ile kırışıklık görünümünü iyileştirmeye yardımcı olur."
+   "Mannitol (%5): Güçlü bir antioksidandır. Cildin nem tutulumunu artırır ve hyaluronic acid'in nemlendirme kapasitesini maksimize eder.",
+   "Hyaluronic Acid (125 mg, 2.5–4 kDa): Yoğun nem sağlayan güçlü bir humektandır. Cildin daha dolgun, pürüzsüz ve esnek görünmesine yardımcı olur.",
+   "Argireline®: Altı doğal amino acid'den oluşan peptide kompleksi; mimik çizgilerinin görünümünü azaltmaya ve kırışıklıkların derinliğini hafifletmeye yardımcı olur. Botox benzeri bir yumuşatma etkisi sağlar.",
+   "Juveleven™: Juveleven uzun ömürlü ve etkili bir hexapeptide'dir. Yaşlanma karşıtı bir maddedir. Cilt dayanıklılığını ve uzun ömürlülüğünü destekler.",
+   "Physiogenyl®: Sodium PCA, magnesium PCA, zinc PCA ve manganese PCA içeren mineral bakımından zengin kompleks; cildin yenilenmesini destekler ve cilde temel vitamin ve mineralleri sağlar.",
+   "Soluble Collagen (Type 1): Cilt elastikiyetini destekler, collagen yapısını güçlendirir ve ince çizgi ile kırışıklık görünümünü iyileştirmeye yardımcı olur."
   ],
   "son": []
  },
@@ -435,7 +435,7 @@
   "ad": "Premium Modeling Mask – Gold",
   "kat": "Maskeler",
   "ozet": [
-   "Maskedeki altın bileşenleri, radyant ve daha aydınlık bir cilt görünümünü destekler. Bu elementler, adenozin gibi besleyici içeriklerle birlikte cilt elastikiyetini artırmaya yardımcı olur."
+   "Maskedeki altın bileşenleri, radyant ve daha aydınlık bir cilt görünümünü destekler. Bu elementler, adenosine gibi besleyici içeriklerle birlikte cilt elastikiyetini artırmaya yardımcı olur."
   ],
   "tip": "",
   "bilgi": [],
@@ -450,7 +450,7 @@
   "ad": "Premium Modeling Mask – Lavender",
   "kat": "Maskeler",
   "ozet": [
-   "Lavanta esansiyel yağı, ciltte rahatlamayı ve dengeli sebum üretimini destekleyerek tahriş olmuş ve stresli cildi yatıştırmak için ideal bir çözüm sunar."
+   "Lavender essential oil, ciltte rahatlamayı ve dengeli sebum üretimini destekleyerek tahriş olmuş ve stresli cildi yatıştırmak için ideal bir çözüm sunar."
   ],
   "tip": "",
   "bilgi": [],
@@ -465,7 +465,7 @@
   "ad": "Premium Modeling Mask – Cool Tea Tree",
   "kat": "Maskeler",
   "ozet": [
-   "Çay ağacı özü içeren bu ferahlatıcı maske, cildi arındırmaya ve fazla sebumu azaltmaya yardımcı olur; yağlı ve akneye meyilli ciltler için mükemmeldir."
+   "Tea tree extract içeren bu ferahlatıcı maske, cildi arındırmaya ve fazla sebumu azaltmaya yardımcı olur; yağlı ve akneye meyilli ciltler için mükemmeldir."
   ],
   "tip": "",
   "bilgi": [],
@@ -480,7 +480,7 @@
   "ad": "Premium Modeling Mask – Cacao",
   "kat": "Maskeler",
   "ozet": [
-   "Kakao polifenolleri ile zenginleştirilen bu antioksidan deposu maske, cildi çevresel streslerden korurken canlı ve canlanmış bir görünüm kazandırır."
+   "Cocoa polyphenol'leri ile zenginleştirilen bu antioksidan deposu maske, cildi çevresel streslerden korurken canlı ve canlanmış bir görünüm kazandırır."
   ],
   "tip": "",
   "bilgi": [],
@@ -495,7 +495,7 @@
   "ad": "Premium Modeling Mask – Charcoal",
   "kat": "Maskeler",
   "ozet": [
-   "Aktif kömür ve kil mineralleri içeren bu detoks etkili maske, gözeneklerin temizlenmesine ve fazla yağın emilmesine yardımcı olarak cildi daha berrak ve arınmış bırakır."
+   "Activated charcoal ve kil mineralleri içeren bu detoks etkili maske, gözeneklerin temizlenmesine ve fazla yağın emilmesine yardımcı olarak cildi daha berrak ve arınmış bırakır."
   ],
   "tip": "",
   "bilgi": [],
@@ -510,7 +510,7 @@
   "ad": "Premium Modeling Mask – Collagen",
   "kat": "Maskeler",
   "ozet": [
-   "Hidrolize kolajen ile güçlendirilen bu maske, dış stres faktörlerine karşı koruyucu bir bariyer oluştururken cilt elastikiyetini ve sıkılığını destekler."
+   "Hydrolyzed collagen ile güçlendirilen bu maske, dış stres faktörlerine karşı koruyucu bir bariyer oluştururken cilt elastikiyetini ve sıkılığını destekler."
   ],
   "tip": "",
   "bilgi": [],
@@ -540,7 +540,7 @@
   "ad": "Premium Modeling Mask – Spirulina",
   "kat": "Maskeler",
   "ozet": [
-   "Gücünü deniz spirulina özünden alan bu derinlemesine nemlendirici maske, cilt elastikiyetini ve parlaklığını artırır. Tüm cilt tipleri için uygundur."
+   "Gücünü deniz spirulina extract'ından alan bu derinlemesine nemlendirici maske, cilt elastikiyetini ve parlaklığını artırır. Tüm cilt tipleri için uygundur."
   ],
   "tip": "",
   "bilgi": [],
@@ -555,7 +555,7 @@
   "ad": "Premium Modeling Mask – Vitamin",
   "kat": "Maskeler",
   "ozet": [
-   "C vitamini açısından zengin olan bu maske, mat cildi canlandırır, ışıltıyı artırır, kolajen üretimini desteklerken daha parlak ve eşit bir cilt tonu sağlar."
+   "Vitamin C açısından zengin olan bu maske, mat cildi canlandırır, ışıltıyı artırır, collagen üretimini desteklerken daha parlak ve eşit bir cilt tonu sağlar."
   ],
   "tip": "",
   "bilgi": [],
@@ -600,7 +600,7 @@
   "ad": "Crystal Aqua Powder",
   "kat": "Maskeler",
   "ozet": [
-   "Bu ultra nemlendirici maske, nemi geri kazandırmak ve cildi yatıştırmak için Sodyum Hyaluronat, Seramid NP ve Aloe Vera içerir. Derin beslenmeye ihtiyaç duyan kuru ve nemsiz ciltler için mükemmeldir."
+   "Bu ultra nemlendirici maske, nemi geri kazandırmak ve cildi yatıştırmak için sodium hyaluronate, ceramide NP ve aloe vera içerir. Derin beslenmeye ihtiyaç duyan kuru ve nemsiz ciltler için mükemmeldir."
   ],
   "tip": "",
   "bilgi": [],
@@ -615,7 +615,7 @@
   "ad": "Crystal Black Pearl Powder",
   "kat": "Maskeler",
   "ozet": [
-   "Volkanik kül, kaolin, kömür ve inci özü ile zenginleştirilen bu maske, cilt tonunu ve dokusunun görünümünü düzenlerken cilt yüzeyini arındırır ve berraklaştırır. Yağlı veya gözenekleri tıkalı ciltler için idealdir."
+   "Volcanic ash, kaolin, charcoal ve pearl extract ile zenginleştirilen bu maske, cilt tonunu ve dokusunun görünümünü düzenlerken cilt yüzeyini arındırır ve berraklaştırır. Yağlı veya gözenekleri tıkalı ciltler için idealdir."
   ],
   "tip": "",
   "bilgi": [],
@@ -645,7 +645,7 @@
   "ad": "Crystal Seaweed Powder",
   "kat": "Maskeler",
   "ozet": [
-   "Spirulina, Deniz Tuzu ve Chlorella Vulgaris gibi deniz hazineleriyle zenginleştirilen bu maske, derinlemesine nemlendirme sağlarken kolajen üretimini uyarmaya ve cilt elastikiyetini artırmaya yardımcı olur. Yorgun ve mat ciltleri canlandırmak için idealdir."
+   "Spirulina, sea salt ve Chlorella Vulgaris gibi deniz hazineleriyle zenginleştirilen bu maske, derinlemesine nemlendirme sağlarken collagen üretimini uyarmaya ve cilt elastikiyetini artırmaya yardımcı olur. Yorgun ve mat ciltleri canlandırmak için idealdir."
   ],
   "tip": "",
   "bilgi": [],
@@ -660,7 +660,7 @@
   "ad": "Promax Thermage Lifting",
   "kat": "Maskeler",
   "ozet": [
-   "Cildinizi lifting ve sıkılaştırma etkisiyle destekler. Gelişmiş peptitler, hyaluronik asit ve B3 kompleksleri ile zenginleştirilen bu lüks maske, elastikiyeti artırmaya, yorgunluk belirtilerini azaltmaya ve daha genç bir sıkılık görünümünü geri kazandırmaya yardımcı olur."
+   "Cildinizi lifting ve sıkılaştırma etkisiyle destekler. Gelişmiş peptide'ler, hyaluronic acid ve vitamin B3 kompleksleri ile zenginleştirilen bu lüks maske, elastikiyeti artırmaya, yorgunluk belirtilerini azaltmaya ve daha genç bir sıkılık görünümünü geri kazandırmaya yardımcı olur."
   ],
   "tip": "",
   "bilgi": [],
@@ -686,7 +686,7 @@
   "ad": "Lactobionic Multi Enzyme Sheet Mask",
   "kat": "Maskeler",
   "ozet": [
-   "Bu eksfoliye edici formül, laktobiyonik asit ve nazik enzim karışımını bir araya getirerek cilt dokusunun görünümünü düzeltmeye, cildin yenilenmesini desteklemeye ve daha pürüzsüz, aydınlık bir cilt görünümü ortaya çıkarmaya yardımcı olur."
+   "Bu eksfoliye edici formül, lactobionic acid ve nazik enzim karışımını bir araya getirerek cilt dokusunun görünümünü düzeltmeye, cildin yenilenmesini desteklemeye ve daha pürüzsüz, aydınlık bir cilt görünümü ortaya çıkarmaya yardımcı olur."
   ],
   "tip": "",
   "bilgi": [],
@@ -735,11 +735,11 @@
    "Temizleme işleminden sonra, göz çevresine az miktarda uygulayın ve ürünün aplikatörünü kullanarak tamamen emilene kadar nazikçe dağıtın. Formülün cildin gece boyu süren doğal onarım süreciyle sinerji içinde çalışması için en iyi gece uykudan önce uygulanır."
   ],
   "icerik": [
-   "Juveleven™: Cilt yenilenmesini destekleyen, cildi canlandırmaya ve oksidatif stresten korumaya yardımcı olan biyomimetik bir peptiddir.",
-   "Hyaluronik Asit: Cildi derinlemesine nemlendirir ve dolgunlaştırır, ince çizgilerin görünümünü azaltır ve cilt elastikiyetini artırır.",
+   "Juveleven™: Cilt yenilenmesini destekleyen, cildi canlandırmaya ve oksidatif stresten korumaya yardımcı olan biyomimetik bir peptide'dir.",
+   "Hyaluronic Acid: Cildi derinlemesine nemlendirir ve dolgunlaştırır, ince çizgilerin görünümünü azaltır ve cilt elastikiyetini artırır.",
    "Niacinamide (Vitamin B3): Cilt tonunu aydınlatır, cilt bariyerini güçlendirir; koyu halkaların ve matlığın görünümünü azaltır.",
    "Eyeliss™: Cildin sıkılığını artıran, kırışıklıkları gözle görülür şekilde pürüzsüzleştiren ve göz altı torbalarının görünümünü azaltan güçlü bir komplekstir.",
-   "Eyeseryl®: Göz altındaki şişlikleri ve koyu gölgeleri hedefleyerek göz çevresini gözle görülür şekilde daha taze ve radyant bırakan, klinik olarak kanıtlanmış bir tetrapeptiddir."
+   "Eyeseryl®: Göz altındaki şişlikleri ve koyu gölgeleri hedefleyerek göz çevresini gözle görülür şekilde daha taze ve radyant bırakan, klinik olarak kanıtlanmış bir tetrapeptide'dir."
   ],
   "son": []
  },
@@ -752,15 +752,15 @@
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
-   "Gelişmiş lipozomal teknolojiden yararlanan bu göz kompleksi, güçlü aktif bileşenleri benzersiz bir etkinlik ve emilim için cildin en çok ihtiyaç duyulan alanlarına iletir. Bu çok etkili bakım; şişkinliği azaltmaya, koyu halkaların görünümünü gidermeye ve ince çizgiler ile kaz ayağı görünümünü gözle görülür şekilde pürüzsüzleştirmeye yardımcı olur. Nemlendirici ve sıkılaştırıcı özellikleri, yorgun görünen gözlere esnekliği geri kazandırırken, mikro sirkülasyonu destekleyerek aydınlık ve ton eşitliği sağlar."
+   "Gelişmiş liposomal teknolojiden yararlanan bu göz kompleksi, güçlü aktif bileşenleri benzersiz bir etkinlik ve emilim için cildin en çok ihtiyaç duyulan alanlarına iletir. Bu çok etkili bakım; şişkinliği azaltmaya, koyu halkaların görünümünü gidermeye ve ince çizgiler ile kaz ayağı görünümünü gözle görülür şekilde pürüzsüzleştirmeye yardımcı olur. Nemlendirici ve sıkılaştırıcı özellikleri, yorgun görünen gözlere esnekliği geri kazandırırken, mikro sirkülasyonu destekleyerek aydınlık ve ton eşitliği sağlar."
   ],
   "kullanim": [
    "Cildi nazikçe temizleyin ve kurulayın. Göz altı bölgesine az miktarda uygulayın ve yüzük parmağınızı kullanarak tampon hareketlerle yedirin. En iyi sonuçlar için sabah ve akşam kullanın."
   ],
   "icerik": [
-   "Argireline®: Yüzdeki gerginliği gevşeten, ince çizgileri ve mimik kırışıklıklarını gözle görülür şekilde azaltan dünyaca ünlü bir peptiddir. Tekrarlayan mikro kas kasılmalarını engelleyerek yeni kırışıklık oluşumunu önler.",
+   "Argireline®: Yüzdeki gerginliği gevşeten, ince çizgileri ve mimik kırışıklıklarını gözle görülür şekilde azaltan dünyaca ünlü bir peptide'dir. Tekrarlayan mikro kas kasılmalarını engelleyerek yeni kırışıklık oluşumunu önler.",
    "Riboxyl™: Cildin canlılığını uyaran, elastikiyeti gözle görülür şekilde artıran ve daha kalkık bir göz çevresi için cildin doğal sıkılığını artıran şeker türevli bir enerji artırıcıdır.",
-   "Eyeliss™: Şişkinliği ve koyu halkaları azaltmak için sofistike bir peptid kompleksidir; daha aydınlık bir bakış ortaya çıkarır.",
+   "Eyeliss™: Şişkinliği ve koyu halkaları azaltmak için sofistike bir peptide kompleksidir; daha aydınlık bir bakış ortaya çıkarır.",
    "Mikro-Kapsüllenmiş Taşıma Sistemi (Micro-Encapsulated Delivery System): Kapsüllenmiş aktifler uygulama anında patlayarak, taze ve güçlü içerikleri anında canlanma ve uzun süreli sonuçlar için doğrudan cilde iletir."
   ],
   "son": []
@@ -787,7 +787,7 @@
   "ad": "Body Shimmer Lotion",
   "kat": "Vücut Bakımı",
   "ozet": [
-   "Body Shimmer Lotion Bu losyon, zararlı UV ışınlarına karşı güçlü geniş spektrumlu SPF 50 koruması sağlamakla kalmaz, aynı zamanda cildi besler ve doğal parlaklığını artırır. Nemlendirici hyaluronik asit ve ayçiçeği çekirdeği yağı karışımıyla zenginleştirilen bu eşsiz formül; cildi yumuşak, aydınlık ve güzel bir ışıltıya sahip hale getirir."
+   "Body Shimmer Lotion Bu losyon, zararlı UV ışınlarına karşı güçlü geniş spektrumlu SPF 50 koruması sağlamakla kalmaz, aynı zamanda cildi besler ve doğal parlaklığını artırır. Nemlendirici hyaluronic acid ve sunflower seed oil karışımıyla zenginleştirilen bu eşsiz formül; cildi yumuşak, aydınlık ve güzel bir ışıltıya sahip hale getirir."
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
@@ -796,8 +796,8 @@
   "kullanim": [
    "Temiz ve kuru cilde bolca uygulayın. Tamamen emilene kadar dairesel hareketlerle nazikçe masaj yapın. Özellikle yüzme veya terleme sonrasında olmak üzere, ihtiyaç duydukça tekrar uygulayın.",
    "Temel İçerikler ve Faydaları:",
-   "Hyaluronik Asit: Yoğun nemlendirme sağlar, cildi dolgunlaştırır ve pürüzsüz bir dokuyu destekler.",
-   "Ayçiçeği Çekirdeği Yağı: Antioksidanlar ve temel yağ asitleri açısından zengindir; cildin doğal ışıltısını artırırken onu besler ve korur."
+   "Hyaluronic Acid: Yoğun nemlendirme sağlar, cildi dolgunlaştırır ve pürüzsüz bir dokuyu destekler.",
+   "Sunflower Seed Oil: Antioksidanlar ve temel yağ asitleri açısından zengindir; cildin doğal ışıltısını artırırken onu besler ve korur."
   ],
   "icerik": [],
   "son": []
@@ -808,7 +808,7 @@
   "kat": "Vücut Bakımı",
   "ozet": [
    "Cildi derinlemesine beslemek ve ışıltılı bir görünüm kazandırmak üzere formüle edilen bu lüks yağ, cildin nemini ve parlaklığını artırmak için en kaliteli doğal yağların bir karışımını sunar.",
-   "Ürün Hakkında Daha Fazla Bilgi Cildi derinlemesine beslerken ışıltılı ve hafif simli bir görünüm bırakmak üzere tasarlanan bu vücut yağı, en kaliteli doğal yağları ışığı yansıtan partiküllerle bir araya getirir. Susam yağı, donuk cildi canlandırarak doğal ışıltısını artırırken, jojoba yağı uzun süreli nem sağlayarak cilde yumuşak ve ipeksi bir his kazandırır. Zengin kakao yağı ile zenginleştirilen formülü, cildi hoş ve rahatlatıcı bir koku ile sararken pürüzsüz bir doku sunar. İnce ışıltı partikülleri ışığı yakalayarak cilde güneşten öpülmüş gibi aydınlık ve parlak bir görünüm kazandırır—gündüz ve gece kullanımı için idealdir."
+   "Ürün Hakkında Daha Fazla Bilgi Cildi derinlemesine beslerken ışıltılı ve hafif simli bir görünüm bırakmak üzere tasarlanan bu vücut yağı, en kaliteli doğal yağları ışığı yansıtan partiküllerle bir araya getirir. Sesame oil, donuk cildi canlandırarak doğal ışıltısını artırırken, jojoba oil uzun süreli nem sağlayarak cilde yumuşak ve ipeksi bir his kazandırır. Zengin cocoa butter ile zenginleştirilen formülü, cildi hoş ve rahatlatıcı bir koku ile sararken pürüzsüz bir doku sunar. İnce ışıltı partikülleri ışığı yakalayarak cilde güneşten öpülmüş gibi aydınlık ve parlak bir görünüm kazandırır—gündüz ve gece kullanımı için idealdir."
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [],
@@ -816,9 +816,9 @@
    "Yeterli miktarda ürünü alarak dairesel hareketlerle nazikçe masaj yapın ve tamamen emilene kadar uygulamaya devam edin."
   ],
   "icerik": [
-   "Susam Yağı: Antioksidan açısından zengindir, cildi canlandırır ve ışıltılı bir parlaklık kazandırır.",
-   "Jojoba Yağı: Derinlemesine nüfuz ederek besler ve nemlendirir; cildin yumuşak ve esnek olmasına yardımcı olur.",
-   "Kakao Yağı: Hoş ve rahatlatıcı bir koku sağlar, cildi ipeksi ve pürüzsüz hissettirir."
+   "Sesame Oil: Antioksidan açısından zengindir, cildi canlandırır ve ışıltılı bir parlaklık kazandırır.",
+   "Jojoba Oil: Derinlemesine nüfuz ederek besler ve nemlendirir; cildin yumuşak ve esnek olmasına yardımcı olur.",
+   "Cocoa Butter: Hoş ve rahatlatıcı bir koku sağlar, cildi ipeksi ve pürüzsüz hissettirir."
   ],
   "son": []
  },
@@ -831,15 +831,15 @@
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
-   "Cilde derinlemesine beslenme ve sağlıklı, ışıltılı bir görünüm kazandırmak üzere formüle edilen bu lüks yüz yağı, doğanın en zengin yumuşatıcılarını bir araya getirir. Susam yağı cildi canlandırır ve doğal ışıltısını artırırken, jojoba yağı derinlemesine nüfuz ederek yumuşaklık ve nem sağlar. Kakao yağı, kadifemsi bir bitiş ve hoş, rahatlatıcı bir koku kazandırarak cildin pürüzsüz, ışıltılı ve bakımlı hissetmesini sağlar."
+   "Cilde derinlemesine beslenme ve sağlıklı, ışıltılı bir görünüm kazandırmak üzere formüle edilen bu lüks yüz yağı, doğanın en zengin yumuşatıcılarını bir araya getirir. Sesame oil cildi canlandırır ve doğal ışıltısını artırırken, jojoba oil derinlemesine nüfuz ederek yumuşaklık ve nem sağlar. Cocoa butter, kadifemsi bir bitiş ve hoş, rahatlatıcı bir koku kazandırarak cildin pürüzsüz, ışıltılı ve bakımlı hissetmesini sağlar."
   ],
   "kullanim": [
    "Yeterli miktarda ürünü alarak dairesel hareketlerle nazikçe masaj yapın ve tamamen emilene kadar uygulamaya devam edin."
   ],
   "icerik": [
-   "Susam Yağı: Antioksidan açısından zengindir, cildi canlandırır ve ışıltılı bir parlaklık kazandırır.",
-   "Jojoba Yağı: Derinlemesine nüfuz ederek besler ve nemlendirir; cildin yumuşak ve esnek olmasına yardımcı olur.",
-   "Kakao Yağı: Hoş ve rahatlatıcı bir koku sağlar, cildi ipeksi ve pürüzsüz hissettirir."
+   "Sesame Oil: Antioksidan açısından zengindir, cildi canlandırır ve ışıltılı bir parlaklık kazandırır.",
+   "Jojoba Oil: Derinlemesine nüfuz ederek besler ve nemlendirir; cildin yumuşak ve esnek olmasına yardımcı olur.",
+   "Cocoa Butter: Hoş ve rahatlatıcı bir koku sağlar, cildi ipeksi ve pürüzsüz hissettirir."
   ],
   "son": []
  },
@@ -848,7 +848,7 @@
   "ad": "Early Booster Vitamin Brightening (Niacinamide 2%) Sheet Mask",
   "kat": "Maskeler",
   "ozet": [
-   "%2 Niasinamid ile formüle edilen bu maske, matlığı ve cilt tonu eşitsizliğini hedef alır; cildi güçlü bir vitamin kompleksiyle beslerken radyant ve genç bir ışıltı sağlar."
+   "%2 niacinamide ile formüle edilen bu maske, matlığı ve cilt tonu eşitsizliğini hedef alır; cildi güçlü bir vitamin kompleksiyle beslerken radyant ve genç bir ışıltı sağlar."
   ],
   "tip": "",
   "bilgi": [],
@@ -871,9 +871,9 @@
    "Temizleme işleminden sonra, az miktarda kremi tamamen emilene kadar cilde nazikçe masaj yaparak uygulayın. En iyi sonuçlar için günlük cilt bakımı rutininize dahil edin.",
    "Temel İçerikler ve Faydaları:",
    "Lumiskin™: Melanin sentezinden sorumlu enzimlerden oluşur. Melanositlerdeki kalsiyum artışını düzenleyen enzimler sayesinde hiperpigmentasyondaki görünüm artışını önler.",
-   "Niacinamide (Vitamin B3): Cilt pigmentasyonunu yenileme yeteneği ile bilinen niasinamid, cilt bariyerini güçlendirirken renk bozukluklarının solmasına ve genel cilt tonunun aydınlanmasına yardımcı olur.",
+   "Niacinamide (Vitamin B3): Cilt pigmentasyonunu yenileme yeteneği ile bilinen niacinamide, cilt bariyerini güçlendirirken renk bozukluklarının solmasına ve genel cilt tonunun aydınlanmasına yardımcı olur.",
    "SymWhite™: Melanin sentezini engelleyerek daha açık ve daha eşit bir cilt pigmenti sağlayan yenilikçi bir içeriktir. Ayrıca cilt onarımını ve gençleşmesini destekler.",
-   "Squalane (Skualen): Cildi derinlemesine besleyen ve destekleyen, yumuşaklığı ve pürüzsüzlüğü artıran güçlü bir yumuşatıcıdır."
+   "Squalane: Cildi derinlemesine besleyen ve destekleyen, yumuşaklığı ve pürüzsüzlüğü artıran güçlü bir yumuşatıcıdır."
   ],
   "icerik": [],
   "son": []
@@ -892,8 +892,8 @@
   "kullanim": [
    "Temiz ve kuru cilde uygulayın, tamamen emilene kadar yukarı doğru dairesel hareketlerle nazikçe masaj yapın. Görünür lifting etkisi ve derin nemlendirme için sabah veya akşam cilt bakımı ritüelinizin bir parçası olarak günlük kullanın.",
    "Temel İçerikler ve Faydaları:",
-   "Juveleven™ (Acetyl Hexapeptide-51 Amide): Son teknoloji biyomimetik bir peptiddir. Oksidatif stres altındaki cildin bütünlüğünü korumaya yardımcı olarak canlanmayı destekler. Juveleven™, cildin doğal savunma mekanizmalarını güçlendirerek gözle görülür şekilde daha sıkı ve genç bir görünüme katkıda bulunur.",
-   "A Vitamini (Retinyl Palmitate): Cildin yenilenmesini hızlandırmak, kolajen üretimini uyarmak ve kırışıklıkları gidermek için cilde nüfuz eden stabilize, nazik bir A vitamini formudur. Retinoidlerle sıkça ilişkilendirilen tahrişe neden olmadan cilt dokusunu görünümünü düzeltmeye, mevcut kırışıklıkların görünümünü azaltmaya ve cilt tonunu geri kazandırmaya yardımcı olur."
+   "Juveleven™ (Acetyl Hexapeptide-51 Amide): Son teknoloji biyomimetik bir peptide'dir. Oksidatif stres altındaki cildin bütünlüğünü korumaya yardımcı olarak canlanmayı destekler. Juveleven™, cildin doğal savunma mekanizmalarını güçlendirerek gözle görülür şekilde daha sıkı ve genç bir görünüme katkıda bulunur.",
+   "Vitamin A (Retinyl Palmitate): Cildin yenilenmesini hızlandırmak, collagen üretimini uyarmak ve kırışıklıkları gidermek için cilde nüfuz eden stabilize, nazik bir vitamin A formudur. Retinoidlerle sıkça ilişkilendirilen tahrişe neden olmadan cilt dokusunu görünümünü düzeltmeye, mevcut kırışıklıkların görünümünü azaltmaya ve cilt tonunu geri kazandırmaya yardımcı olur."
   ],
   "icerik": [],
   "son": []
@@ -903,12 +903,12 @@
   "ad": "BB Cream",
   "kat": "Güneş Ürünleri",
   "ozet": [
-   "Gelişmiş liposom teknolojisi ile zenginleştirilmiş bu BB krem, tüm cilt tipleri için uygun olup cilt tonunu zahmetsizce eşitlerken kusursuz ve doğal bir bitiş sağlar. Hafif formülü, koruyucu ve yenileyici içerikleri tek adımda bir araya getirerek kapsamlı bir bakım sunar."
+   "Gelişmiş liposome teknolojisi ile zenginleştirilmiş bu BB krem, tüm cilt tipleri için uygun olup cilt tonunu zahmetsizce eşitlerken kusursuz ve doğal bir bitiş sağlar. Hafif formülü, koruyucu ve yenileyici içerikleri tek adımda bir araya getirerek kapsamlı bir bakım sunar."
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
-   "En yeni liposom teknolojisi ile zenginleştirilmiş bu BB krem, cilt tonunu zahmetsizce eşitler ve tüm cilt tipleri için uygun doğal, ışıltılı bir bitiş sağlar. Hafif ve çok işlevli formülü; koruyucu, aydınlatıcı ve yaşlanma karşıtı faydaları tek adımda bir araya getirir.",
-   "Anti-age mineraller ve antioksidan açısından zengin Vitamin E ile güçlendirilmiş formül, cildi besler ve güçlendirirken; yatıştırıcı Allantoin tahrişi azaltmaya ve UV kaynaklı hasara karşı korumaya yardımcı olur. Nemlendirici fosfolipitler ve hiyalüronik asit, nem tutulumunu artırarak daha dolgun ve pürüzsüz bir cilt görünümü sağlar."
+   "En yeni liposome teknolojisi ile zenginleştirilmiş bu BB krem, cilt tonunu zahmetsizce eşitler ve tüm cilt tipleri için uygun doğal, ışıltılı bir bitiş sağlar. Hafif ve çok işlevli formülü; koruyucu, aydınlatıcı ve yaşlanma karşıtı faydaları tek adımda bir araya getirir.",
+   "Anti-age mineraller ve antioksidan açısından zengin vitamin E ile güçlendirilmiş formül, cildi besler ve güçlendirirken; yatıştırıcı allantoin tahrişi azaltmaya ve UV kaynaklı hasara karşı korumaya yardımcı olur. Nemlendirici phospholipid'ler ve hyaluronic acid, nem tutulumunu artırarak daha dolgun ve pürüzsüz bir cilt görünümü sağlar."
   ],
   "kullanim": [
    "Temizlenmiş cilde eşit şekilde uygulayın ve doğal, katmanlanabilir kapatıcılık için nazikçe dağıtın. Kusursuz ve ışıltılı bir cilt görünümü için günlük cilt bakım rutininizin bir parçası olarak kullanın."
@@ -916,10 +916,10 @@
   "icerik": [
    "Anti-Age Mineraller: Cildin yapısını güçlendirmeye ve yaşlanma belirtileriyle mücadele ederek daha genç bir görünüm sağlamaya yardımcı olur.",
    "Allantoin: UV ışınlarının zararlı etkilerine karşı korumaya yardımcı olurken cildi yatıştırır ve sakinleştirir.",
-   "Fosfolipitler: Cilt bariyer fonksiyonunu güçlendirir ve nem seviyesini artırır.",
+   "Phospholipid: Cilt bariyer fonksiyonunu güçlendirir ve nem seviyesini artırır.",
    "Arbutin: Güçlü bir aydınlatıcı bileşen olup pigmentasyonu azaltır ve cilt tonunu eşitler.",
    "Vitamin E: Antioksidan koruma sağlar ve cildi besler.",
-   "Hiyalüronik Asit: Cildi derinlemesine nemlendirir, dolgunlaştırır ve uzun süreli nem için pürüzsüzleştirir."
+   "Hyaluronic Acid: Cildi derinlemesine nemlendirir, dolgunlaştırır ve uzun süreli nem için pürüzsüzleştirir."
   ],
   "son": []
  },
@@ -941,7 +941,7 @@
   "icerik": [
    "Geniş Spektrumlu UVA & UVB Filtreleri: Güneşin zararlı ışınlarına karşı kapsamlı koruma sağlar; güneş yanığı ve uzun vadeli cilt hasarını önlemeye yardımcı olur.",
    "ECOCERT Sertifikalı Mineraller: Doğal ve çevre dostu mineral filtreler; cildi güvenli bir şekilde korurken çevresel bütünlüğü korur.",
-   "Hiyalüronik Asit: Cildi derinlemesine nemlendirir ve dolgunlaştırır, nem tutmayı artırarak pürüzsüz ve esnek bir cilt sağlar.",
+   "Hyaluronic Acid: Cildi derinlemesine nemlendirir ve dolgunlaştırır, nem tutmayı artırarak pürüzsüz ve esnek bir cilt sağlar.",
    "Mavi Işık Koruma Kompleksi: Televizyon, bilgisayar, telefon ve yapay ışıklardan yayılan mavi ışığın zararlı etkilerini nötralize etmek için özel olarak formüle edilmiştir."
   ],
   "son": []
@@ -955,18 +955,18 @@
   ],
   "tip": "Hassas ciltler hariç tüm cilt tipleri için uygundur.",
   "bilgi": [
-   "Bu güçlü cilt yenileyici serum, Alfa Hidroksi Asitler (AHA) ve Beta Hidroksi Asit (BHA)'nın sinerjik gücünü kullanarak derin ancak kontrollü bir eksfoliasyon sağlar. AHA'lar cilt yüzeyinde ölü deri hücrelerini çözer, pürüzlü dokuyu düzeltir ve cilde parlaklık kazandırırken; BHA (Salisilik Asit) gözeneklerin derinliklerine nüfuz ederek tıkanıklıkları açar, siyah noktaları azaltır ve fazla yağı düzenler."
+   "Bu güçlü cilt yenileyici serum, alpha hydroxy acid (AHA) ve beta hydroxy acid (BHA)'nın sinerjik gücünü kullanarak derin ancak kontrollü bir eksfoliasyon sağlar. AHA'lar cilt yüzeyinde ölü deri hücrelerini çözer, pürüzlü dokuyu düzeltir ve cilde parlaklık kazandırırken; BHA (salicylic acid) gözeneklerin derinliklerine nüfuz ederek tıkanıklıkları açar, siyah noktaları azaltır ve fazla yağı düzenler."
   ],
   "kullanim": [
    "Temiz ve kuru cilde ince, eşit bir tabaka halinde uygulayın. 8–10 dakika beklettikten sonra ılık su ile iyice durulayın. Haftada bir kez, akşam cilt bakım rutininizin bir parçası olarak kullanın."
   ],
   "icerik": [
-   "Glikolik Asit (AHA): Ölü deri hücrelerini yüzeyden uzaklaştırarak cilt dokusunu düzeltir ve cilt tonunu eşitler.",
-   "Salisilik Asit (BHA): Gözeneklerin derinliklerine nüfuz ederek fazla yağı temizler, siyah noktaları açar ve akne oluşumunu önlemeye yardımcı olur.",
-   "Niasinamid: Nem tutmayı artırır, cilt bariyerini güçlendirir ve koyu lekelerin ve renk düzensizliklerinin görünümünü azaltmaya yardımcı olur.",
-   "Hiyalüronik Asit: Derinlemesine nem sağlar ve cildi dolgunlaştırarak genel pürüzsüzlük ve elastikiyeti artırır.",
-   "Laktik Asit: Cilt yüzeyini nazikçe yeniler, pürüzlü dokuyu yumuşatır ve düzeltir.",
-   "Sitrik Asit: Donuk cildi aydınlatır ve pigmentasyon görünümünü azaltarak ışıltılı bir cilt sağlar.",
+   "Glycolic Acid (AHA): Ölü deri hücrelerini yüzeyden uzaklaştırarak cilt dokusunu düzeltir ve cilt tonunu eşitler.",
+   "Salicylic Acid (BHA): Gözeneklerin derinliklerine nüfuz ederek fazla yağı temizler, siyah noktaları açar ve akne oluşumunu önlemeye yardımcı olur.",
+   "Niacinamide: Nem tutmayı artırır, cilt bariyerini güçlendirir ve koyu lekelerin ve renk düzensizliklerinin görünümünü azaltmaya yardımcı olur.",
+   "Hyaluronic Acid: Derinlemesine nem sağlar ve cildi dolgunlaştırarak genel pürüzsüzlük ve elastikiyeti artırır.",
+   "Lactic Acid: Cilt yüzeyini nazikçe yeniler, pürüzlü dokuyu yumuşatır ve düzeltir.",
+   "Citric Acid: Donuk cildi aydınlatır ve pigmentasyon görünümünü azaltarak ışıltılı bir cilt sağlar.",
    "Lactobacillus Ferment Lysate: Cilt mikrobiyomunu dengeler ve cilt bariyerini güçlendirerek daha sağlıklı ve dayanıklı bir cilt oluşturur."
   ],
   "son": []
@@ -976,7 +976,7 @@
   "ad": "Ocean Peel",
   "kat": "Peelingler",
   "ozet": [
-   "Ocean Peel, yağlı ve akneye meyilli ciltlerde berraklık ve dengeyi yeniden kazandırmak için tasarlanmış arındırıcı bir eksfoliasyon bakımıdır. Niasinamid ile zenginleştirilmiş formülü, sebum üretimini düzenlemeye, gözenekleri sıkılaştırmaya ve lekelerin görünümünü azaltmaya yardımcı olur; böylece her kullanımda daha temiz ve eşit tonlu bir cilt ortaya çıkar."
+   "Ocean Peel, yağlı ve akneye meyilli ciltlerde berraklık ve dengeyi yeniden kazandırmak için tasarlanmış arındırıcı bir eksfoliasyon bakımıdır. Niacinamide ile zenginleştirilmiş formülü, sebum üretimini düzenlemeye, gözenekleri sıkılaştırmaya ve lekelerin görünümünü azaltmaya yardımcı olur; böylece her kullanımda daha temiz ve eşit tonlu bir cilt ortaya çıkar."
   ],
   "tip": "Tüm cilt tipleri için uygundur. Özellikle yağlı ciltler için önerilir.",
   "bilgi": [
@@ -1018,7 +1018,7 @@
   "ad": "Sensitive Peel",
   "kat": "Peelingler",
   "ozet": [
-   "Sensitive Peel, en hassas ciltler için özenle geliştirilmiş bir cilt yenileyici bakımdır. Yatıştırıcı postbiyotikler ile güçlendirilmiş formülü, tahrişi azaltmaya, cilt bariyerini güçlendirmeye ve hassasiyet belirtilerini görünür şekilde azaltmaya yardımcı olur. Bu özellikleriyle reaktif veya kolay streslenen ciltler için ideal bir peeling çözümüdür."
+   "Sensitive Peel, en hassas ciltler için özenle geliştirilmiş bir cilt yenileyici bakımdır. Yatıştırıcı postbiotic'ler ile güçlendirilmiş formülü, tahrişi azaltmaya, cilt bariyerini güçlendirmeye ve hassasiyet belirtilerini görünür şekilde azaltmaya yardımcı olur. Bu özellikleriyle reaktif veya kolay streslenen ciltler için ideal bir peeling çözümüdür."
   ],
   "tip": "Tüm cilt tipleri için uygundur. Özellikle hassas ciltler için önerilir.",
   "bilgi": [
@@ -1028,7 +1028,7 @@
    "Kuru cilde yeterli miktarda ürünü uygulayın ve dairesel hareketlerle nazikçe masaj yapın. Ardından parmak uçlarınızı suyla nemlendirerek masaja devam edin; bu, formülün aktive olmasını ve eksfoliasyonun artmasını sağlar. 3 dakika sonra cildi bol su ile durulayın."
   ],
   "icerik": [
-   "Postbiyotikler: Cilt mikrobiyomunu dengelemeye yardımcı olur, doğal savunma mekanizmasını güçlendirir ve zararlı bakteriler ile çevresel stres faktörlerine karşı koruma sağlar."
+   "Postbiotic'ler: Cilt mikrobiyomunu dengelemeye yardımcı olur, doğal savunma mekanizmasını güçlendirir ve zararlı bakteriler ile çevresel stres faktörlerine karşı koruma sağlar."
   ],
   "son": []
  },
@@ -1037,11 +1037,11 @@
   "ad": "Vitamin C Hexapeptide Serum",
   "kat": "Serumlar",
   "ozet": [
-   "Bu ileri düzey Vitamin C Hexapeptide Serum, cildi canlandırmak, dengelemek ve korumak için uzman şekilde formüle edilmiştir. %15 stabilize edilmiş C vitamini içeriği ile cilde ışıltılı bir görünüm kazandırırken, cilt dokusu ve tonunu iyileştirir. Tüm cilt tipleri için tasarlanmış olan serum, sebum üretimini düzenlemeye, hücresel yenilenmeyi desteklemeye ve cilt bariyerini güçlendirmeye yardımcı olur."
+   "Bu ileri düzey Vitamin C Hexapeptide Serum, cildi canlandırmak, dengelemek ve korumak için uzman şekilde formüle edilmiştir. %15 stabilize edilmiş vitamin C içeriği ile cilde ışıltılı bir görünüm kazandırırken, cilt dokusu ve tonunu iyileştirir. Tüm cilt tipleri için tasarlanmış olan serum, sebum üretimini düzenlemeye, hücresel yenilenmeyi desteklemeye ve cilt bariyerini güçlendirmeye yardımcı olur."
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
-   "Heksapeptidler, cildin yapısal proteinlerini destekleyerek cilt elastikiyetini artırmaya ve ince çizgileri düzeltmeye yardımcı olur. Hafif ancak kremamsı formülü ve sebum düzenleyici özellikleri sayesinde yağlı veya hassas ciltler dahil tüm cilt tipleri için uygundur.",
+   "Hexapeptide'ler, cildin yapısal proteinlerini destekleyerek cilt elastikiyetini artırmaya ve ince çizgileri düzeltmeye yardımcı olur. Hafif ancak kremamsı formülü ve sebum düzenleyici özellikleri sayesinde yağlı veya hassas ciltler dahil tüm cilt tipleri için uygundur.",
    "Düzenli kullanımda serum, cildin genel berraklığını artırır, nem bariyerini güçlendirir ve cildin yenilenmesini teşvik eder; böylece cilt gözle görülür şekilde daha parlak, sıkı ve eşit tonlu bir görünüm kazanır."
   ],
   "kullanim": [
@@ -1049,11 +1049,11 @@
    "Ardından nemlendirici kullanın ve gündüz uygulamalarında güneş kremi ile tamamlayın."
   ],
   "icerik": [
-   "%15 Stabilize C Vitamini: Güçlü bir antioksidan olup cildi aydınlatır, cilt tonunu eşitler, çevresel stres faktörlerine karşı koruma sağlar ve kolajen üretimini destekler.",
-   "Juveleven™: Uzun ömürlü ve yaşlanma karşıtı bir peptiddir. Cildin hasardan toparlanma yeteneğini artırır, yenilenmeyi uyarır ve daha pürüzsüz, genç görünümlü bir cilt sağlar.",
-   "Sodyum PCA, Magnezyum PCA, Manganez PCA: Ciltle özdeş nem tutucu ve mineraller; gerekli besinleri tamamlar, cilt nemini artırır ve optimal cilt fonksiyonu için metabolik aktiviteyi destekler.",
-   "Magnezyum: Cilt hücrelerini enerjilendirir ve aktif bileşenlere yanıtlarını artırır.",
-   "Sitrik Asit: Sebum üretimini dengelemeye yardımcı olur, cilt dokusunu nazikçe düzeltir ve hafif eksfoliasyon ile cilde ışıltı kazandırır."
+   "%15 Stabilized Vitamin C: Güçlü bir antioksidan olup cildi aydınlatır, cilt tonunu eşitler, çevresel stres faktörlerine karşı koruma sağlar ve collagen üretimini destekler.",
+   "Juveleven™: Uzun ömürlü ve yaşlanma karşıtı bir peptide'dir. Cildin hasardan toparlanma yeteneğini artırır, yenilenmeyi uyarır ve daha pürüzsüz, genç görünümlü bir cilt sağlar.",
+   "Sodium PCA, Magnesium PCA, Manganese PCA: Ciltle özdeş nem tutucu ve mineraller; gerekli besinleri tamamlar, cilt nemini artırır ve optimal cilt fonksiyonu için metabolik aktiviteyi destekler.",
+   "Magnesium: Cilt hücrelerini enerjilendirir ve aktif bileşenlere yanıtlarını artırır.",
+   "Citric Acid: Sebum üretimini dengelemeye yardımcı olur, cilt dokusunu nazikçe düzeltir ve hafif eksfoliasyon ile cilde ışıltı kazandırır."
   ],
   "son": []
  },
@@ -1062,22 +1062,22 @@
   "ad": "Intense C Glow Booster Serum",
   "kat": "Serumlar",
   "ozet": [
-   "Krem dokulu bu C vitamini serumu, tüm cilt tiplerine uygun şekilde uzman formüllendirilmiştir. Cilt tonundaki eşitsizlikler ve pigmentasyon sorunlarını hedef alırken güçlü bir aydınlatıcı etki sağlar. %15 saf C vitamini (Askorbik Asit) ile zenginleştirilmiş olan serum, ciltte gözle görülür bir parlaklık sağlar, koyu lekelerin görünümünü azaltır ve ışıltılı, genç bir görünüm kazandırır."
+   "Krem dokulu bu vitamin C serumu, tüm cilt tiplerine uygun şekilde uzman formüllendirilmiştir. Cilt tonundaki eşitsizlikler ve pigmentasyon sorunlarını hedef alırken güçlü bir aydınlatıcı etki sağlar. %15 saf vitamin C (ascorbic acid) ile zenginleştirilmiş olan serum, ciltte gözle görülür bir parlaklık sağlar, koyu lekelerin görünümünü azaltır ve ışıltılı, genç bir görünüm kazandırır."
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
-   "Bu krem dokulu C vitamini serumu, cildi canlandırmak ve aydınlatmak için tasarlanmıştır. %15 saf Askorbik Asit içeriği ile koyu lekelerin ve eşitsiz cilt tonunun görünümünü azaltmaya yardımcı olur. Formül, kolajen sentezini destekleyerek cilt dokusunu ve sıkılığını iyileştirir. Antioksidan özellikleri sayesinde çevresel faktörlere karşı koruma sağlar. Tüm cilt tipleri için uygundur ve düzenli kullanımda cilde gözle görülür şekilde daha parlak, pürüzsüz ve ışıltılı bir görünüm kazandırır."
+   "Bu krem dokulu vitamin C serumu, cildi canlandırmak ve aydınlatmak için tasarlanmıştır. %15 saf ascorbic acid içeriği ile koyu lekelerin ve eşitsiz cilt tonunun görünümünü azaltmaya yardımcı olur. Formül, collagen sentezini destekleyerek cilt dokusunu ve sıkılığını iyileştirir. Antioksidan özellikleri sayesinde çevresel faktörlere karşı koruma sağlar. Tüm cilt tipleri için uygundur ve düzenli kullanımda cilde gözle görülür şekilde daha parlak, pürüzsüz ve ışıltılı bir görünüm kazandırır."
   ],
   "kullanim": [
    "Temiz ve kuru cilde, sabah ve akşam uygulayın. Birkaç damlayı yüzünüze yukarı doğru hareketlerle nazikçe masaj yaparak yedirin. Ardından cilt tipinize uygun bir nemlendirici kullanın. Sabah uygulamada, rutininizin son adımı olarak geniş spektrumlu bir güneş kremi kullanmanız önerilir."
   ],
   "icerik": [
-   "%15 Askorbik Asit (Vitamin C): Güçlü bir antioksidan olup cildi çevresel etkilere karşı korur, kolajen üretimini artırır, cilt tonunu aydınlatır ve cilt dokusunu düzeltir; böylece ışıltılı ve canlanmış bir görünüm sağlar.",
-   "Lactobacillus Ferment Lysate: Cildin mikrobiyomunu dengelemeye yardımcı olan postbiyotik bir aktif; nemlendirmeyi artırır, cilt onarımını destekler, akneye neden olan bakterilerle savaşır ve daha temiz, sağlıklı bir cilt görünümü sağlar.",
-   "Olea Europaea (Zeytin) Meyve Yağı: Antioksidan ve yumuşatıcı açısından zengin bitkisel yağ; tahrişi yatıştırır, yaşlanma belirtilerini azaltır, cilt bariyerini güçlendirir ve cildi yumuşak, pürüzsüz ve korunmuş bırakır."
+   "%15 Ascorbic Acid (Vitamin C): Güçlü bir antioksidan olup cildi çevresel etkilere karşı korur, collagen üretimini artırır, cilt tonunu aydınlatır ve cilt dokusunu düzeltir; böylece ışıltılı ve canlanmış bir görünüm sağlar.",
+   "Lactobacillus Ferment Lysate: Cildin mikrobiyomunu dengelemeye yardımcı olan postbiotic bir aktif; nemlendirmeyi artırır, cilt onarımını destekler, akneye neden olan bakterilerle savaşır ve daha temiz, sağlıklı bir cilt görünümü sağlar.",
+   "Olea Europaea (Olive) Fruit Oil: Antioksidan ve yumuşatıcı açısından zengin bitkisel yağ; tahrişi yatıştırır, yaşlanma belirtilerini azaltır, cilt bariyerini güçlendirir ve cildi yumuşak, pürüzsüz ve korunmuş bırakır."
   ],
   "son": [
-   "%15 saf C vitamini ile cildinize parlaklık kazandırır, tonunu eşitler ve pürüzsüzleştirir."
+   "%15 saf vitamin C ile cildinize parlaklık kazandırır, tonunu eşitler ve pürüzsüzleştirir."
   ]
  },
  {
@@ -1097,7 +1097,7 @@
    "Önerilen kullanım: Haftada 3 kez."
   ],
   "icerik": [
-   "Niasinamid (Vitamin B3): Keratin sentezini artırır, saç yapısını güçlendirir ve saç pigmentasyonunun yenilenmesine yardımcı olur.",
+   "Niacinamide (Vitamin B3): Keratin sentezini artırır, saç yapısını güçlendirir ve saç pigmentasyonunun yenilenmesine yardımcı olur.",
    "Procapil™: Saçın saç derisine tutunmasını güçlendirerek saç dökülmesini önlemeye yardımcı olan ve saç köklerindeki hücresel aktiviteyi uyaran güçlü bir aktif komplekstir.",
    "Apigenin: Bitkisel kökenli bir flavonoid olup antioksidan özellik taşır; özellikle onkolojik tedavi gören kişilerde saç büyümesini yeniden aktive etmeye yardımcı olur."
   ],
@@ -1133,7 +1133,7 @@
   "ad": "DNA Complex Serum",
   "kat": "Serumlar",
   "ozet": [
-   "Gelişmiş nesil bir bakım ürünü olan bu serum, yaşlanan cildi gözle görülür şekilde sıkılaştırmak, pürüzsüzleştirmek ve canlandırmak için formüle edilmiştir. Cildin gençlik direncini geri kazandırmayı hedefler; elastikiyet kaybı ve derin kırışıklıklarla mücadelede fibroblast aktivitesini destekleyerek kolajen ve elastin üretimini artırır."
+   "Gelişmiş nesil bir bakım ürünü olan bu serum, yaşlanan cildi gözle görülür şekilde sıkılaştırmak, pürüzsüzleştirmek ve canlandırmak için formüle edilmiştir. Cildin gençlik direncini geri kazandırmayı hedefler; elastikiyet kaybı ve derin kırışıklıklarla mücadelede fibroblast aktivitesini destekleyerek collagen ve elastin üretimini artırır."
   ],
   "tip": "Tüm cilt tipleri için uygundur. Özellikle olgun ciltler için idealdir.",
   "bilgi": [
@@ -1143,9 +1143,9 @@
    "Cildi temizledikten sonra bir pompa ürünü alın ve yukarıya doğru dairesel hareketlerle nazikçe masaj yaparak tamamen emilene kadar uygulayın. En iyi sonuç için akşamları, yaşlanma karşıtı bakım rutininizin bir parçası olarak kullanın."
   ],
   "icerik": [
-   "Juveleven™ (Asetil Heksapeptid-51 Amid): Cildi oksidatif stresten koruyan ve epidermal yenilenme mekanizmalarını aktive eden yenilikçi bir peptidtir. Fibroblast yaşlanmasını yavaşlatır ve uzun vadeli cilt yenilenmesini teşvik eder.",
-   "Argireline®: Altı doğal amino asitten oluşan peptid kompleksi, yaşlanma karşıtıdır. Tekrarlanan yüz hareketlerinden kaynaklanan mimik çizgilerinin derinliğini azaltır ve yeni kırışıklık oluşumunu önlemeye yardımcı olur.",
-   "Koenzim Q10 (CoQ10): Güçlü bir antioksidan olup serbest radikalleri nötralize eder, cildi çevresel hasarlardan korur ve cilt yüzeyindeki görünür yaşlanmayı yavaşlatır."
+   "Juveleven™ (Acetyl Hexapeptide-51 Amide): Cildi oksidatif stresten koruyan ve epidermal yenilenme mekanizmalarını aktive eden yenilikçi bir peptide'dir. Fibroblast yaşlanmasını yavaşlatır ve uzun vadeli cilt yenilenmesini teşvik eder.",
+   "Argireline®: Altı doğal amino acid'den oluşan peptide kompleksi, yaşlanma karşıtıdır. Tekrarlanan yüz hareketlerinden kaynaklanan mimik çizgilerinin derinliğini azaltır ve yeni kırışıklık oluşumunu önlemeye yardımcı olur.",
+   "Coenzyme Q10: Güçlü bir antioksidan olup serbest radikalleri nötralize eder, cildi çevresel hasarlardan korur ve cilt yüzeyindeki görünür yaşlanmayı yavaşlatır."
   ],
   "son": [
    "Bilimle desteklenen ve inovasyonla mükemmelleştirilen formülü sayesinde cildinizi daha sıkı, dirençli ve gözle görülür şekilde genç bir görünüm ile yeniden kazanın."
@@ -1166,9 +1166,9 @@
    "Cildi temizledikten sonra birkaç damla serumu yüzünüze uygulayın. Parmak uçlarınızla yukarıya doğru dairesel hareketlerle nazikçe masaj yaparak tamamen emilene kadar yedirin. Günlük kullanım için uygundur; sabah ve akşam kullanılabilir."
   ],
   "icerik": [
-   "Physiogenyl: Solabia bilim insanları tarafından cildin temel besin ihtiyaçlarını karşılamak üzere geliştirilen fizyolojik olarak aktif bir kompleks. Magnezyum, çinko, manganez ve sodyum açısından zengindir; cilt için güçlü bir enerji kaynağı olarak çalışır. Ciltteki akne izlerinin görünümünü azaltmaya ve cilt canlılığını güçlendirmeye yardımcı olur.",
-   "Juveleven™: Uzun ömürlü ve ileri düzey bir biyomimetik peptidtir. Epidermal yenilenmeyi artırır, akne izlerinin görünümünü azaltır ve daha sağlıklı, dirençli bir cilt görünümü sağlar.",
-   "Vitamin A (Retinol Palmitat): Pigmentasyonun önlenmesine, akne görünümünün azaltılmasına ve yaşlanma belirtileriyle mücadeleye yardımcı olan güçlü bir cilt yenileyici aktiftir. Antioksidan özellikleri cilt dokusununun görünümünü düzenler, ince çizgileri pürüzsüzleştirir ve daha temiz, eşit tonlu bir görünümü destekler."
+   "Physiogenyl: Solabia bilim insanları tarafından cildin temel besin ihtiyaçlarını karşılamak üzere geliştirilen fizyolojik olarak aktif bir kompleks. Magnesium, zinc, manganese ve sodium açısından zengindir; cilt için güçlü bir enerji kaynağı olarak çalışır. Ciltteki akne izlerinin görünümünü azaltmaya ve cilt canlılığını güçlendirmeye yardımcı olur.",
+   "Juveleven™: Uzun ömürlü ve ileri düzey bir biyomimetik peptide'dir. Epidermal yenilenmeyi artırır, akne izlerinin görünümünü azaltır ve daha sağlıklı, dirençli bir cilt görünümü sağlar.",
+   "Vitamin A (Retinyl Palmitate): Pigmentasyonun önlenmesine, akne görünümünün azaltılmasına ve yaşlanma belirtileriyle mücadeleye yardımcı olan güçlü bir cilt yenileyici aktiftir. Antioksidan özellikleri cilt dokusununun görünümünü düzenler, ince çizgileri pürüzsüzleştirir ve daha temiz, eşit tonlu bir görünümü destekler."
   ],
   "son": []
  },
@@ -1187,7 +1187,7 @@
    "Cildi temizledikten sonra birkaç damla serumu yüzünüze uygulayın. Parmak uçlarınızla yukarıya doğru dairesel hareketlerle nazikçe masaj yaparak tamamen emilene kadar yedirin. Günlük kullanım için uygundur; sabah ve akşam kullanılabilir."
   ],
   "icerik": [
-   "%2 Düşük Moleküler Ağırlıklı Hiyalüronik Asit (4 kDa): Kendi ağırlığının 1.000 katına kadar su çekip tutabilen güçlü bir nem tutucu. Gözenekleri sıkılaştırmaya ve hasar görmüş cilt dokusunu onarmaya yardımcı olur."
+   "%2 Low Molecular Weight Hyaluronic Acid (4 kDa): Kendi ağırlığının 1.000 katına kadar su çekip tutabilen güçlü bir nem tutucu. Gözenekleri sıkılaştırmaya ve hasar görmüş cilt dokusunu onarmaya yardımcı olur."
   ],
   "son": [
    "Derinlemesine nemlendiren bu bakım, gözenekleri inceltir, nem dengesini yeniden sağlar ve cildin pürüzsüz, sağlıklı ve taze görünmesine katkıda bulunur."
@@ -1203,7 +1203,7 @@
   "tip": "Tüm saçlı deri tipleri için uygundur.",
   "bilgi": [
    "Kemoterapi sonrası veya saç ekimi sonrasında kullanım için idealdir. Dermal papilladaki melanosit aktivitesini destekleyerek beyazlayan saçlarda doğal pigmentin yeniden kazanılmasına yardımcı olur.",
-   "Lipozom teknolojisi ile geliştirilen formül, aktif içeriklerin saçlı deriye daha iyi iletilmesini sağlar; bu sayede maksimum emilim ve hızlandırılmış, gözle görülür sonuçlar elde edilir."
+   "Liposome teknolojisi ile geliştirilen formül, aktif içeriklerin saçlı deriye daha iyi iletilmesini sağlar; bu sayede maksimum emilim ve hızlandırılmış, gözle görülür sonuçlar elde edilir."
   ],
   "kullanim": [
    "Her kutu 8 flakon içerir.",
@@ -1212,12 +1212,12 @@
   ],
   "icerik": [
    "Büyüme Faktörü Modüle Eden Bakteri: Saç folikül reseptörlerini hedef alarak uykuda olan folikülleri yeniden aktive etmeye yardımcıdır.",
-   "Niasinamid (Vitamin B₃): Keratin protein sentezini artırır ve saçlı deri pigmentasyonunu destekleyerek daha canlı bir saç rengine katkı sağlar.",
-   "Panthenol (Pro-Vitamin B₅): Güçlü bir nem tutucudur; saç tel çapını %10'a kadar artırarak dolgunluk ve dayanıklılık kazandırır.",
+   "Niacinamide (Vitamin B3): Keratin protein sentezini artırır ve saçlı deri pigmentasyonunu destekleyerek daha canlı bir saç rengine katkı sağlar.",
+   "Panthenol (Provitamin B5): Güçlü bir nem tutucudur; saç tel çapını %10'a kadar artırarak dolgunluk ve dayanıklılık kazandırır.",
    "Biotin: Saç hücre metabolizmasını destekler; daha güçlü ve daha hızlı saç uzamasına katkı sağlar.",
-   "Procapil®: Apigenin ve oleanolik asit kombinasyonu ile 5α-redüktaz enzimini inhibe eder; DHT oluşumunu azaltarak folikül hasarını önlemeye yardımcı olur.",
-   "Apigenin & Oleanolik Asit: Kök seviyesinde DHT üretimini baskılayarak saç foliküllerini hormonal zayıflamaya karşı korur.",
-   "Vitamin E (Tokoferol): Güçlü bir antioksidandır; saçlı deriyi oksidatif strese karşı korur ve genel saç sağlığını destekler."
+   "Procapil®: Apigenin ve oleanolic acid kombinasyonu ile 5α-redüktaz enzimini inhibe eder; DHT oluşumunu azaltarak folikül hasarını önlemeye yardımcı olur.",
+   "Apigenin & Oleanolic Acid: Kök seviyesinde DHT üretimini baskılayarak saç foliküllerini hormonal zayıflamaya karşı korur.",
+   "Vitamin E (Tocopherol): Güçlü bir antioksidandır; saçlı deriyi oksidatif strese karşı korur ve genel saç sağlığını destekler."
   ],
   "son": []
  },
@@ -1230,23 +1230,23 @@
   ],
   "tip": "Akne ve akneye eğilimli ciltler için uygundur.",
   "bilgi": [
-   "Lipozom teknolojisi ile güçlendirilen formül, temel aktif içeriklerin cilde daha iyi iletilmesini sağlar. Bu sayede maksimum emilim elde edilir ve gözle görülür sonuçlar daha hızlı ortaya çıkar."
+   "Liposome teknolojisi ile güçlendirilen formül, temel aktif içeriklerin cilde daha iyi iletilmesini sağlar. Bu sayede maksimum emilim elde edilir ve gözle görülür sonuçlar daha hızlı ortaya çıkar."
   ],
   "kullanim": [
    "Her kutu 8 flakon içerir.",
    "Önerilen uygulama süresi, cildin durumuna ve ihtiyaçlarına bağlı olarak 4 ila 8 seans arasındadır."
   ],
   "icerik": [
-   "Physiogenyl® (Sodyum PCA, Magnezyum PCA, Manganez PCA, Çinko PCA): Mineral bakımından zengin bu kompleks, cildin enerji seviyesini ve dengesini yeniden kazandırmaya yardımcı olur.",
-   "Sodyum PCA: Nem tutulumunu artırır.",
-   "Magnezyum PCA: Cilt elastikiyetini destekler.",
-   "Manganez PCA: Cildin oksijen alımını iyileştirir.",
-   "Çinko PCA: Kızarıklığı yatıştırır ve kolajen sentezini destekler.",
-   "Magnezyum Askorbil Fosfat: Nazik bir C vitamini türevidir; tahrişe neden olmadan cildi aydınlatır ve ışıltıyı destekler.",
-   "Koenzim Q10: Güçlü bir antioksidandır; cildi enerjilendirir ve inflamasyona karşı koruma sağlar.",
-   "Vitamin A (Retinol Palmitate): Nazik bir retinoid formudur; cilt dokusunu pürüzsüzleştirir, gözenek tıkanıklığını önlemeye yardımcı olur.",
+   "Physiogenyl® (Sodium PCA, Magnesium PCA, Manganese PCA, Zinc PCA): Mineral bakımından zengin bu kompleks, cildin enerji seviyesini ve dengesini yeniden kazandırmaya yardımcı olur.",
+   "Sodium PCA: Nem tutulumunu artırır.",
+   "Magnesium PCA: Cilt elastikiyetini destekler.",
+   "Manganese PCA: Cildin oksijen alımını iyileştirir.",
+   "Zinc PCA: Kızarıklığı yatıştırır ve collagen sentezini destekler.",
+   "Magnesium Ascorbyl Phosphate: Nazik bir vitamin C türevidir; tahrişe neden olmadan cildi aydınlatır ve ışıltıyı destekler.",
+   "Coenzyme Q10: Güçlü bir antioksidandır; cildi enerjilendirir ve inflamasyona karşı koruma sağlar.",
+   "Vitamin A (Retinyl Palmitate): Nazik bir retinoid formudur; cilt dokusunu pürüzsüzleştirir, gözenek tıkanıklığını önlemeye yardımcı olur.",
    "Vitamin E: Cildin dış bariyerini güçlendirir, nemi hapseder ve dayanıklılığı artırır.",
-   "Hyaluronik Asit: Cilde yoğun nem sağlar; cildi dolgunlaştırır ve yatıştırır."
+   "Hyaluronic Acid: Cilde yoğun nem sağlar; cildi dolgunlaştırır ve yatıştırır."
   ],
   "son": []
  },
@@ -1259,17 +1259,17 @@
   ],
   "tip": "Tüm cilt tipleri için uygundur, özellikle kuru ciltler için önerilir.",
   "bilgi": [
-   "Lipozom teknolojisi ile güçlendirilen formül, temel aktif içeriklerin cildin ihtiyaç duyulan alanlarına iletilmesini sağlar. Bu sayede maksimum emilim elde edilir ve gözle görülür sonuçlar daha hızlı ortaya çıkar."
+   "Liposome teknolojisi ile güçlendirilen formül, temel aktif içeriklerin cildin ihtiyaç duyulan alanlarına iletilmesini sağlar. Bu sayede maksimum emilim elde edilir ve gözle görülür sonuçlar daha hızlı ortaya çıkar."
   ],
   "kullanim": [
    "Her kutu 8 flakon içerir. Önerilen uygulama süresi, cildin durumuna ve nem ihtiyacına bağlı olarak 4 ila 8 seans arasındadır."
   ],
   "icerik": [
-   "Hyaluronik Asit (%2, 4 kDa): Düşük moleküler ağırlıklı (4 kilodalton) hyaluronik asit, cilde nüfuz ederek içeriden maksimum nem sağlar"
+   "Hyaluronic Acid (%2, 4 kDa): Düşük moleküler ağırlıklı (4 kilodalton) hyaluronic acid, cilde nüfuz ederek içeriden maksimum nem sağlar"
   ],
   "son": [
-   "Cilt bakımında en etkili nem tutucu moleküllerden biri olarak bilinen hyaluronik asit, kendi ağırlığının 1.000 katına kadar su tutabilme özelliği sayesinde \"nem mıknatısı\" olarak adlandırılır.",
-   "Doğal olarak ciltte bulunan bu molekül, cilt dolgunluğunun ve esnekliğinin korunmasında kritik rol oynar. Yaş ilerledikçe hyaluronik asit seviyesi azalır; bu durum kuruluk ve ince çizgilerin oluşumuna yol açar. Bu konsantre formül, zamanla azalan nemi yeniden kazandırmaya yardımcı olur."
+   "Cilt bakımında en etkili nem tutucu moleküllerden biri olarak bilinen hyaluronic acid, kendi ağırlığının 1.000 katına kadar su tutabilme özelliği sayesinde \"nem mıknatısı\" olarak adlandırılır.",
+   "Doğal olarak ciltte bulunan bu molekül, cilt dolgunluğunun ve esnekliğinin korunmasında kritik rol oynar. Yaş ilerledikçe hyaluronic acid seviyesi azalır; bu durum kuruluk ve ince çizgilerin oluşumuna yol açar. Bu konsantre formül, zamanla azalan nemi yeniden kazandırmaya yardımcı olur."
   ]
  },
  {
@@ -1281,16 +1281,16 @@
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
-   "Lipozom teknolojisi ile zenginleştirilen formül sayesinde aktif içerikler cilde yüksek hassasiyetle iletilir. Bu sayede daha derin penetrasyon, daha hızlı etki ve uzun süre kalıcı sonuçlar elde edilir."
+   "Liposome teknolojisi ile zenginleştirilen formül sayesinde aktif içerikler cilde yüksek hassasiyetle iletilir. Bu sayede daha derin penetrasyon, daha hızlı etki ve uzun süre kalıcı sonuçlar elde edilir."
   ],
   "kullanim": [
    "Her kutu 8 flakon içerir. Uygulama süreci 4 ila 8 seans arasında planlanabilir."
   ],
   "icerik": [
-   "Juveleven™ (Acetyl Hexapeptide-51 Amide): Yeni nesil bir peptittir ve yaşlanma etkilerinin görünümünü azalttığı kanıtlanmıştır. Cildi oksidatif strese karşı korur, cildin onarım mekanizmalarını yeniden harekete geçirir ve fibroblast yaşlanmasını önemli ölçüde yavaşlatır. Bu sayede sürdürülebilir cilt yenilenmesi ve gözle görülür şekilde daha canlı bir görünüm sağlar.",
-   "Koenzim Q10: Güçlü bir antioksidandır. Cildin enerji üretimini destekler, serbest radikalleri nötralize eder ve foto-yaşlanma belirtilerini azaltmaya yardımcı olur. Kolajen üretimini destekleyerek daha sıkı ve pürüzsüz bir cilt görünümü sağlar.",
-   "Vitamin A (Retinyl Palmitate): Ciltteki pigmentasyon oluşumunu ve görünümünü azaltmaya iyi bir yardımcıdır. İnce çizgileri yumuşatır ve cilt dokusununun görünümünü düzeltir. Aynı zamanda kolajen sentezini destekler.",
-   "Vitamin E (Tokoferol): Derin antioksidan koruma sağlar. Cildi çevresel hasara karşı korur, dayanıklılığını artırır ve nem dengesini destekler."
+   "Juveleven™ (Acetyl Hexapeptide-51 Amide): Yeni nesil bir peptide'dir ve yaşlanma etkilerinin görünümünü azalttığı kanıtlanmıştır. Cildi oksidatif strese karşı korur, cildin onarım mekanizmalarını yeniden harekete geçirir ve fibroblast yaşlanmasını önemli ölçüde yavaşlatır. Bu sayede sürdürülebilir cilt yenilenmesi ve gözle görülür şekilde daha canlı bir görünüm sağlar.",
+   "Coenzyme Q10: Güçlü bir antioksidandır. Cildin enerji üretimini destekler, serbest radikalleri nötralize eder ve foto-yaşlanma belirtilerini azaltmaya yardımcı olur. Collagen üretimini destekleyerek daha sıkı ve pürüzsüz bir cilt görünümü sağlar.",
+   "Vitamin A (Retinyl Palmitate): Ciltteki pigmentasyon oluşumunu ve görünümünü azaltmaya iyi bir yardımcıdır. İnce çizgileri yumuşatır ve cilt dokusununun görünümünü düzeltir. Aynı zamanda collagen sentezini destekler.",
+   "Vitamin E (Tocopherol): Derin antioksidan koruma sağlar. Cildi çevresel hasara karşı korur, dayanıklılığını artırır ve nem dengesini destekler."
   ],
   "son": []
  },
@@ -1299,11 +1299,11 @@
   "ad": "Melanin Plus Cocktail Complex",
   "kat": "Mezoterapi",
   "ozet": [
-   "Cilt katmanları içindeki melanosit hücrelerini destekleyerek pigmentasyon sorunlarının temel nedenini hedef alır. Melanin kaybını önlemeye ve cilt tonunun daha eşit görünmesine yardımcı olur. Formülasyonda kullanılan gelişmiş lipozom teknolojisi sayesinde aktif içerikler cilde yüksek hassasiyetle iletilir; bu da gözle görülür şekilde daha hızlı ve daha etkili sonuçlar sağlar."
+   "Cilt katmanları içindeki melanosit hücrelerini destekleyerek pigmentasyon sorunlarının temel nedenini hedef alır. Melanin kaybını önlemeye ve cilt tonunun daha eşit görünmesine yardımcı olur. Formülasyonda kullanılan gelişmiş liposome teknolojisi sayesinde aktif içerikler cilde yüksek hassasiyetle iletilir; bu da gözle görülür şekilde daha hızlı ve daha etkili sonuçlar sağlar."
   ],
   "tip": "Lekeli ciltler için uygundur.",
   "bilgi": [
-   "Lipozomlar, aktif içeriklerin optimal düzeyde emilmesini sağlayarak kompleksin daha aydınlık ve dengeli bir cilt görünümü oluşturma etkisini güçlendirir."
+   "Liposome'lar, aktif içeriklerin optimal düzeyde emilmesini sağlayarak kompleksin daha aydınlık ve dengeli bir cilt görünümü oluşturma etkisini güçlendirir."
   ],
   "kullanim": [
    "Her kutu 8 flakon içerir. Yoğun pigmentasyon veya kalınlaşmış leke görünümünde haftada 1 kez uygulanması önerilir.",
@@ -1311,12 +1311,12 @@
   ],
   "icerik": [
    "Lumiskin: Melanositlerdeki kalsiyum seviyesini düzenlemeye yardımcı olur ve melanin sentezinden sorumlu enzimleri inhibe ederek hiperpigmentasyon oluşumunu önlemeye destek sağlar.",
-   "Fosfatidilkolin: Aktif içeriklerin cilt tarafından daha etkili emilmesini destekler.",
-   "Niasinamid (Vitamin B3): Eşit olmayan pigmentasyonun yenilenmesini destekler ve cilt bariyerini güçlendirir.",
-   "Alfa Arbutin: Bitki bazlı bir aydınlatıcıdır; koyu leke görünümünün azalmasına yardımcı olur.",
-   "Askorbil Palmitat: Melanin dağılımını dengelemeye yardımcı olur ve daha eşit bir cilt tonu görünümünü destekler.",
-   "Tokoferil Asetat (Vitamin E): UV ışınlarının zararlı etkilerine karşı antioksidan koruma sağlar.",
-   "Etil Askorbik Asit (Stabilize Vitamin C): Cildin aydınlık görünümünü yeniden kazandırmaya ve pigmentasyon kaynaklı hasarın onarılmasına yardımcı olur."
+   "Phosphatidylcholine: Aktif içeriklerin cilt tarafından daha etkili emilmesini destekler.",
+   "Niacinamide (Vitamin B3): Eşit olmayan pigmentasyonun yenilenmesini destekler ve cilt bariyerini güçlendirir.",
+   "Alpha Arbutin: Bitki bazlı bir aydınlatıcıdır; koyu leke görünümünün azalmasına yardımcı olur.",
+   "Ascorbyl Palmitate: Melanin dağılımını dengelemeye yardımcı olur ve daha eşit bir cilt tonu görünümünü destekler.",
+   "Tocopheryl Acetate (Vitamin E): UV ışınlarının zararlı etkilerine karşı antioksidan koruma sağlar.",
+   "Ethyl Ascorbic Acid (Stabilized Vitamin C): Cildin aydınlık görünümünü yeniden kazandırmaya ve pigmentasyon kaynaklı hasarın onarılmasına yardımcı olur."
   ],
   "son": []
  },
@@ -1338,13 +1338,13 @@
    "Günlük bakım rutininizin bir parçası olarak her gün kullanabilirsiniz."
   ],
   "icerik": [
-   "Elma Meyve Ekstresi: Antioksidan koruma sağlar; cildi arındırmaya ve canlandırmaya yardımcı olur.",
-   "Şeker Kamışı Ekstresi: Doğal bir eksfoliyan olarak çalışır; aynı zamanda uzun süreli nem sağlayarak cilde yumuşaklık kazandırır.",
-   "Niasinamid: Cildi aydınlatır, ton eşitsizliklerini dengeler ve cilt bariyerini güçlendirir.",
-   "Glikolik Asit: Hücresel yenilenmeyi destekleyerek daha pürüzsüz ve daha ışıltılı bir görünüm sağlar.",
-   "Laktik Asit: Nazik eksfoliasyon sunar; tahrişe neden olmadan cilt dokusunu ve ışıltıyı iyileştirir.",
-   "Hidrolize Kolajen: Nem ve elastikiyeti artırır; ince çizgi görünümünü azaltır ve cilt sıkılığını destekler.",
-   "Üzüm Şekeri Ekstresi: Humektan özelliği ile nemi ciltte hapseder; dolgun ve canlı bir görünüm sağlar."
+   "Apple Fruit Extract: Antioksidan koruma sağlar; cildi arındırmaya ve canlandırmaya yardımcı olur.",
+   "Sugar Cane Extract: Doğal bir eksfoliyan olarak çalışır; aynı zamanda uzun süreli nem sağlayarak cilde yumuşaklık kazandırır.",
+   "Niacinamide: Cildi aydınlatır, ton eşitsizliklerini dengeler ve cilt bariyerini güçlendirir.",
+   "Glycolic Acid: Hücresel yenilenmeyi destekleyerek daha pürüzsüz ve daha ışıltılı bir görünüm sağlar.",
+   "Lactic Acid: Nazik eksfoliasyon sunar; tahrişe neden olmadan cilt dokusunu ve ışıltıyı iyileştirir.",
+   "Hydrolyzed Collagen: Nem ve elastikiyeti artırır; ince çizgi görünümünü azaltır ve cilt sıkılığını destekler.",
+   "Grape Sugar Extract: Humektan özelliği ile nemi ciltte hapseder; dolgun ve canlı bir görünüm sağlar."
   ],
   "son": [
    "Bu içeriklerin sinerjik etkisi sayesinde cilt temizlenir, arındırılır, nemlendirilir ve dengelenir - sonuç olarak daha pürüzsüz, rafine ve ışıltılı bir görünüm elde edilir."
@@ -1359,8 +1359,8 @@
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
-   "Formülünde yer alan inülin, bitkilerden elde edilen doğal bir prebiyotik aktiftir. Polisakkaritler üzerinde çalışan yapısıyla güçlü bir arındırıcı etki sunar.",
-   "Fruktoz ise doğal bir polisakkarit olarak dermokozmetik bakımda cildin derinlemesine temizlenmesine ve arınmasına yardımcı olur.",
+   "Formülünde yer alan inulin, bitkilerden elde edilen doğal bir prebiotic aktiftir. Polisakkaritler üzerinde çalışan yapısıyla güçlü bir arındırıcı etki sunar.",
+   "Fructose ise doğal bir polisakkarit olarak dermokozmetik bakımda cildin derinlemesine temizlenmesine ve arınmasına yardımcı olur.",
    "Mesoclean Micellar Water; arındırma, makyaj temizleme ve tonik adımlarını tek üründe bir araya getirerek günlük cilt temizleme rutinini tamamlar."
   ],
   "kullanim": [
@@ -1368,8 +1368,8 @@
    "Uygulama süresi: 2 dakika."
   ],
   "icerik": [
-   "İnülin: Bitkilerden elde edilen doğal bir prebiyotik aktiftir. Cildin etkili şekilde arındırılmasına yardımcı olur.",
-   "Fruktoz: Doğal bir polisakkarittir. Cildin derinlemesine temizlenmesini ve arınmasını destekler.",
+   "Inulin: Bitkilerden elde edilen doğal bir prebiotic aktiftir. Cildin etkili şekilde arındırılmasına yardımcı olur.",
+   "Fructose: Doğal bir polisakkarittir. Cildin derinlemesine temizlenmesini ve arınmasını destekler.",
    "3'ü 1 Arada Bakım: Arındırma, makyaj temizleme ve tonik etkisini tek adımda bir araya getirir."
   ],
   "son": []
@@ -1393,11 +1393,11 @@
    "Ardından su ile iyice durulayın."
   ],
   "icerik": [
-   "Magnezyum PCA: Cildin kalsiyum tutma kapasitesini artırarak elastikiyeti destekler ve daha rafine bir cilt dokusu sağlar.",
-   "Manganez PCA: Cildin oksijen alımını artırarak mat ve yorgun cildi canlandırır.",
-   "Çinko PCA: Kızarıklığı azaltmaya yardımcı olur; kolajen ve elastin sentezini destekleyerek daha sıkı bir görünüm sağlar.",
-   "Sodyum PCA: Cildin doğal nemi tutma kapasitesini artırır; dolgun ve nemli bir görünüm kazandırır.",
-   "Niasinamid (Vitamin B3): Protein sentezini destekler, ton eşitsizliklerini iyileştirir ve sağlıklı bir ışıltı görünümünü teşvik eder."
+   "Magnesium PCA: Cildin kalsiyum tutma kapasitesini artırarak elastikiyeti destekler ve daha rafine bir cilt dokusu sağlar.",
+   "Manganese PCA: Cildin oksijen alımını artırarak mat ve yorgun cildi canlandırır.",
+   "Zinc PCA: Kızarıklığı azaltmaya yardımcı olur; collagen ve elastin sentezini destekleyerek daha sıkı bir görünüm sağlar.",
+   "Sodium PCA: Cildin doğal nemi tutma kapasitesini artırır; dolgun ve nemli bir görünüm kazandırır.",
+   "Niacinamide (Vitamin B3): Protein sentezini destekler, ton eşitsizliklerini iyileştirir ve sağlıklı bir ışıltı görünümünü teşvik eder."
   ],
   "son": [
    "Yumuşak, dayanıklı ve ferah bir cilt için günlük kullanımda ideal bir temizleyici."
@@ -1412,9 +1412,9 @@
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
-   "Ayçiçeği tohumu yağı ile zenginleştirilen formül, cilde uzun süreli nem kazandırırken yumuşaklık sağlar. Antioksidan özellikleri sayesinde yaşlanma belirtilerinin yavaşlatılmasına ve akne ile egzama gibi durumların yatıştırılmasına yardımcı olur.",
+   "Sunflower seed oil ile zenginleştirilen formül, cilde uzun süreli nem kazandırırken yumuşaklık sağlar. Antioksidan özellikleri sayesinde yaşlanma belirtilerinin yavaşlatılmasına ve akne ile egzama gibi durumların yatıştırılmasına yardımcı olur.",
    "Komedojenik olmayan yapısı cilt bariyerini desteklerken gözenekleri tıkamadan arındırır.",
-   "E vitamini bakımından zengin tatlı badem yağı ile güçlendirilmiş formül, cilt elastikiyetini artırır ve temizlik sırasında nazik bir bakım sunar."
+   "Vitamin E bakımından zengin sweet almond oil ile güçlendirilmiş formül, cilt elastikiyetini artırır ve temizlik sırasında nazik bir bakım sunar."
   ],
   "kullanim": [
    "Nemli cilde uygulayın ve 5–6 dakika bekletin.",
@@ -1422,8 +1422,8 @@
    "Ardından bol su ile iyice durulayın."
   ],
   "icerik": [
-   "Ayçiçeği Tohumu Yağı: Derinlemesine nem sağlar, antioksidan bakımından zengindir ve cilt bariyerini güçlendirir.",
-   "Tatlı Badem Yağı: Cildi besler, yumuşatır ve elastikiyetini destekler."
+   "Sunflower Seed Oil: Derinlemesine nem sağlar, antioksidan bakımından zengindir ve cilt bariyerini güçlendirir.",
+   "Sweet Almond Oil: Cildi besler, yumuşatır ve elastikiyetini destekler."
   ],
   "son": [
    "Günün yorgunluğunu nazikçe arındıran ancak etkili bir temizleyici - cildi pürüzsüz, esnek ve ışıltılı bırakır."
@@ -1438,7 +1438,7 @@
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
-   "Enerji üretimini artıran şeker türevi biyolojik aktif Riboxyl ve derinlemesine nem sağlayan besleyici hindistancevizi yağı ile zenginleştirilmiştir.",
+   "Enerji üretimini artıran şeker türevi biyolojik aktif Riboxyl ve derinlemesine nem sağlayan besleyici coconut oil ile zenginleştirilmiştir.",
    "Bu özel temizleyici, cildi arındırılmış, oksijenle desteklenmiş ve ışıltılı bir görünümle bırakır."
   ],
   "kullanim": [
@@ -1448,7 +1448,7 @@
   ],
   "icerik": [
    "Riboxyl: Cildin enerji metabolizmasını uyararak daha canlı ve genç bir görünüm kazandırır.",
-   "Hindistancevizi Yağı: Cildi derinlemesine nemlendirir ve yumuşatır; aynı zamanda doğal cilt bariyerini güçlendirir."
+   "Coconut Oil: Cildi derinlemesine nemlendirir ve yumuşatır; aynı zamanda doğal cilt bariyerini güçlendirir."
   ],
   "son": []
  },
@@ -1457,21 +1457,21 @@
   "ad": "Mesoclean Foaming Cleanser",
   "kat": "Temizleyiciler",
   "ozet": [
-   "Salisilik asit ve çay ağacı yağı ile formüle edilen bu derinlemesine temizleyici köpük, cildi etkili biçimde arındırarak kirleri ve ölü deri hücrelerini uzaklaştırır. Cildin doğal yenilenme sürecini desteklerken fazla sebumu dengeler ve pH seviyesinin düzenlenmesine yardımcı olur. Sonuç olarak cilt daha berrak, temiz ve ferah bir görünüm kazanır."
+   "Salicylic acid ve tea tree oil ile formüle edilen bu derinlemesine temizleyici köpük, cildi etkili biçimde arındırarak kirleri ve ölü deri hücrelerini uzaklaştırır. Cildin doğal yenilenme sürecini desteklerken fazla sebumu dengeler ve pH seviyesinin düzenlenmesine yardımcı olur. Sonuç olarak cilt daha berrak, temiz ve ferah bir görünüm kazanır."
   ],
   "tip": "Tüm cilt tipleri için uygundur.",
   "bilgi": [
-   "Sodyum PCA, Magnezyum PCA, Manganez PCA ve Çinko PCA içeren güçlü mineral kompleksi ile zenginleştirilmiştir. Bu içerikler cilt bariyerini güçlendirmeye ve cildi beslemeye yardımcı olur.",
-   "İnülin ve fruktoz gibi prebiyotik bileşenler ise sağlıklı bir cilt mikrobiyotasını destekler ve nem seviyesinin korunmasına katkı sağlar."
+   "Sodium PCA, magnesium PCA, manganese PCA ve zinc PCA içeren güçlü mineral kompleksi ile zenginleştirilmiştir. Bu içerikler cilt bariyerini güçlendirmeye ve cildi beslemeye yardımcı olur.",
+   "Inulin ve fructose gibi prebiotic bileşenler ise sağlıklı bir cilt mikrobiyotasını destekler ve nem seviyesinin korunmasına katkı sağlar."
   ],
   "kullanim": [
    "Sabah ve akşam nemli cilde uygulayın.",
    "Dairesel hareketlerle nazikçe masaj yaparak köpürtün, ardından ılık su ile iyice durulayın."
   ],
   "icerik": [
-   "Salisilik Asit & Çay Ağacı Yağı: Gözenekleri arındırır, cilt dokusunuun görünümünü düzeltir ve akne oluşumunun önlenmesine yardımcı olur.",
-   "Sodyum, Magnezyum, Manganez, Çinko PCA: Cildi güçlendirmek ve yatıştırmak için gerekli temel mineralleri sağlar.",
-   "İnülin & Fruktoz: Cilt mikrobiyotasını dengeler ve nem tutulumunu artırır."
+   "Salicylic Acid & Tea Tree Oil: Gözenekleri arındırır, cilt dokusunuun görünümünü düzeltir ve akne oluşumunun önlenmesine yardımcı olur.",
+   "Sodium, Magnesium, Manganese, Zinc PCA: Cildi güçlendirmek ve yatıştırmak için gerekli temel mineralleri sağlar.",
+   "Inulin & Fructose: Cilt mikrobiyotasını dengeler ve nem tutulumunu artırır."
   ],
   "son": [
    "Günlük kullanım için ideal olan bu temizleyici; cildi her uygulamada arındırır, dengeler ve canlandırır."
