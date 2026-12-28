@@ -23,7 +23,6 @@ for u in U:
     k=u['kullanim']
     if 'Temel İçerikler ve Faydaları:' in k:
         i=k.index('Temel İçerikler ve Faydaları:');u['kullanim']=k[:i];u['icerik']=[s for s in k[i+1:] if ':' in s[:80]];u['son']+=[s for s in k[i+1:] if ':' not in s[:80]]
-    if u['slug']=='nad-peptide-cream':u['son']=[s for s in u['son'] if 'HYA BIOM' not in s]   # kaynakta başka ürünün cümlesi
     u['ozet']=[re.sub(r'^'+re.escape(u['ad'])+r'\s+(?=[A-ZÇĞİÖŞÜ])','',s) for s in u['ozet'] if s!='Ürün Genel Bakış']
     u['kisa']=re.split(r'(?<=[.!])\s+(?=[A-ZÇĞİÖŞÜ])',u['ozet'][0])[0]
 SL={u['slug'] for u in U};YS={y['eski']:y['slug'] for y in Y}
