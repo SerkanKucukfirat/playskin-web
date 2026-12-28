@@ -19,6 +19,8 @@
 .vitrin .alt{align-self:end;display:flex;justify-content:space-between;align-items:end;gap:24px;padding:0 var(--kn) 34px;opacity:calc(1 - var(--k)*2.4)}
 .vitrin .alt p{font-size:clamp(1.05rem,1.25vw,1.2rem);line-height:1.4;max-width:36ch;text-wrap:balance}
 .vitrin~.panel,.vitrin~*{position:relative;z-index:10}
+/* .perde: açılış panelin sonunda biter. Panel açılışı tümüyle örtünce açılış saydamlaşır (klavyeyle hâlâ ulaşılır), yoksa panelin alt köşelerinden görünür */
+.vitrin.ortulu{opacity:0}
 
 /* katalog */
 .ustbilgi{display:grid;grid-template-columns:1.1fr 1fr;gap:24px clamp(28px,6vw,110px);align-items:end}.ustbilgi p{max-width:54ch}
@@ -82,7 +84,7 @@ address{font-style:normal}
 
 /* 3B sahnesiz kapanış */
 .son2{min-height:74vh;display:grid;place-items:center;align-content:center;gap:14px;text-align:center;padding:90px var(--kn) 40px}.son2 p{font-size:clamp(1.1rem,1.5vw,1.4rem);max-width:44ch;text-wrap:balance}
-.duz .dip,.canli .duz .dip{margin-top:0}
+.duz .dip,.canli .duz .dip{margin-top:0}.dip>div{align-items:center}
 
 @media(max-width:1000px){.izgara{grid-template-columns:repeat(3,minmax(0,1fr))}.yazilar li{grid-column:span 3}}
 @media(max-width:760px){

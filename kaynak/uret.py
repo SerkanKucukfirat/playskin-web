@@ -69,6 +69,10 @@ def sayfa(yol,baslik,aciklama,ic,js='sayfa',film='',og='assets/red/red-light-pay
 </body>
 </html>
 '''
+    # Yapışkan açılış, üstünü örten panelle birlikte bitsin: kapanış ve alt bilgi şeffaftır, altlarından görünmemeli
+    if '<section class="vitrin' in H:
+        H=H.replace('<section class="vitrin','<div class="perde"><section class="vitrin',1);son='<section class="son2"' if '<section class="son2"' in H else '</main>'
+        H=H.replace(son,'</div>\n'+son,1)
     p=R/yol;p.parent.mkdir(exist_ok=True);p.write_text(H)
 def kapanis(k,soz,alt,href):return f'<section class="son2" aria-label="{e(soz.capitalize())}"><a class="bilgi" href="{k}{href}">{soz}</a><p>{alt}</p></section>\n</main>'
 from urllib.parse import quote

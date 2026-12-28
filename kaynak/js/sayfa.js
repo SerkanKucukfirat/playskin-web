@@ -2,6 +2,7 @@
 import {$,$$,az,sik,kaydirma} from './ortak.js';
 kaydirma();
 const v=$('.vitrin');
+if(v){const p=v.nextElementSibling,ort=()=>v.classList.toggle('ortulu',p.getBoundingClientRect().top<-60);addEventListener('scroll',ort,{passive:true});addEventListener('resize',ort);ort()}
 if(v&&!az){const g=()=>v.style.setProperty('--k',sik(0,1.2,scrollY/innerHeight).toFixed(4));addEventListener('scroll',g,{passive:true});g();
   addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){v.style.setProperty('--mx',(e.clientX/innerWidth-.5).toFixed(3));v.style.setProperty('--my',(e.clientY/innerHeight-.5).toFixed(3))}},{passive:true})}
 
