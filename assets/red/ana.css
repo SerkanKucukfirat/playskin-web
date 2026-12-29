@@ -106,5 +106,14 @@ a{color:inherit}h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
 .dg{white-space:nowrap}
 @media(max-width:350px){.ust .logo img{width:100px}.ust .dg{padding:0 14px}}
+/* Heocademy düğmesi: çerçevesi ve noktası yavaşça yanıp söner */
+.heo{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border-radius:99px;font:600 16px/1 Urbanist,sans-serif;text-decoration:none;white-space:nowrap;box-shadow:inset 0 0 0 1.5px rgba(211,24,12,.45);transition:background .2s}
+.heo:hover{background:rgba(211,24,12,.1)}
+.heo::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1.5px var(--kirmizi),0 0 16px rgba(211,24,12,.45);animation:heo 1.1s ease-in-out infinite alternate}
+.heo i{width:8px;height:8px;border-radius:50%;background:var(--kirmizi)}
+@keyframes heo{0%,15%{opacity:0}85%,100%{opacity:1}}
+#menu ul .heo{display:inline-flex;margin-top:14px;min-height:54px;padding:0 26px;font-size:20px;font-weight:600;line-height:1}
+@media(max-width:1180px){.ustte{display:none}}
+@media(prefers-reduced-motion:reduce){.heo::after{animation:none}}
 /* durağan sürüm */
 html:not(.canli) .dev{padding:.2em .03em .14em}html:not(.canli) .on{display:grid;justify-items:center;gap:14px}html:not(.canli) .kaydir{display:none}html:not(.canli) .kose{display:grid;justify-items:center;gap:12px}
