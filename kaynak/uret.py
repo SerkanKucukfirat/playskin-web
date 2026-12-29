@@ -29,6 +29,8 @@ SL={u['slug'] for u in U};YS={y['eski']:y['slug'] for y in Y}
 V=lambda p:hashlib.md5((R/p).read_bytes()).hexdigest()[:8]
 MENU=[('index.html','Ana sayfa'),('red-light.html','Red Light'),('urunler.html','Ürünler'),('cilt-tipleri.html','Cilt tipleri'),('laboratuvar.html','Laboratuvar'),('hakkimizda.html','Hakkımızda'),('blog.html','Blog'),('iletisim.html','İletişim')]
 SOS=[('Instagram','https://www.instagram.com/playskin.turkiye/'),('YouTube','https://www.youtube.com/@playskin.turkiye'),('Facebook','https://www.facebook.com/playskinglobalofficial/')]
+# Şirketin Kariyer.net sayfası (açık pozisyonlar)
+KAR='https://www.kariyer.net/firma-profil/slimwell-group-a-s-171009-182553'
 # Heocademy eğitim platformu: Playskin eğitimleri sayfası
 HEO='https://slimwell.heocademy.com/kategori/13-slimwell-group--playskin-'
 heo=lambda c:f'<a class="heo {c}" href="{HEO}" target="_blank" rel="noopener" aria-label="Heocademy, Playskin eğitimleri (yeni sekmede açılır)"><i aria-hidden="true"></i>Heocademy</a>'
@@ -64,12 +66,14 @@ def sayfa(yol,baslik,aciklama,ic,js='sayfa',film='',og='assets/red/red-light-pay
   <div class="sag">{heo("ustte")}<a class="dg" href="{k}iletisim.html">Bilgi al</a><button class="dg s menu-ac" type="button" aria-expanded="false" aria-controls="menu"><span>Menü</span></button></div>
 </header>
 <div id="menu" hidden>
-  <nav aria-label="Ana menü"><ul>{''.join('<li>'+a(*m)+'</li>' for m in MENU)}<li>{heo('menude')}</li></ul></nav>
+  <nav aria-label="Ana menü"><ul>{''.join('<li>'+a(*m)+'</li>' for m in MENU)}<li><a href="{KAR}" target="_blank" rel="noopener">Kariyer</a></li><li>{heo('menude')}</li></ul></nav>
   <div><a href="tel:+902163691369">+90 (216) 369-1369</a><a href="mailto:info@playskin.com.tr">info@playskin.com.tr</a>{''.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in SOS)}</div>
 </div>
 {ic.strip()}
-<footer class="dip"><div><span>© Playskin, Slimwell Group</span><span>İçerenköy, İstanbul</span><a href="mailto:info@playskin.com.tr">info@playskin.com.tr</a></div><div>{''.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in SOS)}<a href="{HEO}" target="_blank" rel="noopener">Heocademy</a><a href="{k}politikalar.html">Politikalarımız</a><button type="button" class="ck-ac" data-cerez>Çerez ayarları</button><a href="#ust">Başa dön ↑</a></div></footer>
+<footer class="dip"><div><span>© Playskin, Slimwell Group</span><span>İçerenköy, İstanbul</span><a href="mailto:info@playskin.com.tr">info@playskin.com.tr</a></div><div>{''.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in SOS)}<a href="{HEO}" target="_blank" rel="noopener">Heocademy</a><a href="{KAR}" target="_blank" rel="noopener">Kariyer</a><a href="{k}politikalar.html">Politikalarımız</a><button type="button" class="ck-ac" data-cerez>Çerez ayarları</button><a href="#ust">Başa dön ↑</a></div></footer>
+<a class="kariyer" href="{KAR}" target="_blank" rel="noopener" aria-label="Kariyer: açık pozisyonlar (Kariyer.net)"><span>Kariyer</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2.2"/><path d="M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5M3 12.5c5.5 2.7 12.5 2.7 18 0M12 13.2v2"/></svg></a>
 <a class="wa" href="{WP}" target="_blank" rel="noopener" aria-label="WhatsApp’tan yazın"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{WPI}"/></svg></a>
+<script type="module" src="{k}assets/js/alt.js?{V("assets/js/alt.js")}"></script>
 <script type="module" src="{k}assets/js/cerez.js?{V("assets/js/cerez.js")}"></script>
 <script type="module" src="{k}assets/js/{js}.js?{V("assets/js/"+js+".js")}"></script>
 </body>

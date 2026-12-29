@@ -205,6 +205,15 @@ address{font-style:normal}
 .wa:hover,.wa:focus-visible{animation-play-state:paused}
 .wa:focus-visible{outline:3px solid #111;outline-offset:3px}
 @keyframes wa-zipla{0%,46%,100%{transform:none;animation-timing-function:cubic-bezier(.2,.7,.4,1)}14%{transform:translateY(-18px);animation-timing-function:cubic-bezier(.6,0,.8,.3)}28%{transform:none;animation-timing-function:cubic-bezier(.2,.7,.4,1)}37%{transform:translateY(-8px);animation-timing-function:cubic-bezier(.6,0,.8,.3)}}
+/* Kariyer düğmesi: zıplayan WhatsApp düğmesinin üstünde */
+.kariyer{position:fixed;right:max(24px,env(safe-area-inset-right));bottom:calc(110px + env(safe-area-inset-bottom));z-index:38;display:flex;align-items:center;height:48px;padding:0 11px 0 20px;border-radius:24px;border:1.5px solid var(--murekkep);background:#fbfaf7;color:var(--murekkep);font-size:15px;font-weight:600;text-decoration:none;box-shadow:0 10px 26px rgba(40,34,28,.2);transition:padding .5s,background .3s,color .3s,border-color .3s}
+.kariyer svg{width:24px;height:24px;flex:none;fill:none;stroke:var(--koz);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
+.kariyer span{max-width:90px;margin-right:10px;overflow:hidden;white-space:nowrap;transition:max-width .5s,margin .5s,opacity .3s}
+.kariyer.kucuk:not(:hover,:focus-visible){padding-left:11px}.kariyer.kucuk:not(:hover,:focus-visible) span{max-width:0;margin-right:0;opacity:0}
+.kariyer:hover,.kariyer:focus-visible{background:var(--koz);border-color:var(--koz);color:#fff}.kariyer:hover svg,.kariyer:focus-visible svg{stroke:#fff}
+.kariyer:focus-visible{outline:3px solid #111;outline-offset:3px}
+@media(max-width:760px){.kariyer{right:16px;bottom:calc(96px + env(safe-area-inset-bottom));height:44px;padding:0 10px 0 16px;font-size:14px}.kariyer svg{width:22px;height:22px}.kariyer.kucuk:not(:hover,:focus-visible){padding-left:10px}}
+@media(prefers-reduced-motion:reduce){.kariyer,.kariyer *{transition:none}}
 /* ekranın altına oturan yazılar düğmeye yer bırakır */
 .dip,.vitrin .alt,.canli .acilis .on{padding-right:max(var(--kn),104px)}
 @media(max-width:760px){.wa{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:54px;height:54px}.wa svg{width:30px;height:30px}
