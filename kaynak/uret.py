@@ -54,6 +54,7 @@ def sayfa(yol,baslik,aciklama,ic,js='sayfa',film='',og='assets/red/red-light-pay
 <link rel="preload" href="{k}assets/red/font/urbanist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{k}assets/red/ana.css?{V('assets/red/ana.css')}">
 <link rel="stylesheet" href="{k}assets/red/sayfa.css?{V('assets/red/sayfa.css')}">
+<link rel="stylesheet" href="{k}assets/red/cerez.css?{V('assets/red/cerez.css')}">
 </head>
 <body id="ust"{duz}{f' data-film="{film}"' if film else ''}>
 <a class="atla" href="#icerik">İçeriğe geç</a>
@@ -67,8 +68,9 @@ def sayfa(yol,baslik,aciklama,ic,js='sayfa',film='',og='assets/red/red-light-pay
   <div><a href="tel:+902163691369">+90 (216) 369-1369</a><a href="mailto:info@playskin.com.tr">info@playskin.com.tr</a>{''.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in SOS)}</div>
 </div>
 {ic.strip()}
-<footer class="dip"><div><span>© Playskin, Slimwell Group</span><span>İçerenköy, İstanbul</span><a href="mailto:info@playskin.com.tr">info@playskin.com.tr</a></div><div>{''.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in SOS)}<a href="{HEO}" target="_blank" rel="noopener">Heocademy</a><a href="{k}politikalar.html">Politikalarımız</a><a href="#ust">Başa dön ↑</a></div></footer>
+<footer class="dip"><div><span>© Playskin, Slimwell Group</span><span>İçerenköy, İstanbul</span><a href="mailto:info@playskin.com.tr">info@playskin.com.tr</a></div><div>{''.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in SOS)}<a href="{HEO}" target="_blank" rel="noopener">Heocademy</a><a href="{k}politikalar.html">Politikalarımız</a><button type="button" class="ck-ac" data-cerez>Çerez ayarları</button><a href="#ust">Başa dön ↑</a></div></footer>
 <a class="wa" href="{WP}" target="_blank" rel="noopener" aria-label="WhatsApp’tan yazın"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{WPI}"/></svg></a>
+<script type="module" src="{k}assets/js/cerez.js?{V("assets/js/cerez.js")}"></script>
 <script type="module" src="{k}assets/js/{js}.js?{V("assets/js/"+js+".js")}"></script>
 </body>
 </html>
@@ -197,11 +199,41 @@ sayfa('cilt-tipleri.html','Cilt tipine göre bakım rutinleri | Playskin','Yağl
 {kapanis('','BİLGİ AL','Cildine uygun rutin için uzmanımıza danış.','iletisim.html')}''')
 
 # politikalar
-o=[];ID={'ÇEREZ POLİTİKASI':'cerez','GİZLİLİK POLİTİKASI':'gizlilik'};bs=[]
+# Çerez bölümü: tam izinle görülen çerezler (playskin.com.tr, 29 Aralık 2026). GTM'e etiket eklenince güncelleyin.
+CZ=[('Zorunlu','Hukuki sebep: KVKK m. 5/2 (f), veri sorumlusunun meşru menfaati. Çerez tercihinizi hatırlamak için gereklidir.',[
+ ('playskin-cerez-tercihi','Çerez tercihinizi ve tarihini tarayıcınızda saklar.','Birinci taraf','180 gün')]),
+('Analiz','Hukuki sebep: KVKK m. 5/1, açık rızanız. İzin vermezseniz çalışmaz.',[
+ ('_ga','Google Analytics: ziyaretçileri birbirinden ayırarak sayar.','Birinci taraf (Google)','13 ay'),
+ ('_ga_TEYQ0ZK9W1','Google Analytics: ziyaretin durumunu tutar.','Birinci taraf (Google)','13 ay'),
+ ('_clck','Microsoft Clarity: ziyaretçiyi tanır; tıklama ve kaydırma hareketlerini inceler.','Birinci taraf (Microsoft)','1 yıl'),
+ ('_clsk','Microsoft Clarity: aynı ziyaretteki sayfaları birleştirir.','Birinci taraf (Microsoft)','1 gün'),
+ ('CLID','Microsoft Clarity: ziyaretçiyi Clarity kullanan sitelerde tanır.','Üçüncü taraf (clarity.ms)','1 yıl'),
+ ('MUID, SRM_B','Microsoft: tarayıcıyı Microsoft sitelerinde tanır; Microsoft reklam amacıyla da kullanabilir.','Üçüncü taraf (clarity.ms, bing.com)','13 ay'),
+ ('MR, SM, ANONCHK','Microsoft: MUID kimliğini yeniler ve eşler.','Üçüncü taraf (clarity.ms, bing.com)','10 dakika – 7 gün')]),
+('Reklam','Hukuki sebep: KVKK m. 5/1, açık rızanız. İzin vermezseniz çalışmaz.',[
+ ('_gcl_au, _gcl_ls','Google Ads: reklamlarımızın sonucunu ölçer.','Birinci taraf (Google)','90 gün'),
+ ('_fbp','Meta Pixel: Facebook ve Instagram reklamlarımızı ölçer ve hedefler.','Birinci taraf (Meta)','90 gün'),
+ ('fr','Meta: ilgi alanınıza göre reklam gösterir ve ölçer.','Üçüncü taraf (facebook.com)','90 gün'),
+ ('lastExternalReferrer, lastExternalReferrerTime','Meta Pixel: siteye hangi adresten geldiğinizi tutar.','Birinci taraf (Meta)','Siz silene veya izni geri alana kadar'),
+ ('test_cookie, IDE','Google reklam ağı: ilgi alanınıza göre reklam gösterir ve ölçer.','Üçüncü taraf (doubleclick.net)','15 dakika – 2 yıl')])]
+tablo=lambda t,h,R:f'<h4>{t}</h4><p>{h}</p><div class="ck-tablo" tabindex="0" role="region" aria-label="{t} çerezleri"><table><thead><tr><th scope="col">Çerez</th><th scope="col">Amacı</th><th scope="col">Taraf</th><th scope="col">Süresi</th></tr></thead><tbody>'+''.join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td><td>{d}</td></tr>' for a,b,c,d in R)+'</tbody></table></div>'
+CEREZ=f'''<h2 id="cerez">Çerez aydınlatma metni</h2>
+<h3>1. Veri sorumlusu</h3><p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m. 10 uyarınca veri sorumlusu sıfatıyla Slimwell Kozmetik Medikal ve Sportif Ürünler A.Ş. tarafından hazırlanmıştır. Bu sitede hangi çerezlerin, hangi amaçla ve ne kadar süreyle kullanıldığını anlatır.</p>
+<h3>2. Çerez nedir?</h3><p>Çerez, sitenin tarayıcınıza kaydettiği küçük bir bilgi dosyasıdır. Birinci taraf çerezleri bu sitenin adresi, üçüncü taraf çerezleri başka bir adres yerleştirir. Tarayıcınızın yerel depolama alanında tutulan benzer kayıtlar da bu metnin kapsamındadır.</p>
+<h3>3. Tercihiniz nasıl çalışır?</h3><p>Zorunlu olan dışındaki çerezler siz izin verene kadar çalışmaz. Analiz ve reklam için ayrı ayrı izin verebilirsiniz. İzin vermemeniz siteyi kullanmanızı etkilemez.</p>
+<p>Tercihinizi istediğiniz an değiştirebilir veya izninizi geri alabilirsiniz: <button type="button" class="ck-ac ck-metin" data-cerez>Çerez ayarlarını aç</button>. İzni geri aldığınızda bu sitenin yerleştirdiği analiz ve reklam çerezleri silinir. Üçüncü taraf çerezlerini tarayıcınızın ayarlarından silebilirsiniz. Tercihiniz 180 gün sonra yeniden sorulur.</p>
+<h3>4. Kullandığımız çerezler</h3>{''.join(tablo(*x) for x in CZ)}
+<p>Ahrefs Web Analytics çerez yerleştirmez; analiz izni verirseniz sayfa ziyaretlerini sayar.</p>
+<h3>5. İşlenen veriler ve aktarım</h3><p>Bu çerezlerle IP adresiniz, cihaz ve tarayıcı bilginiz, çerez kimliğiniz ve sitedeki hareketleriniz otomatik yolla işlenir. İzin verdiğiniz amaçla sınırlı olarak Google, Meta, Microsoft ve Ahrefs’e aktarılır. Bu şirketlerin sunucuları yurt dışında bulunabilir.</p>
+<h3>6. Haklarınız</h3><p>KVKK m. 11 kapsamındaki taleplerinizi İçerenköy Mah. Karaman Çiftlik Yolu Cad. Karakum Sokak No:2 Ataşehir/İstanbul adresine yazılı olarak veya <a href="mailto:info@slimwell.com.tr">info@slimwell.com.tr</a> adresine e-postayla iletebilirsiniz.</p>'''
+o=[];eski=False;ID={'ÇEREZ POLİTİKASI':'cerez','GİZLİLİK POLİTİKASI':'gizlilik'};bs=[]
 for g,s in Pl[1:]:
     d=duz(s)
     if d.isupper() and len(d)>12:
-        i=ID.get(d,'aydinlatma');t={'cerez':'Çerez politikası','gizlilik':'Gizlilik politikası','aydinlatma':'Kişisel verilerin korunmasına ilişkin aydınlatma metni'}[i];bs.append((i,t));o.append(('x',f'<h2 id="{i}">{t}</h2>'))
+        i=ID.get(d,'aydinlatma');eski=i=='cerez'
+        if eski:bs.append((i,'Çerez aydınlatma metni'));o.append(('x',CEREZ));continue # kaynaktaki genel metnin yerine
+        t={'cerez':'Çerez politikası','gizlilik':'Gizlilik politikası','aydinlatma':'Kişisel verilerin korunmasına ilişkin aydınlatma metni'}[i];bs.append((i,t));o.append(('x',f'<h2 id="{i}">{t}</h2>'))
+    elif eski:continue
     elif re.match(r'\d+\. ',d) and len(d)<80:o.append(('x',f'<h3>{e(d)}</h3>'))
     elif re.match(r'[–-]\s*',d):o.append(('li',f'<li>{e(re.sub(r"^[–-] *","",d))}</li>'))
     else:o.append(('x',f'<p>{e(d)}</p>'))
@@ -209,7 +241,7 @@ g='';l=False
 for t,s in o:
     if (t=='li')!=l:g+='<ul>' if t=='li' else '</ul>';l=t=='li'
     g+=s+'\n'
-sayfa('politikalar.html','Politikalarımız | Playskin','Çerez politikası, gizlilik politikası ve kişisel verilerin korunmasına ilişkin aydınlatma metni.',f'''<main>
+sayfa('politikalar.html','Politikalarımız | Playskin','Çerez aydınlatma metni, gizlilik politikası ve kişisel verilerin korunmasına ilişkin aydınlatma metni.',f'''<main>
 <section class="vitrin uv yv" style="height:62vh;min-height:400px"><div class="yaz"><h1>Politikalarımız</h1><p class="dgl">{''.join(f'<a class="dg s" href="#{i}"><span>{t if len(t)<30 else "Aydınlatma metni"}</span></a>' for i,t in bs)}</p></div></section>
 <div class="panel" id="icerik"><article class="makale belge">{g}</article></div></main>''')
 sayfa('404.html','Sayfa bulunamadı | Playskin','Aradığınız sayfa bulunamadı.','''<main id="icerik"><section class="son2" style="min-height:88vh"><h1 class="dev" style="padding:.1em .04em">404</h1><p>Aradığınız sayfa taşınmış ya da kaldırılmış olabilir.</p><p class="dgl"><a class="dg" href="/playskin-web/index.html">Ana sayfaya dön</a><a class="dg s" href="/playskin-web/urunler.html"><span>Ürünlere bak</span></a></p></section></main>''',taban='/playskin-web/')

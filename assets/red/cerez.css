@@ -1,0 +1,39 @@
+/* çerez penceresi (KVKK) */
+.ck{position:fixed;left:24px;bottom:calc(24px + env(safe-area-inset-bottom));z-index:38;width:440px;max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain;padding:24px;border-radius:22px;background:#fbfaf7;color:var(--murekkep);font-size:15px;line-height:1.55;box-shadow:0 0 0 1px var(--cizgi),0 24px 60px rgba(30,25,20,.22);outline:none;animation:ck-in .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes ck-in{from{opacity:0;transform:translateY(24px)}}
+.ck p{margin:0}.ck .ck-title{margin-bottom:8px;font-size:18px;font-weight:600}
+.ck-text,.ck-row>span>span{color:var(--gri)}
+.ck-x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;background:none;color:inherit;font-size:26px;line-height:1;cursor:pointer}
+.ck-row{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0;border-top:1px solid var(--cizgi);font-size:14px;line-height:1.45}
+label.ck-row{cursor:pointer;font-weight:400}.ck-row>span>*{display:block}.ck-row b{font-size:15px;font-weight:600}.ck-row small{font-size:13px;color:var(--gri)}
+.ck-row em{flex:none;font-style:normal;font-size:13px;color:var(--koz)}
+.ck-row input{appearance:none;flex:none;position:relative;width:48px;height:28px;margin:0;border-radius:14px;border:1.5px solid #77746e;background:transparent;cursor:pointer;transition:background .25s}
+.ck-row input::before{content:"";position:absolute;top:3px;left:3px;width:19px;height:19px;border-radius:50%;background:#77746e;transition:transform .25s}
+.ck-row input:checked{background:var(--koz);border-color:var(--koz)}.ck-row input:checked::before{transform:translateX(20px);background:#fff}
+.ck-link{display:inline-block;margin:10px 0 16px;font-size:14px;text-underline-offset:4px}
+/* üç cevap bilerek aynı görünür: hiçbiri öne çıkarılmaz */
+.ck-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ck:not(.ck-bar) .ck-actions{position:sticky;bottom:-24px;margin:0 -24px -24px;padding:10px 24px 24px;background:#fbfaf7}
+.ck-actions button{min-height:46px;padding:8px 4px;border:0;border-radius:99px;background:var(--murekkep);color:#fff;font:600 14px/1.2 Urbanist,sans-serif;cursor:pointer;transition:background .2s}
+@media(hover:hover){.ck-actions button:hover{background:#3a3936}}
+.ck :is(a,button,input):focus-visible{outline:3px solid var(--mavi);outline-offset:2px}
+.ck-ac{padding:6px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}.ck-ac:hover{color:var(--koz)}
+.ck-metin{text-decoration:underline;text-underline-offset:4px}
+.ck-tablo{overflow-x:auto;margin:14px 0 28px}.ck-tablo table{width:100%;min-width:620px;border-collapse:collapse;font-size:15px;line-height:1.45}
+.ck-tablo :is(th,td){padding:10px 14px 10px 0;border-top:1px solid var(--cizgi);text-align:left;vertical-align:top;font-weight:400}.ck-tablo :is(thead th,tbody th){font-weight:600}.ck-tablo tbody th{overflow-wrap:anywhere;width:24%}
+@media(max-width:900px){
+  .ck{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));width:auto;max-width:480px;margin-inline:auto;padding:20px;font-size:14px}
+  .ck:not(.ck-bar) .ck-actions{bottom:-20px;margin:0 -20px -20px;padding:10px 20px 20px}
+  .ck-open .wa{display:none}
+}
+@media(min-width:1100px){
+  .ck-bar{display:grid;grid-template-columns:1fr 380px;column-gap:40px;align-items:center;width:min(1040px,calc(100vw - 150px));padding:20px 28px;font-size:14px}
+  .ck-bar>*{grid-column:1}.ck-bar .ck-title{margin-bottom:4px;font-size:16px}.ck-bar .ck-link{margin:6px 0 0;justify-self:start}
+  .ck-bar .ck-actions{grid-column:2;grid-row:1/span 3}
+}
+/* telefonda her çerez ayrı blok olur, tablo yana kaydırılmaz */
+@media(max-width:760px){
+  .ck-tablo :is(table,tbody,tr,th,td){display:block;min-width:0}.ck-tablo thead{display:none}
+  .ck-tablo tr{padding:14px 0;border-top:1px solid var(--cizgi)}.ck-tablo tbody :is(th,td){padding:0;border:0;width:auto}
+}
+@media(prefers-reduced-motion:reduce){.ck{animation:none}}
