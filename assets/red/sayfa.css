@@ -174,7 +174,7 @@ address{font-style:normal}
 .vt-nad h2{font-weight:500;font-size:clamp(2.6rem,6.02vw,8rem);margin-bottom:.12em}
 .vt-nad .vt-ust-not{font-weight:600;font-size:clamp(.85rem,1.12vw,1.4rem);line-height:1.2;letter-spacing:.02em}
 .vt-nad .vt-alt{font-size:clamp(1.15rem,1.8vw,2.35rem)}
-.vt-nad .vt-alt+p{max-width:26ch}
+.vt-nad .vt-alt+p{max-width:26ch;font-size:clamp(1rem,1.36vw,1.8rem)}
 .vt-nad .dg{display:inline-flex;align-items:center;gap:.5em}
 .vt-ok{position:absolute;bottom:clamp(16px,2.4vw,44px);z-index:3;width:52px;height:52px;border:0;border-radius:50%;padding:0;display:none;place-items:center;cursor:pointer;color:#fff;background:rgba(11,12,18,.62);transition:background .2s}.vt-ok:hover{background:#0b0c12}
 .vt-geri{left:clamp(12px,2vw,34px)}.vt-ileri{right:clamp(12px,2vw,34px)}
